@@ -174,3 +174,23 @@ h2 { font-size: xx-large !important; }
 h3 { font-size: x-large !important; } 
 h4 { font-size: larger !important; } 
 h5 { font-size: large !important; } 
+
+/* GitHub widgets */
+.github-widget { font-size: 0.85rem; }
+.github-widget-header { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-color); }
+.github-widget-avatar { width: 48px; height: 48px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.2); }
+.github-widget-name { font-weight: 600; }
+.github-widget-login { opacity: 0.6; font-size: 0.8rem; }
+.github-widget-bio { opacity: 0.8; margin: 8px 0; font-size: 0.8rem; }
+.github-widget-stats { display: flex; gap: 12px; margin-bottom: 10px; }
+.github-widget-stat { display: flex; flex-direction: column; align-items: center; }
+.github-widget-stat .v { font-weight: 700; }
+.github-widget-stat .k { font-size: 0.7rem; opacity: 0.6; text-transform: uppercase; }
+.github-widget-repos { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.github-widget-repo a { font-weight: 600; color: var(--text-color); }
+.github-widget-desc { font-size: 0.75rem; opacity: 0.7; margin: 2px 0; }
+.github-widget-meta { display: flex; gap: 10px; font-size: 0.75rem; opacity: 0.8; }
+.github-widget-lang::before { content: "●"; color: var(--accent, #7ee787); margin-right: 4px; }
+.github-widget-more { font-size: 0.8rem; opacity: 0.8; }
+.github-widget-loading, .github-widget-error { opacity: 0.7; font-size: 0.85rem; }
+.github-widgets { margin: 2rem 0; }

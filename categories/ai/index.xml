@@ -5,9 +5,10 @@
     <link>/categories/ai/</link>
     <description>Recent content in AI on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Sun, 23 Aug 2026 13:21:39 +0000</lastBuildDate>
     <atom:link href="/categories/ai/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -169,16 +170,11 @@
 <p>DeepSeek Harness democratizes access to powerful LLMs by packaging them into a modular, open‑source framework.  Whether you’re building a chatbot, a code generator, or a real‑time 3‑D renderer, Harness gives you the flexibility to choose the right model, interface, and deployment strategy—all while keeping costs under control.</p>
 <p><strong>Related Resources</strong></p>
 <ul>
-<li><a class="link" href="https://github.com/deepseek-ai/harness"  target="_blank" rel="noopener"
-    >DeepSeek GitHub Repository</a></li>
-<li><a class="link" href="https://docs.deepseek.com"  target="_blank" rel="noopener"
-    >DeepSeek Documentation</a></li>
-<li><a class="link" href="https://claude.ai"  target="_blank" rel="noopener"
-    >Claude Code Official Site</a></li>
-<li><a class="link" href="https://openai.com/api"  target="_blank" rel="noopener"
-    >OpenAI Codex API</a></li>
-<li><a class="link" href="https://huggingface.co/transformers"  target="_blank" rel="noopener"
-    >HuggingFace Transformers</a></li>
+<li><a href="https://github.com/deepseek-ai/harness">DeepSeek GitHub Repository</a></li>
+<li><a href="https://docs.deepseek.com">DeepSeek Documentation</a></li>
+<li><a href="https://claude.ai">Claude Code Official Site</a></li>
+<li><a href="https://openai.com/api">OpenAI Codex API</a></li>
+<li><a href="https://huggingface.co/transformers">HuggingFace Transformers</a></li>
 </ul>
 <hr>
 <p><em>If you found this post helpful, consider subscribing to Meydeey | Automatisation IA for more AI automation tutorials.</em></p>

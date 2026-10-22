@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Automatisation on Mišel Brzulović - Senior QA DevOps Engineer</title>
+    <link>/categories/automatisation/</link>
+    <description>Recent content in Automatisation on Mišel Brzulović - Senior QA DevOps Engineer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <managingEditor>brzulovic@gmail.com</managingEditor>
+    <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Thu, 03 Dec 2026 13:52:14 +0000</lastBuildDate>
+    <atom:link href="/categories/automatisation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Paperasse : Des skills IA pour dompter votre comptabilité et vos impôts en France</title>
+      <link>/scrapped/paperasse-skills-ia-comptabilite-francaise/</link>
+      <pubDate>Thu, 03 Dec 2026 13:52:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/paperasse-skills-ia-comptabilite-francaise/</guid>
+      <description>&lt;h2 id=&#34;introduction-à-la-phobie-administrative-20&#34;&gt;Introduction à la phobie administrative 2.0&lt;/h2&gt;&#xA;&lt;p&gt;Tenir la comptabilité d&amp;rsquo;une petite société, remplir sa déclaration d&amp;rsquo;impôts ou estimer des frais de notaire sont autant de tâches qui ont de quoi déclencher de sévères crises de phobie administrative. Heureusement, l&amp;rsquo;écosystème de l&amp;rsquo;intelligence artificielle continue d&amp;rsquo;évoluer pour s&amp;rsquo;attaquer aux complexités locales, et notamment françaises.&lt;/p&gt;&#xA;&lt;p&gt;Créé par Romain Simon, le projet &lt;strong&gt;Paperasse&lt;/strong&gt; propose des compétences (&lt;em&gt;skills&lt;/em&gt;) taillées pour des agents IA comme Claude Code, Codex, Cursor ou Mistral Vibe. Ces derniers peuvent ainsi endosser le rôle d&amp;rsquo;expert-comptable, de contrôleur fiscal, de commissaire aux comptes, de fiscaliste, de notaire ou encore de syndic de copropriété.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="introduction-à-la-phobie-administrative-20">Introduction à la phobie administrative 2.0</h2>
+<p>Tenir la comptabilité d&rsquo;une petite société, remplir sa déclaration d&rsquo;impôts ou estimer des frais de notaire sont autant de tâches qui ont de quoi déclencher de sévères crises de phobie administrative. Heureusement, l&rsquo;écosystème de l&rsquo;intelligence artificielle continue d&rsquo;évoluer pour s&rsquo;attaquer aux complexités locales, et notamment françaises.</p>
+<p>Créé par Romain Simon, le projet <strong>Paperasse</strong> propose des compétences (<em>skills</em>) taillées pour des agents IA comme Claude Code, Codex, Cursor ou Mistral Vibe. Ces derniers peuvent ainsi endosser le rôle d&rsquo;expert-comptable, de contrôleur fiscal, de commissaire aux comptes, de fiscaliste, de notaire ou encore de syndic de copropriété.</p>
+<h2 id="ce-que-contient-le-projet-paperasse">Ce que contient le projet Paperasse</h2>
+<p>Le dépôt ne se contente pas de prompts textuels. Il intègre également des scripts vérifiés pour effectuer les calculs cruciaux — des opérations que l&rsquo;on préfère généralement ne pas déléguer aveuglément à un grand modèle de langage (LLM). On y retrouve notamment :</p>
+<ul>
+<li>Le calcul de l&rsquo;impôt sur les sociétés (IS)</li>
+<li>La gestion des amortissements et de la TVA</li>
+<li>La génération de fichiers des écritures comptables (FEC), de bilans ou de factures</li>
+<li>Des connecteurs pour vos transactions Qonto et vos paiements Stripe</li>
+</ul>
+<h2 id="installation-et-test-pratique">Installation et test pratique</h2>
+<p>Pour installer et configurer l&rsquo;ensemble sur votre environnement, il suffit d&rsquo;interagir avec votre agent IA préféré à l&rsquo;aide d&rsquo;un prompt simple :</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>Installe tous les skills du repo github https://github.com/romainsimon/paperasse
+</span></span><span style="display:flex;"><span>Lance ensuite le setup pour la gestion de toute ma paperasse
+</span></span></code></pre></div><p>L&rsquo;agent se charge alors de cloner le dépôt et d&rsquo;exécuter un assistant de configuration qui vous interroge sur le nom de votre structure, votre régime de TVA et vos comptes bancaires.</p>
+<p>Lors d&rsquo;un test avec une SASU fictive (« Brioche &amp; Octets ») et un relevé bancaire minimaliste, l&rsquo;agent s&rsquo;est montré capable de trier les dépenses, de traiter des abonnements facturés à l&rsquo;étranger sans facture immédiate, et de rappeler qu&rsquo;un compte courant débiteur est strictement interdit pour le président d&rsquo;une SASU.</p>
+<h2 id="simulation-fiscale-et-limites">Simulation fiscale et limites</h2>
+<p>Le projet brille également par son agent fiscaliste, utile par exemple pour comparer le Prélèvement Forfaitaire Unique (PFU) et l&rsquo;option pour le barème progressif. Soumis à un cas pratique pour un couple pacsé, le script Python intégré a su trancher avec précision en démontrant l&rsquo;intérêt de l&rsquo;abattement de 40% sur les dividendes.</p>
+<p>Cependant, un point de vigilance s&rsquo;impose : tout repose sur des barèmes et des textes juridiques qui doivent être mis à jour régulièrement via les contributions sur le dépôt GitHub. Certains tarifs (comme ceux des notaires) peuvent parfois accuser un léger décalage s&rsquo;ils ne sont pas mis à jour en temps réel par la communauté.</p>
+<h2 id="conclusion-et-précautions">Conclusion et précautions</h2>
+<p>Bien que ce type d&rsquo;outil permette de dégrossir un travail colossal, de simuler des scénarios et de générer des factures conformes (incluant le format XML Factur-X), il ne remplacera jamais un véritable expert-comptable. Restez donc vigilants quant à la confidentialité de vos données transmises aux services IA et vérifiez toujours les montants finaux.</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>n8n Révolutionne l&#39;Automatisation avec ses Agents IA / n8n Revolutionizes Automation with AI Agents</title>
+      <link>/scrapped/n8n-revolutionne-automatisation-agents-ia/</link>
+      <pubDate>Fri, 20 Nov 2026 09:32:19 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/n8n-revolutionne-automatisation-agents-ia/</guid>
+      <description>&lt;h2 id=&#34;-version-française&#34;&gt;🇫🇷 Version Française&lt;/h2&gt;&#xA;&lt;p&gt;n8n franchit une étape majeure dans le domaine de l&amp;rsquo;automatisation low-code en intégrant nativement des agents IA capables de raisonner et d&amp;rsquo;exécuter des tâches complexes. Cette mise à jour positionne n8n comme un sérieux concurrent face aux solutions intégrées du marché.&lt;/p&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/Hu5_Z6yEhKE?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;h3 id=&#34;points-clés-et-takeaways&#34;&gt;Points Clés et Takeaways&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Autonomie accrue&lt;/strong&gt; : Les agents ne se contentent plus de suivre des workflows linéaires ; ils prennent des décisions basées sur le contexte.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Flexibilité technique&lt;/strong&gt; : Intégration transparente avec divers outils (Slack, CRM, API).&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Accessibilité&lt;/strong&gt; : Une interface visuelle qui simplifie la création de logique complexe.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;chronologie-des-moments-forts&#34;&gt;Chronologie des moments forts&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;[00:00] Introduction sur l&amp;rsquo;évolution de l&amp;rsquo;automatisation.&lt;/li&gt;&#xA;&lt;li&gt;[02:30] Démonstration des nouveaux agents IA dans n8n.&lt;/li&gt;&#xA;&lt;li&gt;[05:45] Comparaison avec les solutions concurrentes.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;plongée-technique&#34;&gt;Plongée Technique&lt;/h3&gt;&#xA;&lt;p&gt;Les agents n8n utilisent un modèle de &amp;ldquo;Chain of Thought&amp;rdquo; pour analyser les inputs utilisateurs, interroger des bases de connaissances (Vector DB) et déclencher des actions via des outils connectés.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="-version-française">🇫🇷 Version Française</h2>
+<p>n8n franchit une étape majeure dans le domaine de l&rsquo;automatisation low-code en intégrant nativement des agents IA capables de raisonner et d&rsquo;exécuter des tâches complexes. Cette mise à jour positionne n8n comme un sérieux concurrent face aux solutions intégrées du marché.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Hu5_Z6yEhKE?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h3 id="points-clés-et-takeaways">Points Clés et Takeaways</h3>
+<ul>
+<li><strong>Autonomie accrue</strong> : Les agents ne se contentent plus de suivre des workflows linéaires ; ils prennent des décisions basées sur le contexte.</li>
+<li><strong>Flexibilité technique</strong> : Intégration transparente avec divers outils (Slack, CRM, API).</li>
+<li><strong>Accessibilité</strong> : Une interface visuelle qui simplifie la création de logique complexe.</li>
+</ul>
+<h3 id="chronologie-des-moments-forts">Chronologie des moments forts</h3>
+<ul>
+<li>[00:00] Introduction sur l&rsquo;évolution de l&rsquo;automatisation.</li>
+<li>[02:30] Démonstration des nouveaux agents IA dans n8n.</li>
+<li>[05:45] Comparaison avec les solutions concurrentes.</li>
+</ul>
+<h3 id="plongée-technique">Plongée Technique</h3>
+<p>Les agents n8n utilisent un modèle de &ldquo;Chain of Thought&rdquo; pour analyser les inputs utilisateurs, interroger des bases de connaissances (Vector DB) et déclencher des actions via des outils connectés.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Exemple de déploiement n8n en docker</span>
+</span></span><span style="display:flex;"><span>docker run -it --rm --name n8n -p 5678:5678 docker.n8n.io/n8nio/n8n
+</span></span></code></pre></div><h2 id="-english-version">🇬🇧 English Version</h2>
+<p>n8n has taken a massive leap in the low-code automation space by natively integrating AI agents capable of complex reasoning and task execution. This update establishes n8n as a formidable contender against existing market solutions.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Hu5_Z6yEhKE?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h3 id="executive-summary--key-takeaways">Executive Summary &amp; Key Takeaways</h3>
+<ul>
+<li><strong>Enhanced Autonomy</strong> : Agents no longer follow strict linear workflows; they make decisions based on the provided context.</li>
+<li><strong>Technical Flexibility</strong> : Seamless integration with various tools like Slack, CRMs, and custom APIs.</li>
+<li><strong>User Accessibility</strong> : A visual interface that simplifies the development of complex logic.</li>
+</ul>
+<h3 id="timestamped-chapter-breakdown">Timestamped Chapter Breakdown</h3>
+<ul>
+<li>[00:00] Introduction to the evolution of automation.</li>
+<li>[02:30] Demonstration of the new n8n AI agent features.</li>
+<li>[05:45] Comparative analysis with leading competitors.</li>
+</ul>
+<h3 id="deep-dive-into-ai-agents">Deep Dive into AI Agents</h3>
+<p>n8n agents leverage &ldquo;Chain of Thought&rdquo; processing to analyze user inputs, query knowledge bases (Vector DBs), and trigger actions through connected tools, effectively acting as an autonomous workforce.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Quick n8n deployment via Docker</span>
+</span></span><span style="display:flex;"><span>docker run -it --rm --name n8n -p 5678:5678 docker.n8n.io/n8nio/n8n
+</span></span></code></pre></div>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

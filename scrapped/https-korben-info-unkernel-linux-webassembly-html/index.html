@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+
+<body class="bg-gray-900 text-white min-h-screen">
+    
+    <div class="bg-animation" id="bgAnimation"></div>
+
+    
+    <div class="container mx-auto px-4 py-12 max-w">
+        
+        <a href="/"
+            class="inline-flex items-center text-sm opacity-60 hover:opacity-100 transition-opacity mb-8">
+            <i class="fas fa-arrow-left mr-2"></i> Back to Linktree
+        </a>
+
+        <article class="bg-white bg-opacity-5 backdrop-blur-lg rounded-3xl p-8 border border-white border-opacity-10">
+            <header class="mb-8">
+                <h1 class="text-4xl font-bold mb-4">https://korben.info/unkernel-linux-webassembly.html</h1>
+                <div class="flex items-center text-sm opacity-60 space-x-4">
+                    <span><i class="far fa-calendar-alt mr-2"></i>December 2, 2026</span>
+                    <span><i class="far fa-clock mr-2"></i>7 min read</span>
+                </div>
+                
+                <div class="flex flex-wrap gap-2 mt-4">
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#transcript</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#french</span>
+                    
+                </div>
+                
+            </header>
+
+            <div
+                class="prose prose-invert max-w-none prose-h2:text-2xl prose-h3:text-xl prose-a:text-blue-400 hover:prose-a:underline">
+                <h2 id="transcription-complète-de-la-vidéo">Transcription complète de la vidéo</h2>
+<p>Title: unkernel - 4 vrais usages pour un Linux en WebAssembly</p>
+<p>URL Source: <a href="https://korben.info/unkernel-linux-webassembly.html">https://korben.info/unkernel-linux-webassembly.html</a></p>
+<p>Published Time: 2026-11-30T07:56:01+01:00</p>
+<p>Markdown Content:
+<a href="https://github.com/pithings/unkernel">unkernel</a>, c&rsquo;est le noyau Linux, le vrai de vrai 100% pur porc, compilé en un seul module WebAssembly ! Tout y est supporté, les appels système, l&rsquo;ordonnanceur, la gestion mémoire, ext4 et la pile TCP/IP qui tournent donc en code compilé. Ne restent que les programmes qui sont émulés mais comme il s&rsquo;agit de binaires aarch64 qui n&rsquo;ont pas été modifiés d&rsquo;un octet, les paquets d&rsquo;Alpine et de Debian s&rsquo;installent et tournent à l&rsquo;identique, tels quels !</p>
+<p>Alors évidemment, du Linux dans un navigateur, je pense que vous avez déjà tous vu passer ça et ça ne vous impressionne pas. Je pense par exemple à <a href="https://github.com/leaningtech/webvm">WebVM</a> qui fait tourner une Debian non modifiée dans le navigateur sauf que son moteur CheerpX n&rsquo;est gratuit que pour les particuliers, les projets libres et les évaluations.</p>
+<p>Pour tout autre usage en entreprise, ou pour héberger CheerpX chez soi, faudra passer à la caisse pour la version commerciale. Alors qu&rsquo;unkernel, lui, est sous licence GPL, avec un SDK sous licence MIT, sans moteur fermé ni clé de licence. Bref, c&rsquo;est que du bonheur, surtout qu&rsquo;il tourne aussi bien dans le navigateur comme je vous le disais, que dans Node, sans avoir recours à un hyperviseur, sans démon à lancer au préalable et même sans avoir besoin de ces fichus droits admin.</p>
+<p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-2.png" alt="Image 1"></p>
+<p><em>Les programmes aarch64 tournent sur l&rsquo;émulateur kwemu, qui rend la main au noyau Linux compilé en wasm</em></p>
+<p>Mais alors à quoi ça sert en vrai ???</p>
+<p>Je me suis posé la question, et j&rsquo;ai imaginé 4 usages qui pourraient vous donner des idées.</p>
+<h2 id="un-linux-jetable-dans-un-onglet">Un Linux jetable dans un onglet</h2>
+<p>Le plus simple, c&rsquo;est d&rsquo;ouvrir directement <a href="https://unkernel.dev/">unkernel.dev</a>. Cette page téléchargera alors une dizaine de mégas, puis un petit bureau s&rsquo;affichera avec une distrib Alpine dans son Terminal. Il vous faut juste un navigateur qui gère JSPI, c&rsquo;est-à-dire Chrome, Edge, Firefox, Safari 27, et ça marche aussi sur les smartphones.</p>
+<p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-1.jpg" alt="Image 2"></p>
+<p>Ensuite, bah c&rsquo;est un Linux comme un autre. Un <code>apk add</code> installe ce que vous voulez depuis les miroirs habituels d&rsquo;Alpine, et si vous tapez une commande absente comme <code>htop</code>, son paquet s&rsquo;installe tout seul. Vos modifs sont également sauvegardées dans le navigateur d&rsquo;une visite à l&rsquo;autre, et si vous préférez repartir d&rsquo;un système neuf à chaque fois, ajoutez simplement le paramètre <code>?data=0</code> à l&rsquo;url.</p>
+<p>Vous pouvez même choisir une Debian dans les options si vous préférez :</p>
+<p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-3.png" alt="Image 3"></p>
+<p>Seul truc à savoir c&rsquo;est qu&rsquo;un navigateur ne sait pas ouvrir de connexion TCP brute, donc le réseau de votre Linux devra passer par un proxy Wisp. Celui utilisé par ce site est donc celui de l&rsquo;auteur et si je vous le précise c&rsquo;est parce que ce proxy voit tous les noms d&rsquo;hôtes et les ports que vous contactez, ainsi que le contenu en HTTP simple. Par contre, le TLS (donc HTTPS) reste bien chiffré de bout en bout.</p>
+<p>Après si ça vous gêne, vous pouvez faire pointer le paramètre <code>?wisp=</code> vers votre propre proxy, ou couper carrément le réseau avec le paramètre <code>?net=0</code>.</p>
+<h2 id="lancer-un-outil-linux-sur-vos-fichiers">Lancer un outil Linux sur vos fichiers</h2>
+<p>Second usage, et c&rsquo;est là que ça devient vraiment pratique, c&rsquo;est qu&rsquo;avec Node, une seule commande démarre Alpine directement dans votre terminal, avec un réseau qui passe alors par les sockets de la machine. Le premier lancement téléchargera l&rsquo;image d&rsquo;Alpine (soit environ 4 Mo) et la gardera bien au chaud dans le dossier <code>~/.cache/unkernel</code>.</p>
+<pre tabindex="0"><code>npx unkernel
+</code></pre><p>L&rsquo;option <code>--mount</code> monte ensuite le dossier courant dans l&rsquo;hôte, et le suffixe <code>:ro</code> le passe en lecture seule. Pour mon essai, j&rsquo;ai donc écrit un petit script qui boucle sur la sortie de <code>ls</code>, le genre de truc que <a href="https://korben.info/shellcheck-controlez-et-ameliorez-la-qualite-de-vos-scripts-shell.html">l&rsquo;analyseur ShellCheck</a> adore détester, et je voulais vérifier son fonctionnement sans rien avoir à installer sur mon Mac.</p>
+<p>Le paramètre <code>--input</code> permet donc de taper les commandes à votre place (le chiffre entre accolades, c&rsquo;est l&rsquo;attente avant chaque ligne) et <code>--timeout</code> coupe tout si ça traînasse :</p>
+<pre tabindex="0"><code>npx unkernel --mount .:/work:ro --timeout 240 --input &#39;{6}shellcheck --version\n{45}shellcheck /work/deploy.sh &amp;&amp; poweroff || reboot\n&#39;
+</code></pre><p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-4.png" alt="Image 4"></p>
+<p>Comme shellcheck n&rsquo;est pas installé, la première commande (<em>shellcheck &ndash;version</em>) déclenche son installation, puis la seconde (<em>shellcheck /work/deploy.sh</em>) sort ses alertes sur le script.</p>
+<p>Et l&rsquo;astuce est en bout de ligne puisque le code de sortie d&rsquo;unkernel décrit l&rsquo;état de la machine : 0 pour une extinction, 2 pour un redémarrage. Donc ce &ldquo;<code>*&amp;&amp; poweroff || reboot*</code>&rdquo; transformera le verdict de shellcheck en 0 ou 2 côté Mac pour savoir si la commande a été un échec ou une réussite.</p>
+<p>Par contre, si Docker tourne déjà sur votre machine, gardez-le pour ce genre de tâche car les programmes qui font beaucoup de calcul restent nettement plus lents avec unkernel qu&rsquo;en natif&hellip; unkernel, c&rsquo;est plutôt prévu pour les ordis où vous n&rsquo;avez que Node sous la main, et pas les droits pour installer le reste&hellip;</p>
+<h2 id="joindre-un-serveur-linux-depuis-le-mac">Joindre un serveur Linux depuis le Mac</h2>
+<p>Comme je vous l&rsquo;ai expliqué, l&rsquo;hôte n&rsquo;accepte aucune connexion réseau entrante, mais <code>--forward</code> permet de contourner le problème en passant par vsock, c&rsquo;est-à-dire un canal direct entre l&rsquo;hôte et l&rsquo;invité. Ici, le port 8000 du Mac renvoie vers le port 8080 d&rsquo;Alpine, avec le même dossier monté, et dans le shell d&rsquo;Alpine, vous installez alors Python puis vous lancez son petit serveur web sur ce dossier OKLM :</p>
+<pre tabindex="0"><code>npx unkernel --mount .:/work:ro --forward 8000:8080
+
+# puis dans le shell d&#39;Alpine
+sudo apk add python3
+python3 -m http.server 8080 -d /work
+</code></pre><p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-5.png" alt="Image 5">Image générée/modifiée par IA</p>
+<p>Ainsi, un <code>curl http://127.0.0.1:8000/index.html</code> depuis le Mac, ou la même adresse dans votre navigateur, affichera alors la page servie par Alpine, et les logs de Python noteront bien la requête. C&rsquo;est donc super pratique pour voir comment un service se comporte sur un vrai Linux sans rien laisser traîner, puisque sans l&rsquo;option <code>--data</code>, tout ce que vous changez dans le système Alpine disparaitra après l&rsquo;extinction.</p>
+<h2 id="embarquer-linux-dans-votre-propre-code">Embarquer Linux dans votre propre code</h2>
+<p>Le dernier usage est celui où la licence dont je vous parlais en intro fait toute la différence. En effet, le paquet npm <code>unkernel</code> est un SDK TypeScript sans aucune dépendance, qui est capable de faire tourner le même fichier de noyau dans Node et dans le navigateur. <code>vm.exec()</code> lance ainsi un programme de l&rsquo;hôte et vous affiche sa sortie ainsi que son code de retour. Et bien sûr les montages que vous pourrez faire acceptent un simple objet JavaScript ou un <code>MemoryFs</code> que vous relisez ensuite depuis l&rsquo;hôte. Voici un exemple :</p>
+<pre tabindex="0"><code>import { createKernel, fetchDistro, MemoryFs } from &#34;unkernel&#34;;
+
+const sortie = new MemoryFs();
+const vm = await createKernel({
+  distro: await fetchDistro(&#34;alpine&#34;),
+  mounts: { &#34;/mnt/entree&#34;: { &#34;notes.txt&#34;: &#34;un\ndeux\ntrois\n&#34; }, &#34;/mnt/sortie&#34;: sortie },
+});
+const { stdout, exitCode } = await vm.exec(&#34;sh&#34;, [&#34;-c&#34;,
+  &#34;wc -l &lt; /mnt/entree/notes.txt; sha256sum /mnt/entree/notes.txt &gt; /mnt/sortie/empreinte.txt&#34;]);
+console.log(stdout.trim(), exitCode); // 3 0
+console.log(sortie.readText(&#34;/empreinte.txt&#34;));
+</code></pre><p>Et c&rsquo;est super rapide puisque l&rsquo;invite d&rsquo;Alpine apparaît 0,3 seconde après le lancement de Node. Ça permet donc de donner un vrai shell Linux à un agent IA sans lui ouvrir votre disque ou de glisser un terminal qui marche pour de vrai dans une doc de formation. Dans le navigateur, il faudra par contre héberger vous-même l&rsquo;image de la distribution et, si votre Linux doit sortir sur le Net, votre propre proxy Wisp.</p>
+<p>Et tout ceci n&rsquo;est pas QUE de la théorie puisque <a href="https://korben.info/trynix-tester-paquet-nix-navigateur.html">Trynix, le site de paquets Nix</a> dont je vous ai parlé en septembre, en a déjà fait son moteur par défaut, avec un QEMU compilé en wasm qui reste là en sidekick pour les binaires x86_64 et les navigateurs sans JSPI. Mais en tout cas, de ce qu&rsquo;ils racontent, le premier lancement d&rsquo;un gros binaire y est environ dix fois plus rapide.</p>
+<p>Voilà, gardez juste en tête que le projet est tout jeune, donc si une option a bougé d&rsquo;ici à ce que vous lisiez ces lignes, un <code>npx unkernel --help</code> vous reprécisera tout bien mieux que mon article !</p>
+<p>Amusez-vous bien !</p>
+<p>Source : <a href="https://unkernel.dev/">unkernel.dev</a></p>
+
+            </div>
+        </article>
+
+        <footer class="mt-12 text-center text-xs opacity-40">
+            © 2026 Mišel Brzulović | Built with Hugo
+        </footer>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

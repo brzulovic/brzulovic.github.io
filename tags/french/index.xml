@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>French on Mišel Brzulović - Senior QA DevOps Engineer</title>
+    <link>/tags/french/</link>
+    <description>Recent content in French on Mišel Brzulović - Senior QA DevOps Engineer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <managingEditor>brzulovic@gmail.com</managingEditor>
+    <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Thu, 03 Dec 2026 13:51:10 +0000</lastBuildDate>
+    <atom:link href="/tags/french/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Paperasse - Des skills IA pour votre compta et vos impôts</title>
+      <link>/scrapped/paperasse-des-skills-ia-pour-votre-compta-et-vos-imp-ts/</link>
+      <pubDate>Thu, 03 Dec 2026 13:51:10 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/paperasse-des-skills-ia-pour-votre-compta-et-vos-imp-ts/</guid>
+      <description>&lt;h2 id=&#34;transcription-complète-de-la-vidéo&#34;&gt;Transcription complète de la vidéo&lt;/h2&gt;&#xA;&lt;p&gt;J&amp;rsquo;adore la France, mais même si la vie y est difficile. Pourquoi? Simplement à cause de l&amp;rsquo;administratif et de la paperasse. En tant que phobique administratif, c&amp;rsquo;est vraiment ce qui me fait regarder de près l&amp;rsquo;expatriation, loool.&lt;/p&gt;&#xA;&lt;p&gt;Tenir la compta d&amp;rsquo;une petite société, remplir sa déclaration d&amp;rsquo;impôts, estimer les frais de notaire d&amp;rsquo;un appart&amp;hellip; Bref, la fucking paperasse a de quoi déclencher de sévère crises de &lt;a href=&#34;https://korben.info/phobie-administrative.html&#34;&gt;phobie administrative&lt;/a&gt; chez tout le monde. Alors pour nous aider, mon nouveau héro du jour, Romain Simon, a créé &amp;ldquo;&lt;a href=&#34;https://github.com/romainsimon/paperasse&#34;&gt;Paperasse&lt;/a&gt;&amp;rdquo;, des skills pour agents IA que Claude Code, Codex, Cursor ou Mistral Vibe peuvent consulter pour endosser le rôle d&amp;rsquo;expert-comptable, de contrôleur fiscal, de commissaire aux comptes, de fiscaliste, de notaire ou encore de syndic de copro.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="transcription-complète-de-la-vidéo">Transcription complète de la vidéo</h2>
+<p>J&rsquo;adore la France, mais même si la vie y est difficile. Pourquoi? Simplement à cause de l&rsquo;administratif et de la paperasse. En tant que phobique administratif, c&rsquo;est vraiment ce qui me fait regarder de près l&rsquo;expatriation, loool.</p>
+<p>Tenir la compta d&rsquo;une petite société, remplir sa déclaration d&rsquo;impôts, estimer les frais de notaire d&rsquo;un appart&hellip; Bref, la fucking paperasse a de quoi déclencher de sévère crises de <a href="https://korben.info/phobie-administrative.html">phobie administrative</a> chez tout le monde. Alors pour nous aider, mon nouveau héro du jour, Romain Simon, a créé &ldquo;<a href="https://github.com/romainsimon/paperasse">Paperasse</a>&rdquo;, des skills pour agents IA que Claude Code, Codex, Cursor ou Mistral Vibe peuvent consulter pour endosser le rôle d&rsquo;expert-comptable, de contrôleur fiscal, de commissaire aux comptes, de fiscaliste, de notaire ou encore de syndic de copro.</p>
+<p><img src="https://korben.info/paperasse-skills-ia-comptabilite-francaise/paperasse-skills-ia-comptabilite-francaise-1.png" alt="Image 1"></p>
+<p>Son dépôt contient également des scripts vérifiés pour tout ce qui est calculs importants. En effet, ce sont des choses qu&rsquo;on ne veut surtout pas confier à un LLM. Je pense au calcul de l&rsquo;impôt sur les sociétés, aux amortissements, à la TVA, ou encore sortir un fichier des écritures comptables, un bilan ou une facture. Le projet Paperasse contient aussi des connecteurs pour vos transactions Qonto et vos paiements Stripe.</p>
+<p>Voilà, donc si, comme moi, vous êtes en détresse émotionnelle dès que vous recevez un courrier de l&rsquo;administration française, je vous invite à installer ce projet en donnant tout simplement ce prompt à votre agent IA préféré :</p>
+<pre tabindex="0"><code>Installe tous les skills du repo github https://github.com/romainsimon/paperasse
+Lance ensuite le setup pour la gestion de toute ma paperasse
+</code></pre><p>L&rsquo;agent clonera alors le dépôt et lancera un setup qui vous demandera le nom de votre société, votre régime de TVA et vos comptes bancaires. Pour mes tests, j&rsquo;ai donc inventé une SASU, Brioche &amp; Octets, avec un relevé bancaire de huit lignes bidon, et j&rsquo;ai lancé Claude Code dessus avec le skill comptable, dans un environnement vierge.</p>
+<p>En 6 minutes, il a immobilisé l&rsquo;ordinateur portable au lieu de le passer en charge, traité l&rsquo;abonnement logiciel facturé depuis l&rsquo;Irlande en deux scénarios faute de facture pour trancher, et rangé le retrait au distributeur en compte d&rsquo;attente, en rappelant qu&rsquo;un compte courant débiteur est interdit au président d&rsquo;une SASU.</p>
+<p>Côté factures, le script de validation a refusé ma première tentative, à laquelle il manquait le SIREN du client et le numéro de TVA intracommunautaire de ma boîte. Une fois corrigée, le générateur m&rsquo;a sorti un PDF qui embarque son fichier XML Factur-X.</p>
+<p><img src="https://korben.info/paperasse-skills-ia-comptabilite-francaise/paperasse-skills-ia-comptabilite-francaise-2.png" alt="Image 2"></p>
+<p><em>La facture de ma fausse SASU, une fois le SIREN du client et mon numéro de TVA ajoutés</em></p>
+<p>L&rsquo;agent fiscaliste, quant à lui, ce sera plus à même de vous aider si vous êtes un particulier. Je lui ai soumis un couple pacsé imaginaire avec un enfant, 65 000 € de salaires et 2 000 € de dividendes, en lui demandant si l&rsquo;option pour le barème battait le PFU. Il a lancé son script Python sur les deux cas et conclu que oui, de 124 €, parce qu&rsquo;avec un taux marginal de 11 %, l&rsquo;abattement de 40 % et la CSG déductible font descendre l&rsquo;impôt sur ces dividendes sous les 12,8 % du PFU. J&rsquo;ai refait le calcul à la main, ça tombe juste.</p>
+<p><img src="https://korben.info/paperasse-skills-ia-comptabilite-francaise/paperasse-skills-ia-comptabilite-francaise-3.png" alt="Image 3"></p>
+<p><em>Le fiscaliste compare PFU et option barème pour un couple pacsé imaginaire</em></p>
+<p>Par contre, tout ça repose sur des barèmes qu&rsquo;il faut tenir à jour, et c&rsquo;est là que ça coince. En effet, ces mises à jour reposent sur les issues acceptées ou non sur le projet GitHub. Par exemple, y&rsquo;en a une qui est ouverte depuis fin août qui montre que le skill &ldquo;notaire&rdquo; calcule encore les émoluments de vente avec le tarif de 2016 alors que ça a changé depuis le 1er janvier 2021, et malheureusement, que les évaluations automatiques du projet valident ces calculs faux. Le correctif a bien été proposé, comme d&rsquo;autres mais aucun n&rsquo;a été fusionnée depuis le 11 juillet.</p>
+<p>Donc voilà, c&rsquo;est un super projet, mais il faudrait encore que ça suive un petit peu derrière donc utilisez-le mais en prenant soin de bien vérifier quand même les montants / tarifs / règles sont à jour.</p>
+<p>Reste maintenant la question de vos données&hellip; En effet, vos PDF et tout ce qui concerne vos données vont partir chez le service IA que vous utilisez. Donc ça, il faut en avoir conscience même si je sais que derrière, en général, les comptables mettent tout sur des drives mal sécurisés, et que prochainement la facturation électronique va faire leaker ça dans tous les sens.</p>
+<p>Mais bon, quoi qu&rsquo;il en soit, tout ceci ne remplacera jamais un expert-comptable, donc voilà, amusez-vous, testez-le, dégrossissez vos questions avec ça, faites des simulations&hellip;etc mais ne lui faites pas 100 % confiance.</p>
+<p>Source : <a href="https://github.com/romainsimon/paperasse">GitHub</a></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>https://korben.info/unkernel-linux-webassembly.html</title>
+      <link>/scrapped/https-korben-info-unkernel-linux-webassembly-html/</link>
+      <pubDate>Wed, 02 Dec 2026 14:01:51 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/https-korben-info-unkernel-linux-webassembly-html/</guid>
+      <description>&lt;h2 id=&#34;transcription-complète-de-la-vidéo&#34;&gt;Transcription complète de la vidéo&lt;/h2&gt;&#xA;&lt;p&gt;Title: unkernel - 4 vrais usages pour un Linux en WebAssembly&lt;/p&gt;&#xA;&lt;p&gt;URL Source: &lt;a href=&#34;https://korben.info/unkernel-linux-webassembly.html&#34;&gt;https://korben.info/unkernel-linux-webassembly.html&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Published Time: 2026-11-30T07:56:01+01:00&lt;/p&gt;&#xA;&lt;p&gt;Markdown Content:&#xA;&lt;a href=&#34;https://github.com/pithings/unkernel&#34;&gt;unkernel&lt;/a&gt;, c&amp;rsquo;est le noyau Linux, le vrai de vrai 100% pur porc, compilé en un seul module WebAssembly ! Tout y est supporté, les appels système, l&amp;rsquo;ordonnanceur, la gestion mémoire, ext4 et la pile TCP/IP qui tournent donc en code compilé. Ne restent que les programmes qui sont émulés mais comme il s&amp;rsquo;agit de binaires aarch64 qui n&amp;rsquo;ont pas été modifiés d&amp;rsquo;un octet, les paquets d&amp;rsquo;Alpine et de Debian s&amp;rsquo;installent et tournent à l&amp;rsquo;identique, tels quels !&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="transcription-complète-de-la-vidéo">Transcription complète de la vidéo</h2>
+<p>Title: unkernel - 4 vrais usages pour un Linux en WebAssembly</p>
+<p>URL Source: <a href="https://korben.info/unkernel-linux-webassembly.html">https://korben.info/unkernel-linux-webassembly.html</a></p>
+<p>Published Time: 2026-11-30T07:56:01+01:00</p>
+<p>Markdown Content:
+<a href="https://github.com/pithings/unkernel">unkernel</a>, c&rsquo;est le noyau Linux, le vrai de vrai 100% pur porc, compilé en un seul module WebAssembly ! Tout y est supporté, les appels système, l&rsquo;ordonnanceur, la gestion mémoire, ext4 et la pile TCP/IP qui tournent donc en code compilé. Ne restent que les programmes qui sont émulés mais comme il s&rsquo;agit de binaires aarch64 qui n&rsquo;ont pas été modifiés d&rsquo;un octet, les paquets d&rsquo;Alpine et de Debian s&rsquo;installent et tournent à l&rsquo;identique, tels quels !</p>
+<p>Alors évidemment, du Linux dans un navigateur, je pense que vous avez déjà tous vu passer ça et ça ne vous impressionne pas. Je pense par exemple à <a href="https://github.com/leaningtech/webvm">WebVM</a> qui fait tourner une Debian non modifiée dans le navigateur sauf que son moteur CheerpX n&rsquo;est gratuit que pour les particuliers, les projets libres et les évaluations.</p>
+<p>Pour tout autre usage en entreprise, ou pour héberger CheerpX chez soi, faudra passer à la caisse pour la version commerciale. Alors qu&rsquo;unkernel, lui, est sous licence GPL, avec un SDK sous licence MIT, sans moteur fermé ni clé de licence. Bref, c&rsquo;est que du bonheur, surtout qu&rsquo;il tourne aussi bien dans le navigateur comme je vous le disais, que dans Node, sans avoir recours à un hyperviseur, sans démon à lancer au préalable et même sans avoir besoin de ces fichus droits admin.</p>
+<p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-2.png" alt="Image 1"></p>
+<p><em>Les programmes aarch64 tournent sur l&rsquo;émulateur kwemu, qui rend la main au noyau Linux compilé en wasm</em></p>
+<p>Mais alors à quoi ça sert en vrai ???</p>
+<p>Je me suis posé la question, et j&rsquo;ai imaginé 4 usages qui pourraient vous donner des idées.</p>
+<h2 id="un-linux-jetable-dans-un-onglet">Un Linux jetable dans un onglet</h2>
+<p>Le plus simple, c&rsquo;est d&rsquo;ouvrir directement <a href="https://unkernel.dev/">unkernel.dev</a>. Cette page téléchargera alors une dizaine de mégas, puis un petit bureau s&rsquo;affichera avec une distrib Alpine dans son Terminal. Il vous faut juste un navigateur qui gère JSPI, c&rsquo;est-à-dire Chrome, Edge, Firefox, Safari 27, et ça marche aussi sur les smartphones.</p>
+<p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-1.jpg" alt="Image 2"></p>
+<p>Ensuite, bah c&rsquo;est un Linux comme un autre. Un <code>apk add</code> installe ce que vous voulez depuis les miroirs habituels d&rsquo;Alpine, et si vous tapez une commande absente comme <code>htop</code>, son paquet s&rsquo;installe tout seul. Vos modifs sont également sauvegardées dans le navigateur d&rsquo;une visite à l&rsquo;autre, et si vous préférez repartir d&rsquo;un système neuf à chaque fois, ajoutez simplement le paramètre <code>?data=0</code> à l&rsquo;url.</p>
+<p>Vous pouvez même choisir une Debian dans les options si vous préférez :</p>
+<p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-3.png" alt="Image 3"></p>
+<p>Seul truc à savoir c&rsquo;est qu&rsquo;un navigateur ne sait pas ouvrir de connexion TCP brute, donc le réseau de votre Linux devra passer par un proxy Wisp. Celui utilisé par ce site est donc celui de l&rsquo;auteur et si je vous le précise c&rsquo;est parce que ce proxy voit tous les noms d&rsquo;hôtes et les ports que vous contactez, ainsi que le contenu en HTTP simple. Par contre, le TLS (donc HTTPS) reste bien chiffré de bout en bout.</p>
+<p>Après si ça vous gêne, vous pouvez faire pointer le paramètre <code>?wisp=</code> vers votre propre proxy, ou couper carrément le réseau avec le paramètre <code>?net=0</code>.</p>
+<h2 id="lancer-un-outil-linux-sur-vos-fichiers">Lancer un outil Linux sur vos fichiers</h2>
+<p>Second usage, et c&rsquo;est là que ça devient vraiment pratique, c&rsquo;est qu&rsquo;avec Node, une seule commande démarre Alpine directement dans votre terminal, avec un réseau qui passe alors par les sockets de la machine. Le premier lancement téléchargera l&rsquo;image d&rsquo;Alpine (soit environ 4 Mo) et la gardera bien au chaud dans le dossier <code>~/.cache/unkernel</code>.</p>
+<pre tabindex="0"><code>npx unkernel
+</code></pre><p>L&rsquo;option <code>--mount</code> monte ensuite le dossier courant dans l&rsquo;hôte, et le suffixe <code>:ro</code> le passe en lecture seule. Pour mon essai, j&rsquo;ai donc écrit un petit script qui boucle sur la sortie de <code>ls</code>, le genre de truc que <a href="https://korben.info/shellcheck-controlez-et-ameliorez-la-qualite-de-vos-scripts-shell.html">l&rsquo;analyseur ShellCheck</a> adore détester, et je voulais vérifier son fonctionnement sans rien avoir à installer sur mon Mac.</p>
+<p>Le paramètre <code>--input</code> permet donc de taper les commandes à votre place (le chiffre entre accolades, c&rsquo;est l&rsquo;attente avant chaque ligne) et <code>--timeout</code> coupe tout si ça traînasse :</p>
+<pre tabindex="0"><code>npx unkernel --mount .:/work:ro --timeout 240 --input &#39;{6}shellcheck --version\n{45}shellcheck /work/deploy.sh &amp;&amp; poweroff || reboot\n&#39;
+</code></pre><p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-4.png" alt="Image 4"></p>
+<p>Comme shellcheck n&rsquo;est pas installé, la première commande (<em>shellcheck &ndash;version</em>) déclenche son installation, puis la seconde (<em>shellcheck /work/deploy.sh</em>) sort ses alertes sur le script.</p>
+<p>Et l&rsquo;astuce est en bout de ligne puisque le code de sortie d&rsquo;unkernel décrit l&rsquo;état de la machine : 0 pour une extinction, 2 pour un redémarrage. Donc ce &ldquo;<code>*&amp;&amp; poweroff || reboot*</code>&rdquo; transformera le verdict de shellcheck en 0 ou 2 côté Mac pour savoir si la commande a été un échec ou une réussite.</p>
+<p>Par contre, si Docker tourne déjà sur votre machine, gardez-le pour ce genre de tâche car les programmes qui font beaucoup de calcul restent nettement plus lents avec unkernel qu&rsquo;en natif&hellip; unkernel, c&rsquo;est plutôt prévu pour les ordis où vous n&rsquo;avez que Node sous la main, et pas les droits pour installer le reste&hellip;</p>
+<h2 id="joindre-un-serveur-linux-depuis-le-mac">Joindre un serveur Linux depuis le Mac</h2>
+<p>Comme je vous l&rsquo;ai expliqué, l&rsquo;hôte n&rsquo;accepte aucune connexion réseau entrante, mais <code>--forward</code> permet de contourner le problème en passant par vsock, c&rsquo;est-à-dire un canal direct entre l&rsquo;hôte et l&rsquo;invité. Ici, le port 8000 du Mac renvoie vers le port 8080 d&rsquo;Alpine, avec le même dossier monté, et dans le shell d&rsquo;Alpine, vous installez alors Python puis vous lancez son petit serveur web sur ce dossier OKLM :</p>
+<pre tabindex="0"><code>npx unkernel --mount .:/work:ro --forward 8000:8080
+
+# puis dans le shell d&#39;Alpine
+sudo apk add python3
+python3 -m http.server 8080 -d /work
+</code></pre><p><img src="https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-5.png" alt="Image 5">Image générée/modifiée par IA</p>
+<p>Ainsi, un <code>curl http://127.0.0.1:8000/index.html</code> depuis le Mac, ou la même adresse dans votre navigateur, affichera alors la page servie par Alpine, et les logs de Python noteront bien la requête. C&rsquo;est donc super pratique pour voir comment un service se comporte sur un vrai Linux sans rien laisser traîner, puisque sans l&rsquo;option <code>--data</code>, tout ce que vous changez dans le système Alpine disparaitra après l&rsquo;extinction.</p>
+<h2 id="embarquer-linux-dans-votre-propre-code">Embarquer Linux dans votre propre code</h2>
+<p>Le dernier usage est celui où la licence dont je vous parlais en intro fait toute la différence. En effet, le paquet npm <code>unkernel</code> est un SDK TypeScript sans aucune dépendance, qui est capable de faire tourner le même fichier de noyau dans Node et dans le navigateur. <code>vm.exec()</code> lance ainsi un programme de l&rsquo;hôte et vous affiche sa sortie ainsi que son code de retour. Et bien sûr les montages que vous pourrez faire acceptent un simple objet JavaScript ou un <code>MemoryFs</code> que vous relisez ensuite depuis l&rsquo;hôte. Voici un exemple :</p>
+<pre tabindex="0"><code>import { createKernel, fetchDistro, MemoryFs } from &#34;unkernel&#34;;
+
+const sortie = new MemoryFs();
+const vm = await createKernel({
+  distro: await fetchDistro(&#34;alpine&#34;),
+  mounts: { &#34;/mnt/entree&#34;: { &#34;notes.txt&#34;: &#34;un\ndeux\ntrois\n&#34; }, &#34;/mnt/sortie&#34;: sortie },
+});
+const { stdout, exitCode } = await vm.exec(&#34;sh&#34;, [&#34;-c&#34;,
+  &#34;wc -l &lt; /mnt/entree/notes.txt; sha256sum /mnt/entree/notes.txt &gt; /mnt/sortie/empreinte.txt&#34;]);
+console.log(stdout.trim(), exitCode); // 3 0
+console.log(sortie.readText(&#34;/empreinte.txt&#34;));
+</code></pre><p>Et c&rsquo;est super rapide puisque l&rsquo;invite d&rsquo;Alpine apparaît 0,3 seconde après le lancement de Node. Ça permet donc de donner un vrai shell Linux à un agent IA sans lui ouvrir votre disque ou de glisser un terminal qui marche pour de vrai dans une doc de formation. Dans le navigateur, il faudra par contre héberger vous-même l&rsquo;image de la distribution et, si votre Linux doit sortir sur le Net, votre propre proxy Wisp.</p>
+<p>Et tout ceci n&rsquo;est pas QUE de la théorie puisque <a href="https://korben.info/trynix-tester-paquet-nix-navigateur.html">Trynix, le site de paquets Nix</a> dont je vous ai parlé en septembre, en a déjà fait son moteur par défaut, avec un QEMU compilé en wasm qui reste là en sidekick pour les binaires x86_64 et les navigateurs sans JSPI. Mais en tout cas, de ce qu&rsquo;ils racontent, le premier lancement d&rsquo;un gros binaire y est environ dix fois plus rapide.</p>
+<p>Voilà, gardez juste en tête que le projet est tout jeune, donc si une option a bougé d&rsquo;ici à ce que vous lisiez ces lignes, un <code>npx unkernel --help</code> vous reprécisera tout bien mieux que mon article !</p>
+<p>Amusez-vous bien !</p>
+<p>Source : <a href="https://unkernel.dev/">unkernel.dev</a></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>IA : pourquoi OVH se lance face à Mistral 💥</title>
+      <link>/scrapped/ia-pourquoi-ovh-se-lance-face-mistral/</link>
+      <pubDate>Sun, 29 Nov 2026 18:38:17 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/ia-pourquoi-ovh-se-lance-face-mistral/</guid>
+      <description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/3aMVA7pI6aM?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;h2 id=&#34;transcription-complète-de-la-vidéo&#34;&gt;Transcription complète de la vidéo&lt;/h2&gt;&#xA;&lt;p&gt;Title: IA : pourquoi OVH se lance face à Mistral 💥&lt;/p&gt;&#xA;&lt;p&gt;URL Source: &lt;a href=&#34;https://www.youtube.com/watch?v=3aMVA7pI6aM&#34;&gt;https://www.youtube.com/watch?v=3aMVA7pI6aM&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Warning: Target URL returned error 401: Unauthorized&lt;/p&gt;&#xA;&lt;p&gt;Markdown Content:&#xA;Back &lt;a href=&#34;https://www.youtube.com/&#34; title=&#34;YouTube Home&#34;&gt;&lt;img src=&#34;https://www.youtube.com/watch?v=3aMVA7pI6aM&#34; alt=&#34;Image 1&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Skip navigation&lt;/p&gt;&#xA;&lt;p&gt;Search&lt;/p&gt;&#xA;&lt;p&gt;Search with your voice&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=3aMVA7pI6aM&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://accounts.google.com/ServiceLogin?service=youtube&amp;amp;uilel=3&amp;amp;passive=true&amp;amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D3aMVA7pI6aM&amp;amp;hl=en&amp;amp;ec=65620&#34;&gt;Sign in&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/&#34; title=&#34;YouTube Home&#34;&gt;&lt;img src=&#34;https://www.youtube.com/watch?v=3aMVA7pI6aM&#34; alt=&#34;Image 2&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=3aMVA7pI6aM&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=3aMVA7pI6aM&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=3aMVA7pI6aM&#34;&gt;Video 2&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/3aMVA7pI6aM?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h2 id="transcription-complète-de-la-vidéo">Transcription complète de la vidéo</h2>
+<p>Title: IA : pourquoi OVH se lance face à Mistral 💥</p>
+<p>URL Source: <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">https://www.youtube.com/watch?v=3aMVA7pI6aM</a></p>
+<p>Warning: Target URL returned error 401: Unauthorized</p>
+<p>Markdown Content:
+Back <a href="https://www.youtube.com/" title="YouTube Home"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 1"></a></p>
+<p>Skip navigation</p>
+<p>Search</p>
+<p>Search with your voice</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://accounts.google.com/ServiceLogin?service=youtube&amp;uilel=3&amp;passive=true&amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D3aMVA7pI6aM&amp;hl=en&amp;ec=65620">Sign in</a></p>
+<p><a href="https://www.youtube.com/" title="YouTube Home"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 2"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">Video 2</a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">IA : pourquoi OVH se lance face à Mistral 💥</a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p>Tap to unmute</p>
+<p>2x</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 3"></a></p>
+<h2 id="ia--pourquoi-ovh-se-lance-face-à-mistral-">IA : pourquoi OVH se lance face à Mistral 💥</h2>
+<p>BFM Tech 28,311 views 2d ago</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p>Copy link</p>
+<p>Info</p>
+<p>Shopping</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 4"></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 5"></a></p>
+<p>If playback doesn&rsquo;t begin shortly, try restarting your device.</p>
+<p>•</p>
+<p>You&rsquo;re signed out</p>
+<p>Videos you watch may be added to the TV&rsquo;s watch history and influence TV recommendations. To avoid this, cancel and sign in to YouTube on your computer.</p>
+<p>Cancel Confirm</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p>Share</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM" title="Share link"></a>- [x] Include playlist</p>
+<p>An error occurred while retrieving sharing information. Please try again later.</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 6"></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=0s">0:00</a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a><a href="https://www.youtube.com/watch?v=cV1IXdjfv1Q"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=0s">0:00</a> / <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=0s">0:00</a></p>
+<p>Live</p>
+<p>•Watch full video</p>
+<p>•</p>
+<p>•</p>
+<p><a href="https://www.youtube.com/watch?v=QP_jJzk9C5Y">2:49 Spaniards Vote In High-Stakes Elections as Housing Crisis Dominates and Far Right Gains Ground New York Post 1.2K • 54 min ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=CU25o-ZBrnM">16:14 Cyberattack: Hackers at the heart of the Pentagon?franceinfo 70K • 9h ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=cV1IXdjfv1Q">1:20:05 IA : pourquoi OVHCloud accélère maintenant - Tech&amp;Co la Quotidienne du 19/11/2026 BFM Tech 8.8K • 9d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=GnnuxX6YWWs">11:26 How Iran turned U.S. Starlink satellites against the United States｜LCI LCI 31K • 2h ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=peNV0FYoyXU">7:58 Jonathan Lambert face à Didier Barbelivien : leur faux souvenir de lycée vire au délire On n&rsquo;est pas couché 371 • 1h ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=GMndMgrWtUw">16:07 Nouvelle Dacia Spring : l’électrique à moins de 14.300 euros mais plus vraiment “low-cost”BFM Tech 10K • 8d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=bUG55deqDXE">44:19 &ldquo;We May Have Just Nationalized Nvidia&quot;Patrick Boyle 657K • 1d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=Ol4scIWw_V4">42:47 If you use AI, watch this video (with Bruno Patino)HugoDécrypte - Grands formats 9.2K • 1h ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=n4nWU0N1_BQ">2:23 Élections législatives en Espagne : un basculement politique en vue ?TV5MONDE Info 3.9K • 1h ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=D1MI44O6MkE">9:55 The Left: François Hollande stays low-key but is lurking in the shadows franceinfo 7.4K • 7h ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=h1CvWppoSkE">25:59 Benjamin Netanyahu agrees to rotate Prime Minister position i24NEWS Français 2.2K • 1h ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=9rOl-YdF1QQ">41:14 Un smartphone extensible chez Samsung en 2028 ?BFM Tech 14K • 2d ago Live Playlist ()Mix (50+)</a></p>
+<p>Sign in to confirm you’re not a bot</p>
+<p>This helps protect our community</p>
+<p><a href="https://accounts.google.com/ServiceLogin?service=youtube&amp;uilel=3&amp;passive=true&amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253D3aMVA7pI6aM&amp;hl=en">Sign in</a><a href="https://support.google.com/youtube/answer/3037019#zippy=%2Ccheck-that-youre-signed-into-youtube">Learn more</a></p>
+<h1 id="ia--pourquoi-ovh-se-lance-face-à-mistral--1">IA : pourquoi OVH se lance face à Mistral 💥</h1>
+<p><a href="https://www.youtube.com/@BFM_Tech"><img src="https://yt3.ggpht.com/oxmQSUO2xazmjI4XG-QhrprM1wsT6Kb8e3vght9InhKbGpImM8AF5QYGWV5LlY6iMaPhzvsQEw=s48-c-k-c0x00ffffff-no-rj" alt="Image 7: BFM Tech"></a></p>
+<p><a href="https://www.youtube.com/@BFM_Tech">BFM Tech</a></p>
+<p>BFM Tech</p>
+<p>581K subscribers</p>
+<p>Subscribe</p>
+<p>Subscribed</p>
+<p>367</p>
+<p>Download</p>
+<p>28K views 2d ago<a href="https://www.youtube.com/hashtag/mistral">#mistral</a><a href="https://www.youtube.com/hashtag/ia">#ia</a><a href="https://www.youtube.com/hashtag/technology">#technology</a></p>
+<p>28,311 views • Nov 27, 2026 • #mistral #ia #technology</p>
+<p>Mistral a désormais un concurrent&hellip; français. OVHcloud a lancé son propre modèle d&rsquo;IA, Olala. Pourtant, les deux entreprises ont tenté de s&rsquo;entendre, sans parvenir à trouver un accord. …more</p>
+<p>more</p>
+<p>Transcript</p>
+<p>Follow along using the transcript.</p>
+<p>Show transcript</p>
+<p><a href="https://www.youtube.com/@BFM_Tech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 8"> ### BFM Tech 581K subscribers</a></p>
+<p><a href="https://www.youtube.com/channel/UCUaHJ0fTA-1theR8A8Polmw/videos">Videos</a><a href="https://www.youtube.com/channel/UCUaHJ0fTA-1theR8A8Polmw/about">About</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IYWdqc3c1bGM5VHlsbFJwZ3lHbjBERXxBQnJ0NjluUHdDeWFNeWZWMUp1UHI4M3doRWt3aWszMTAyVXFCWXdsYldIYWRXNzZfX1EwZFNjT1BmeXUzN1FZTE94dDU3RW9LN3Jja3RMd1R2M0pmMktKb0ctX0JVRWlIYk5t&amp;q=https%3A%2F%2Fwww.instagram.com%2Fbfm_tech%2F"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 9"> Instagram</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IYnhXOEZJaUxLbVg2UGxnaGhmRWpUcHxBQnJ0NjlrbTZrS0FlU3pMS29RR2ZaTnlwdUcwdG1DUVpiTVYtbnpxNnUtYXhKNW9OUnNwbl9pYWNJX2ttVFhpZGFQOEkzM3dJb2JiSDY4QnZabjNzTmJ1dFkxZ3lETmFFSkJR&amp;q=https%3A%2F%2Fwww.facebook.com%2Fbfmtech%3Flocale%3Dfr_FR"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 10"> Facebook</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IWmtMcE8tbTBWaU1KU3c0aWFRbjRnMHxBQnJ0NjltYVpDYzF4cTF0Ukp4RmZNQVA2VDItQUgzdVdUZGY5T3Z6VlEyVExTXzZSS0Z6a19McjN0QW95X3E5cVE5NDd6TzVUdUtoZDllbnFlbl9VR0lCVEh5VGZCX2h3Nzc2&amp;q=https%3A%2F%2Fwww.tiktok.com%2F%40bfmtech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 11"> TikTok</a></p>
+<h2 id="video-details">Video details</h2>
+<p>Date</p>
+<p>Nov 27, 2026</p>
+<p>Views</p>
+<p>28,311</p>
+<p>Likes</p>
+<p>367</p>
+<p>Show less</p>
+<p><a href="https://www.youtube.com/hashtag/mistral"></a><a href="https://www.youtube.com/hashtag/mistral">#mistral</a><a href="https://www.youtube.com/hashtag/ia">#ia</a><a href="https://www.youtube.com/hashtag/technology">#technology</a></p>
+<h1 id="ia--pourquoi-ovh-se-lance-face-à-mistral--2">IA : pourquoi OVH se lance face à Mistral 💥</h1>
+<p>28,311 views 28K views</p>
+<p>Nov 27, 2026</p>
+<p>367</p>
+<p>Download</p>
+<h2 id="comments-62">Comments 62</h2>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">Top Show featured comments</a><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">Newest Show recent comments, including potential spam</a></p>
+<h2 id="in-this-video">In this video</h2>
+<p>Transcript</p>
+<h2 id="ia--pourquoi-ovh-se-lance-face-à-mistral--3">IA : pourquoi OVH se lance face à Mistral 💥</h2>
+<p><a href="https://www.youtube.com/@BFM_Tech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 12: BFM Tech"></a></p>
+<p>BFM Tech</p>
+<p>BFM Tech</p>
+<p>367 Likes</p>
+<p>28K Views</p>
+<p>Nov 27 2026</p>
+<p>Mistral a désormais un concurrent&hellip; français. OVHcloud a lancé son propre modèle d&rsquo;IA, Olala. Pourtant, les deux entreprises ont tenté de s&rsquo;entendre, sans parvenir à trouver un accord. 💬 Octave Klaba, fondateur d&rsquo;OVHcloud 🟦 Retrouvez l&rsquo;actu high-tech et culture web en temps réel sur l’application BFM ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IYW51dy1OY0JZcWRQNkE4UzcxN09jYXxBQnJ0NjltQWpOUlJMMDVsOV92NHkxVGNRV1dMNFBpYUJWYlZZdTA1SnpBai0wX3A3bTRGVFNHa1Viam1IVGoxTDVxU3drZG1uVXJtSjM2bnc2eENwYUxvbmFuRkhzWFJQclJS&amp;q=https%3A%2F%2Fl.bfmtv.com%2FLMuL&amp;v=3aMVA7pI6aM">https://l.bfmtv.com/LMuL</a> 🔔 Abonnez-vous pour ne rien rater de BFM Tech ► <a href="https://www.youtube.com/channel/UCUsBMOIUl_ad6JUOC16DpmQ"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 13">/@bfmbusiness</a> 🎙️🎧 Nos podcasts disponibles sur toutes les plateformes d’écoutes ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWnc2eF9oSVN1SjRWTXpvZmJ6bjZFZ3xBQnJ0NjlsNWcwcjZNYTlPYUlQZGJ1UW04SlN2dFNOb1JocWdJYUwtNk0ydmhnQnJOVXZNbnpoRzRLLUYtT1lSTXI3TXRHTEw2RkpIbHQweEJ1cWVNVC1iLTdteFhSMkNZZm9J&amp;q=https%3A%2F%2Fwww.bfmtv.com%2Ftech%2Fpodcasts%2F&amp;v=3aMVA7pI6aM">https://www.bfmtv.com/tech/podcasts/</a> 🌐 Nouveautés, innovations, cybersécurité, smartphones, astuces, conseils d&rsquo;achat, tests produits et plus encore… Toute l’actu BFM Tech sur notre site ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWWtVcXg5STF6a1JNSGlwX083ZEw1THxBQnJ0NjltRnRXeVJSYmtOSzM3aFQ3TFQ2RURucnk5dXAzMGZxRzFpTnZMOEQ5dW80cTk5X2F2WGV6TkpUUzJLdDI3TFhmYVdBX21TdjRJWDRadzlQQ3hrVURwTURlYk5WRndL&amp;q=https%3A%2F%2Fwww.bfmtv.com%2Ftech%2F&amp;v=3aMVA7pI6aM">https://www.bfmtv.com/tech/</a> ➡️ Suivez BFM Tech sur nos réseaux sociaux TikTok ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWnd3M2JCUnRCa2dudExqS0cwdTZUUXxBQnJ0NjlseUkxcVJCa2JvS183ZExjSThIdnBQM0lSN1NRVkFlX2ZTOE02VDNVc2c3eUpJcHlCRnpVNHNkRmVpY0g5U3poQVU3OF80aF9vYUpfeVNXQmZ6UGllazdIMWhjSVJP&amp;q=https%3A%2F%2Fwww.tiktok.com%2F%40bfmtech&amp;v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 14">/bfmtech</a> Facebook ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWnZpQ0FBZ2xpaUhRcWRYemNfQThDS3xBQnJ0NjlsNkxzbnRGUU5qUVp2WGc5YXF3ZjFpOHRoZU9UaGVmMlk1RjhVNFhWNTJ6Um42MjBtNExiMXJXbG9KYUZrM3M4U2o2SlhndUVYa0lHNDM2Q1d0MS1oMVhDVzMxYm5l&amp;q=https%3A%2F%2Fwww.facebook.com%2Fbfmtech%2F&amp;v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 15">/bfmtech</a> X ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IYWJWckZVMy1Kc205N3ZTSFVmTlRud3xBQnJ0NjlrTEFkVEk1V2pja2xqOGNoSUpfTkpMOU91ZURzVHo4dkJwVGNPS2VXYjdOdUhvQ1FVd0JuNWJMS04tYmw3OGx5ZXUxdmdQaGt2WEdMQUdZNnMtYkVvU3htTUlqSF81&amp;q=https%3A%2F%2Fx.com%2Fbfmtech_&amp;v=3aMVA7pI6aM">https://x.com/bfmtech_</a> Instagram ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWXZOWmI1SXdMamJKRzZUTmh5OWJISXxBQnJ0Njltb1RNUkYyUUx4Sm0zVXlyV2xrdUJVN2F5bUk2ay00d3haOGlvc2Nqa0ZFQzF2dlNzNkd6aVpLaWZrYjVLUVpDYWdTaXpHT3Z0N2dzcGRmX3lqOGRXMklmeVBjN2k2&amp;q=https%3A%2F%2Fwww.instagram.com%2Fbfm_tech%2F&amp;v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 16">/bfm_tech</a><a href="https://www.youtube.com/hashtag/ia">#ia</a><a href="https://www.youtube.com/hashtag/mistral">#mistral</a><a href="https://www.youtube.com/hashtag/technology">#technology</a>…&hellip;more</p>
+<p>&hellip;more Show less</p>
+<p>Transcript</p>
+<p>Follow along using the transcript.</p>
+<p>Show transcript</p>
+<p><a href="https://www.youtube.com/@BFM_Tech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 17"> ### BFM Tech 581K subscribers</a></p>
+<p><a href="https://www.youtube.com/channel/UCUaHJ0fTA-1theR8A8Polmw/videos">Videos</a><a href="https://www.youtube.com/channel/UCUaHJ0fTA-1theR8A8Polmw/about">About</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IYWdqc3c1bGM5VHlsbFJwZ3lHbjBERXxBQnJ0NjluUHdDeWFNeWZWMUp1UHI4M3doRWt3aWszMTAyVXFCWXdsYldIYWRXNzZfX1EwZFNjT1BmeXUzN1FZTE94dDU3RW9LN3Jja3RMd1R2M0pmMktKb0ctX0JVRWlIYk5t&amp;q=https%3A%2F%2Fwww.instagram.com%2Fbfm_tech%2F"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 18"> Instagram</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IYnhXOEZJaUxLbVg2UGxnaGhmRWpUcHxBQnJ0NjlrbTZrS0FlU3pMS29RR2ZaTnlwdUcwdG1DUVpiTVYtbnpxNnUtYXhKNW9OUnNwbl9pYWNJX2ttVFhpZGFQOEkzM3dJb2JiSDY4QnZabjNzTmJ1dFkxZ3lETmFFSkJR&amp;q=https%3A%2F%2Fwww.facebook.com%2Fbfmtech%3Flocale%3Dfr_FR"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 19"> Facebook</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IWmtMcE8tbTBWaU1KU3c0aWFRbjRnMHxBQnJ0NjltYVpDYzF4cTF0Ukp4RmZNQVA2VDItQUgzdVdUZGY5T3Z6VlEyVExTXzZSS0Z6a19McjN0QW95X3E5cVE5NDd6TzVUdUtoZDllbnFlbl9VR0lCVEh5VGZCX2h3Nzc2&amp;q=https%3A%2F%2Fwww.tiktok.com%2F%40bfmtech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 20"> TikTok</a></p>
+<h2 id="video-details-1">Video details</h2>
+<p>Date</p>
+<p>Nov 27, 2026</p>
+<p>Views</p>
+<p>28,311</p>
+<p>Likes</p>
+<p>367</p>
+<h2 id="transcript">Transcript</h2>
+<p>NaN / NaN</p>
+<p>[<img src="https://i.ytimg.com/vi/QP_jJzk9C5Y/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLDK7Hqh0rFNWGXHIc4yT2OMrWC0KA" alt="Image 21"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=169s">2:49</a> New](<a href="https://www.youtube.com/watch?v=QP_jJzk9C5Y">https://www.youtube.com/watch?v=QP_jJzk9C5Y</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 22"></p>
+<h3 id="spaniards-vote-in-high-stakes-elections-as-housing-crisis-dominates-and-far-right-gains-ground"><a href="https://www.youtube.com/watch?v=QP_jJzk9C5Y">Spaniards Vote In High-Stakes Elections as Housing Crisis Dominates and Far Right Gains Ground</a></h3>
+<p>New York Post</p>
+<p>1.2K 54 min ago</p>
+<p>[<img src="https://i.ytimg.com/vi/CU25o-ZBrnM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLBYhg_GegL3RrsJF7nXNa5GjQrEcg" alt="Image 23"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=974s">16:14</a> New](<a href="https://www.youtube.com/watch?v=CU25o-ZBrnM">https://www.youtube.com/watch?v=CU25o-ZBrnM</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 24"></p>
+<h3 id="cyberattack-hackers-at-the-heart-of-the-pentagon"><a href="https://www.youtube.com/watch?v=CU25o-ZBrnM">Cyberattack: Hackers at the heart of the Pentagon?</a></h3>
+<p>franceinfo</p>
+<p>70K 9h ago</p>
+<p>[<img src="https://i.ytimg.com/vi/cV1IXdjfv1Q/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCH2MW2NPZ8sewl4C7cs_Q3zTm4RA" alt="Image 25"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=80s">1:20</a>:05](<a href="https://www.youtube.com/watch?v=cV1IXdjfv1Q">https://www.youtube.com/watch?v=cV1IXdjfv1Q</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 26"></p>
+<h3 id="ia--pourquoi-ovhcloud-accélère-maintenant---techco-la-quotidienne-du-19112026"><a href="https://www.youtube.com/watch?v=cV1IXdjfv1Q">IA : pourquoi OVHCloud accélère maintenant - Tech&amp;Co la Quotidienne du 19/11/2026</a></h3>
+<p>BFM Tech</p>
+<p>8.8K 9d ago</p>
+<p>[<img src="https://i.ytimg.com/vi/GnnuxX6YWWs/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCfSO9p_AQkgjmt1CPEWXgbAXwQQw" alt="Image 27"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=686s">11:26</a> New](<a href="https://www.youtube.com/watch?v=GnnuxX6YWWs&amp;pp=ugUHEgVlbi1VUw%3D%3D">https://www.youtube.com/watch?v=GnnuxX6YWWs&pp=ugUHEgVlbi1VUw%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 28"></p>
+<h3 id="how-iran-turned-us-starlink-satellites-against-the-united-stateslci"><a href="https://www.youtube.com/watch?v=GnnuxX6YWWs&amp;pp=ugUHEgVlbi1VUw%3D%3D">How Iran turned U.S. Starlink satellites against the United States｜LCI</a></h3>
+<p>LCI</p>
+<p>31K 2h ago</p>
+<p>Auto-dubbed</p>
+<p>[<img src="https://i.ytimg.com/vi/peNV0FYoyXU/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLAa0fhuGiN_n7tRYQ7-LWSEcf0reg" alt="Image 29"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=478s">7:58</a> New](<a href="https://www.youtube.com/watch?v=peNV0FYoyXU">https://www.youtube.com/watch?v=peNV0FYoyXU</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 30"></p>
+<h3 id="jonathan-lambert-face-à-didier-barbelivien--leur-faux-souvenir-de-lycée-vire-au-délire"><a href="https://www.youtube.com/watch?v=peNV0FYoyXU">Jonathan Lambert face à Didier Barbelivien : leur faux souvenir de lycée vire au délire</a></h3>
+<p>On n&rsquo;est pas couché</p>
+<p>371 1h ago</p>
+<p><a href="https://www.youtube.com/watch?v=GMndMgrWtUw"><img src="https://i.ytimg.com/vi/GMndMgrWtUw/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLDXBF_lUN3OhymAtX45c9wr6-uS9g" alt="Image 31"> 16:07</a></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 32"></p>
+<h3 id="nouvelle-dacia-spring--lélectrique-à-moins-de-14300-euros-mais-plus-vraiment-low-cost"><a href="https://www.youtube.com/watch?v=GMndMgrWtUw">Nouvelle Dacia Spring : l’électrique à moins de 14.300 euros mais plus vraiment “low-cost”</a></h3>
+<p>BFM Tech</p>
+<p>10K 8d ago</p>
+<p>[<img src="https://i.ytimg.com/vi/bUG55deqDXE/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLAJ8AhW0xRNhKbEfzf8uhfSkoqefQ" alt="Image 33"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=2659s">44:19</a> New](<a href="https://www.youtube.com/watch?v=bUG55deqDXE&amp;pp=ugUEEgJlbg%3D%3D">https://www.youtube.com/watch?v=bUG55deqDXE&pp=ugUEEgJlbg%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 34"></p>
+<h3 id="we-may-have-just-nationalized-nvidia"><a href="https://www.youtube.com/watch?v=bUG55deqDXE&amp;pp=ugUEEgJlbg%3D%3D">&ldquo;We May Have Just Nationalized Nvidia&rdquo;</a></h3>
+<p>Patrick Boyle</p>
+<p>657K 1d ago</p>
+<p>[<img src="https://i.ytimg.com/vi/Ol4scIWw_V4/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLAM4blsAHDdGPkCjgRImLFhtvZ0BA" alt="Image 35"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=2567s">42:47</a> New](<a href="https://www.youtube.com/watch?v=Ol4scIWw_V4&amp;pp=ugUHEgVlbi1VUw%3D%3D">https://www.youtube.com/watch?v=Ol4scIWw_V4&pp=ugUHEgVlbi1VUw%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 36"></p>
+<h3 id="if-you-use-ai-watch-this-video-with-bruno-patino"><a href="https://www.youtube.com/watch?v=Ol4scIWw_V4&amp;pp=ugUHEgVlbi1VUw%3D%3D">If you use AI, watch this video (with Bruno Patino)</a></h3>
+<p>HugoDécrypte - Grands formats</p>
+<p>9.2K 1h ago</p>
+<p>Auto-dubbed</p>
+<p>[<img src="https://i.ytimg.com/vi/n4nWU0N1_BQ/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLDNT-FHF1APHVFa_cMx5zeaOw0TIQ" alt="Image 37"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=143s">2:23</a> New](<a href="https://www.youtube.com/watch?v=n4nWU0N1_BQ&amp;pp=0gcJCTcIAYcqIYzv">https://www.youtube.com/watch?v=n4nWU0N1_BQ&pp=0gcJCTcIAYcqIYzv</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 38"></p>
+<h3 id="élections-législatives-en-espagne--un-basculement-politique-en-vue-"><a href="https://www.youtube.com/watch?v=n4nWU0N1_BQ&amp;pp=0gcJCTcIAYcqIYzv">Élections législatives en Espagne : un basculement politique en vue ?</a></h3>
+<p>TV5MONDE Info</p>
+<p>3.9K 1h ago</p>
+<p>[<img src="https://i.ytimg.com/vi/D1MI44O6MkE/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLBkVMS6Zf-4_CHAvESc41dB1YhgAQ" alt="Image 39"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=595s">9:55</a> New](<a href="https://www.youtube.com/watch?v=D1MI44O6MkE">https://www.youtube.com/watch?v=D1MI44O6MkE</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 40"></p>
+<h3 id="the-left-françois-hollande-stays-low-key-but-is-lurking-in-the-shadows"><a href="https://www.youtube.com/watch?v=D1MI44O6MkE">The Left: François Hollande stays low-key but is lurking in the shadows</a></h3>
+<p>franceinfo</p>
+<p>7.4K 7h ago</p>
+<p>[<img src="https://i.ytimg.com/vi/h1CvWppoSkE/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLBqsuAFpj1qMzZFFvosCu7u79auDA" alt="Image 41"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=1559s">25:59</a> New](<a href="https://www.youtube.com/watch?v=h1CvWppoSkE&amp;pp=ugUHEgVlbi1VUw%3D%3D">https://www.youtube.com/watch?v=h1CvWppoSkE&pp=ugUHEgVlbi1VUw%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 42"></p>
+<h3 id="benjamin-netanyahu-agrees-to-rotate-prime-minister-position"><a href="https://www.youtube.com/watch?v=h1CvWppoSkE&amp;pp=ugUHEgVlbi1VUw%3D%3D">Benjamin Netanyahu agrees to rotate Prime Minister position</a></h3>
+<p>i24NEWS Français</p>
+<p>2.2K 1h ago</p>
+<p>Auto-dubbed</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 43"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=2474s">41:14</a> New](<a href="https://www.youtube.com/watch?v=9rOl-YdF1QQ">https://www.youtube.com/watch?v=9rOl-YdF1QQ</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 44"></p>
+<h3 id="un-smartphone-extensible-chez-samsung-en-2028-"><a href="https://www.youtube.com/watch?v=9rOl-YdF1QQ">Un smartphone extensible chez Samsung en 2028 ?</a></h3>
+<p>BFM Tech</p>
+<p>14K 2d ago</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 45"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=685s">11:25</a> New](<a href="https://www.youtube.com/watch?v=3yKw3JaIRj0">https://www.youtube.com/watch?v=3yKw3JaIRj0</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 46"></p>
+<h3 id="raphina-hat-trick---deportivo-vs-barcelona--laliga-highlights--espn-fc"><a href="https://www.youtube.com/watch?v=3yKw3JaIRj0">Raphina HAT TRICK 🔥 | Deportivo vs. Barcelona | LALIGA Highlights | ESPN FC</a></h3>
+<p>ESPN FC</p>
+<p>28K 1h ago</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 47"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=1063s">17:43</a> New](<a href="https://www.youtube.com/watch?v=gLvOX16Gy-Y">https://www.youtube.com/watch?v=gLvOX16Gy-Y</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 48"></p>
+<h3 id="of-course-if-its-a-le-penmélenchon-runoff-you-have-to-vote-for-mélenchon-alexis-corbière"><a href="https://www.youtube.com/watch?v=gLvOX16Gy-Y">&ldquo;Of course if it&rsquo;s a Le Pen/Mélenchon runoff, you have to vote for Mélenchon&rdquo; (Alexis Corbière)</a></h3>
+<p>franceinfo</p>
+<p>58K 9h ago</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 49"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=4835s">1:20:35</a> New](<a href="https://www.youtube.com/watch?v=QoEBRbSOFTs">https://www.youtube.com/watch?v=QoEBRbSOFTs</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 50"></p>
+<h3 id="elon-musk--feu-vert-pour-envoyer-ses-data-centers-dans-lespace-techco-la-quotidienne-du-261126"><a href="https://www.youtube.com/watch?v=QoEBRbSOFTs">Elon Musk : feu vert pour envoyer ses data centers dans l&rsquo;espace-Tech&amp;Co la quotidienne du 26/11/26</a></h3>
+<p>BFM Tech</p>
+<p>8.1K 2d ago</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 51"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=973s">16:13</a> New](<a href="https://www.youtube.com/watch?v=JnzhseGRVQw">https://www.youtube.com/watch?v=JnzhseGRVQw</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 52"></p>
+<h3 id="ro-khanna-on-what-he-plans-to-ask-nvidias-jensen-huang-full-interview"><a href="https://www.youtube.com/watch?v=JnzhseGRVQw">Ro Khanna on what he plans to ask Nvidia’s Jensen Huang: Full interview</a></h3>
+<p>NBC News</p>
+<p>50K 3h ago</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 53"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=972s">16:12</a> New](<a href="https://www.youtube.com/watch?v=_5nN52n2LhA">https://www.youtube.com/watch?v=_5nN52n2LhA</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 54"></p>
+<h3 id="i-dont-let-dogs-do-thisexcept-for-this-girl"><a href="https://www.youtube.com/watch?v=_5nN52n2LhA">I Don&rsquo;t Let Dogs Do This&hellip;Except For This Girl</a></h3>
+<p>Girl With The Dogs 2</p>
+<p>37K 2h ago</p>
+<p>Show more</p>
+<p>Show more</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

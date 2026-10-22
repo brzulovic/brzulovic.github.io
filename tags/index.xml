@@ -5,16 +5,473 @@
     <link>/tags/</link>
     <description>Recent content in Tags on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
-    <lastBuildDate>Mon, 05 Oct 2026 11:00:44 +0000</lastBuildDate>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Thu, 03 Dec 2026 13:52:14 +0000</lastBuildDate>
     <atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Automatisation</title>
+      <link>/tags/automatisation/</link>
+      <pubDate>Thu, 03 Dec 2026 13:52:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/automatisation/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude Code</title>
+      <link>/tags/claude-code/</link>
+      <pubDate>Thu, 03 Dec 2026 13:52:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/claude-code/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Comptabilité</title>
+      <link>/tags/comptabilit%C3%A9/</link>
+      <pubDate>Thu, 03 Dec 2026 13:52:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/comptabilit%C3%A9/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Fiscalité</title>
+      <link>/tags/fiscalit%C3%A9/</link>
+      <pubDate>Thu, 03 Dec 2026 13:52:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/fiscalit%C3%A9/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>IA</title>
+      <link>/tags/ia/</link>
+      <pubDate>Thu, 03 Dec 2026 13:52:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/ia/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>French</title>
+      <link>/tags/french/</link>
+      <pubDate>Thu, 03 Dec 2026 13:51:10 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/french/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Transcript</title>
+      <link>/tags/transcript/</link>
+      <pubDate>Thu, 03 Dec 2026 13:51:10 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/transcript/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Entraînement Modèle</title>
+      <link>/tags/entra%C3%AEnement-mod%C3%A8le/</link>
+      <pubDate>Thu, 03 Dec 2026 10:14:18 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/entra%C3%AEnement-mod%C3%A8le/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Google Colab</title>
+      <link>/tags/google-colab/</link>
+      <pubDate>Thu, 03 Dec 2026 10:14:18 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/google-colab/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>GPU Gratuit</title>
+      <link>/tags/gpu-gratuit/</link>
+      <pubDate>Thu, 03 Dec 2026 10:14:18 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/gpu-gratuit/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Kaggle</title>
+      <link>/tags/kaggle/</link>
+      <pubDate>Thu, 03 Dec 2026 10:14:18 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/kaggle/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Paperspace Gradient</title>
+      <link>/tags/paperspace-gradient/</link>
+      <pubDate>Thu, 03 Dec 2026 10:14:18 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/paperspace-gradient/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Azure for Students</title>
+      <link>/tags/azure-for-students/</link>
+      <pubDate>Thu, 03 Dec 2026 10:11:07 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/azure-for-students/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Deep Learning</title>
+      <link>/tags/deep-learning/</link>
+      <pubDate>Thu, 03 Dec 2026 10:11:07 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/deep-learning/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
     <item>
       <title>Automation</title>
       <link>/tags/automation/</link>
-      <pubDate>Mon, 05 Oct 2026 11:00:44 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/tags/automation/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>ClaudeCode</title>
+      <link>/tags/claudecode/</link>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/claudecode/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Playwright</title>
+      <link>/tags/playwright/</link>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/playwright/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Plugins</title>
+      <link>/tags/plugins/</link>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/plugins/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>TasteSkill</title>
+      <link>/tags/tasteskill/</link>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/tasteskill/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>CharlieAutomates</title>
+      <link>/tags/charlieautomates/</link>
+      <pubDate>Wed, 02 Dec 2026 14:15:57 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/charlieautomates/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>DevTools</title>
+      <link>/tags/devtools/</link>
+      <pubDate>Wed, 02 Dec 2026 14:15:57 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/devtools/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>PluginsIA</title>
+      <link>/tags/pluginsia/</link>
+      <pubDate>Wed, 02 Dec 2026 14:15:57 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/pluginsia/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Browser</title>
+      <link>/tags/browser/</link>
+      <pubDate>Wed, 02 Dec 2026 14:06:52 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/browser/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Linux</title>
+      <link>/tags/linux/</link>
+      <pubDate>Wed, 02 Dec 2026 14:06:52 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/linux/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Node.js</title>
+      <link>/tags/node.js/</link>
+      <pubDate>Wed, 02 Dec 2026 14:06:52 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/node.js/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Unkernel</title>
+      <link>/tags/unkernel/</link>
+      <pubDate>Wed, 02 Dec 2026 14:06:52 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/unkernel/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>WebAssembly</title>
+      <link>/tags/webassembly/</link>
+      <pubDate>Wed, 02 Dec 2026 14:06:52 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/webassembly/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>TypeScript</title>
+      <link>/tags/typescript/</link>
+      <pubDate>Wed, 02 Dec 2026 14:06:19 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/typescript/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>SDK</title>
+      <link>/tags/sdk/</link>
+      <pubDate>Wed, 02 Dec 2026 14:05:03 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/sdk/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Alpine</title>
+      <link>/tags/alpine/</link>
+      <pubDate>Wed, 02 Dec 2026 13:58:07 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/alpine/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>NodeJS</title>
+      <link>/tags/nodejs/</link>
+      <pubDate>Wed, 02 Dec 2026 13:58:07 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/nodejs/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>WASM</title>
+      <link>/tags/wasm/</link>
+      <pubDate>Wed, 02 Dec 2026 13:58:07 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/wasm/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>GPU</title>
+      <link>/tags/gpu/</link>
+      <pubDate>Mon, 30 Nov 2026 10:39:12 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/gpu/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Inférence Locale</title>
+      <link>/tags/inf%C3%A9rence-locale/</link>
+      <pubDate>Mon, 30 Nov 2026 10:39:12 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/inf%C3%A9rence-locale/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Llama.cpp</title>
+      <link>/tags/llama.cpp/</link>
+      <pubDate>Mon, 30 Nov 2026 10:39:12 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/llama.cpp/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>MoE</title>
+      <link>/tags/moe/</link>
+      <pubDate>Mon, 30 Nov 2026 10:39:12 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/moe/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Qwen</title>
+      <link>/tags/qwen/</link>
+      <pubDate>Mon, 30 Nov 2026 10:39:12 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/qwen/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Hardware</title>
+      <link>/tags/hardware/</link>
+      <pubDate>Mon, 30 Nov 2026 10:36:39 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/hardware/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>IA Locale</title>
+      <link>/tags/ia-locale/</link>
+      <pubDate>Mon, 30 Nov 2026 10:36:39 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/ia-locale/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Optimisation</title>
+      <link>/tags/optimisation/</link>
+      <pubDate>Mon, 30 Nov 2026 10:36:39 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/optimisation/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Performance</title>
+      <link>/tags/performance/</link>
+      <pubDate>Mon, 30 Nov 2026 10:36:39 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/performance/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Nocode Factory</title>
+      <link>/tags/nocode-factory/</link>
+      <pubDate>Mon, 30 Nov 2026 10:33:10 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/nocode-factory/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI</title>
+      <link>/tags/openai/</link>
+      <pubDate>Mon, 30 Nov 2026 10:33:10 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/openai/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Sécurité</title>
+      <link>/tags/s%C3%A9curit%C3%A9/</link>
+      <pubDate>Mon, 30 Nov 2026 10:33:10 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/s%C3%A9curit%C3%A9/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Youtube</title>
+      <link>/tags/youtube/</link>
+      <pubDate>Sun, 29 Nov 2026 18:38:17 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/youtube/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloud Computing</title>
+      <link>/tags/cloud-computing/</link>
+      <pubDate>Sun, 29 Nov 2026 17:41:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/cloud-computing/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Mistral AI</title>
+      <link>/tags/mistral-ai/</link>
+      <pubDate>Sun, 29 Nov 2026 17:41:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/mistral-ai/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Olala</title>
+      <link>/tags/olala/</link>
+      <pubDate>Sun, 29 Nov 2026 17:41:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/olala/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>OVHcloud</title>
+      <link>/tags/ovhcloud/</link>
+      <pubDate>Sun, 29 Nov 2026 17:41:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/ovhcloud/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Souveraineté Numérique</title>
+      <link>/tags/souverainet%C3%A9-num%C3%A9rique/</link>
+      <pubDate>Sun, 29 Nov 2026 17:41:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/souverainet%C3%A9-num%C3%A9rique/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>CodingAgents</title>
+      <link>/tags/codingagents/</link>
+      <pubDate>Fri, 20 Nov 2026 12:00:33 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/codingagents/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>GenerativeAI</title>
+      <link>/tags/generativeai/</link>
+      <pubDate>Fri, 20 Nov 2026 12:00:33 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/generativeai/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>LLM</title>
+      <link>/tags/llm/</link>
+      <pubDate>Fri, 20 Nov 2026 12:00:33 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/llm/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>LocalAI</title>
+      <link>/tags/localai/</link>
+      <pubDate>Fri, 20 Nov 2026 12:00:33 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/localai/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>SparkX26</title>
+      <link>/tags/sparkx26/</link>
+      <pubDate>Fri, 20 Nov 2026 12:00:33 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/sparkx26/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>AgentsIA</title>
+      <link>/tags/agentsia/</link>
+      <pubDate>Fri, 20 Nov 2026 09:32:19 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/agentsia/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>N8n</title>
+      <link>/tags/n8n/</link>
+      <pubDate>Fri, 20 Nov 2026 09:32:19 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/n8n/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Workflow</title>
+      <link>/tags/workflow/</link>
+      <pubDate>Fri, 20 Nov 2026 09:32:19 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/tags/workflow/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
@@ -39,14 +496,6 @@
       <link>/tags/second-brain/</link>
       <pubDate>Mon, 05 Oct 2026 11:00:44 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/tags/second-brain/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>Workflow</title>
-      <link>/tags/workflow/</link>
-      <pubDate>Mon, 05 Oct 2026 11:00:44 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/tags/workflow/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
@@ -91,14 +540,6 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>IA</title>
-      <link>/tags/ia/</link>
-      <pubDate>Thu, 10 Sep 2026 01:31:36 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/tags/ia/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
       <title>NoCode</title>
       <link>/tags/nocode/</link>
       <pubDate>Thu, 10 Sep 2026 01:31:36 +0000</pubDate><author>brzulovic@gmail.com</author>
@@ -111,14 +552,6 @@
       <link>/tags/productivit%C3%A9/</link>
       <pubDate>Thu, 10 Sep 2026 01:31:36 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/tags/productivit%C3%A9/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>Automatisation</title>
-      <link>/tags/automatisation/</link>
-      <pubDate>Wed, 09 Sep 2026 13:53:53 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/tags/automatisation/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
@@ -243,14 +676,6 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>Claude Code</title>
-      <link>/tags/claude-code/</link>
-      <pubDate>Sun, 23 Aug 2026 13:21:39 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/tags/claude-code/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
       <title>DeepSeek</title>
       <link>/tags/deepseek/</link>
       <pubDate>Sun, 23 Aug 2026 13:21:39 +0000</pubDate><author>brzulovic@gmail.com</author>
@@ -267,34 +692,10 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>LLM</title>
-      <link>/tags/llm/</link>
-      <pubDate>Sun, 23 Aug 2026 13:21:39 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/tags/llm/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenAI</title>
-      <link>/tags/openai/</link>
-      <pubDate>Sun, 23 Aug 2026 13:21:39 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/tags/openai/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
       <title>Data Visualization</title>
       <link>/tags/data-visualization/</link>
       <pubDate>Sun, 23 Aug 2026 09:11:46 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/tags/data-visualization/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>DevTools</title>
-      <link>/tags/devtools/</link>
-      <pubDate>Sun, 23 Aug 2026 09:11:46 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/tags/devtools/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
@@ -331,14 +732,6 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>Qwen</title>
-      <link>/tags/qwen/</link>
-      <pubDate>Sun, 23 Aug 2026 00:10:07 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/tags/qwen/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
       <title>Coding-Agent</title>
       <link>/tags/coding-agent/</link>
       <pubDate>Sun, 23 Aug 2026 00:05:46 +0000</pubDate><author>brzulovic@gmail.com</author>
@@ -355,7 +748,7 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>Local LLM</title>
+      <title>Local-LLM</title>
       <link>/tags/local-llm/</link>
       <pubDate>Sun, 23 Aug 2026 00:05:46 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/tags/local-llm/</guid>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>NodeJS on Mišel Brzulović - Senior QA DevOps Engineer</title>
+    <link>/tags/nodejs/</link>
+    <description>Recent content in NodeJS on Mišel Brzulović - Senior QA DevOps Engineer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <managingEditor>brzulovic@gmail.com</managingEditor>
+    <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Wed, 02 Dec 2026 13:58:07 +0000</lastBuildDate>
+    <atom:link href="/tags/nodejs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Unkernel : 4 cas d&#39;usage pratiques pour faire tourner Linux en WebAssembly</title>
+      <link>/scrapped/unkernel-linux-webassembly/</link>
+      <pubDate>Wed, 02 Dec 2026 13:58:07 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/unkernel-linux-webassembly/</guid>
+      <description>&lt;p&gt;Aujourd&amp;rsquo;hui, faisons un détour par le monde fascinant de la virtualisation légère avec &lt;strong&gt;unkernel&lt;/strong&gt;. Il ne s&amp;rsquo;agit pas d&amp;rsquo;une énième émulation de façade, mais bel et bien du noyau Linux originel — ordonnanceur, gestion mémoire, système de fichiers ext4 et pile TCP/IP — le tout compilé en un seul module WebAssembly (WASM).&lt;/p&gt;&#xA;&lt;p&gt;Les binaires aarch64 tournent sans la moindre modification, permettant d&amp;rsquo;installer et d&amp;rsquo;exécuter des paquets Alpine ou Debian à l&amp;rsquo;identique. Contrairement à d&amp;rsquo;autres solutions qui reposent sur des moteurs propriétaires ou payants pour l&amp;rsquo;entreprise, unkernel est distribué sous licence GPL (avec un SDK sous licence MIT). Il fonctionne de surcroît directement dans le navigateur ou dans Node.js, sans nécessiter d&amp;rsquo;hyperviseur ni de privilèges administrateur.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>Aujourd&rsquo;hui, faisons un détour par le monde fascinant de la virtualisation légère avec <strong>unkernel</strong>. Il ne s&rsquo;agit pas d&rsquo;une énième émulation de façade, mais bel et bien du noyau Linux originel — ordonnanceur, gestion mémoire, système de fichiers ext4 et pile TCP/IP — le tout compilé en un seul module WebAssembly (WASM).</p>
+<p>Les binaires aarch64 tournent sans la moindre modification, permettant d&rsquo;installer et d&rsquo;exécuter des paquets Alpine ou Debian à l&rsquo;identique. Contrairement à d&rsquo;autres solutions qui reposent sur des moteurs propriétaires ou payants pour l&rsquo;entreprise, unkernel est distribué sous licence GPL (avec un SDK sous licence MIT). Il fonctionne de surcroît directement dans le navigateur ou dans Node.js, sans nécessiter d&rsquo;hyperviseur ni de privilèges administrateur.</p>
+<p>Mais concrètement, que peut-on faire avec un tel outil ? Explorons quatre cas d&rsquo;usage particulièrement ingénieux.</p>
+<h2 id="1-un-environnement-linux-jetable-dans-un-onglet">1. Un environnement Linux jetable dans un onglet</h2>
+<p>Pour une utilisation immédiate et sans friction, vous pouvez vous rendre directement sur le site <a href="https://unkernel.dev/">unkernel.dev</a>. Après le téléchargement d&rsquo;une dizaine de mégaoctets, un bureau virtuel s&rsquo;affiche avec une distribution Alpine prête à l&rsquo;emploi dans un terminal.</p>
+<p>Le système réagit comme n&rsquo;importe quel autre environnement Linux :</p>
+<ul>
+<li>Un simple <code>apk add</code> permet d&rsquo;installer les outils souhaités.</li>
+<li>L&rsquo;installation des paquets manquants à la volée est gérée automatiquement.</li>
+<li>Vos modifications persistent d&rsquo;une visite à l&rsquo;autre dans le stockage du navigateur (sauf si vous ajoutez le paramètre <code>?data=0</code> pour repartir sur une base propre).</li>
+</ul>
+<p><em>Note réseau :</em> Les navigateurs ne gérant pas les connexions TCP brutes, le trafic transite par un proxy Wisp. Si vous préférez la confidentialité, vous pouvez configurer votre propre proxy via le paramètre <code>?wisp=</code> ou désactiver complètement le réseau avec <code>?net=0</code>.</p>
+<h2 id="2-exécuter-un-outil-linux-sur-vos-fichiers-locaux-avec-nodejs">2. Exécuter un outil Linux sur vos fichiers locaux avec Node.js</h2>
+<p>Grâce à Node.js, une simple commande suffit à lancer Alpine directement dans votre terminal, en s&rsquo;appuyant cette fois sur les sockets de votre machine :</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>npx unkernel
+</span></span></code></pre></div><p>L&rsquo;option <code>--mount</code> permet de lier un dossier de votre machine hôte vers l&rsquo;environnement invité. Par exemple, pour tester un script avec l&rsquo;analyseur <code>shellcheck</code> sans rien installer sur votre machine principale :</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>npx unkernel --mount .:/work:ro --timeout <span style="color:#ae81ff">240</span> --input <span style="color:#e6db74">&#39;{6}shellcheck --version
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">{45}shellcheck /work/deploy.sh &amp;&amp; poweroff || reboot
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">&#39;</span>
+</span></span></code></pre></div><p>Le code de sortie d&rsquo;unkernel reflète l&rsquo;état de la machine (0 pour une extinction, 2 pour un redémarrage), ce qui permet d&rsquo;automatiser des scripts de vérification avec aisance.</p>
+<h2 id="3-transférer-ou-exposer-un-serveur-linux-vers-votre-machine-hôte">3. Transférer ou exposer un serveur Linux vers votre machine hôte</h2>
+<p>Bien que l&rsquo;hôte n&rsquo;accepte aucune connexion entrante directe, l&rsquo;option <code>--forward</code> permet de contourner cette limitation en utilisant <code>vsock</code> pour établir un pont direct entre l&rsquo;hôte et l&rsquo;invité.</p>
+<p>Vous pouvez ainsi rediriger le port 8000 de votre machine locale vers le port 8080 d&rsquo;Alpine :</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>npx unkernel --mount .:/work:ro --forward 8000:8080
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># Dans le shell d&#39;Alpine :</span>
+</span></span><span style="display:flex;"><span>sudo apk add python3
+</span></span><span style="display:flex;"><span>python3 -m http.server <span style="color:#ae81ff">8080</span> -d /work
+</span></span></code></pre></div><p>Une simple requête <code>curl http://127.0.0.1:8000/index.html</code> depuis votre machine hôte affichera alors la page servie par le serveur Python interne à Alpine.</p>
+<h2 id="4-embarquer-linux-au-cœur-de-vos-propres-applications">4. Embarquer Linux au cœur de vos propres applications</h2>
+<p>Le paquet npm <code>unkernel</code> propose un SDK TypeScript sans dépendance superflue. Il devient ainsi très simple d&rsquo;exécuter le noyau aussi bien dans Node.js que dans le navigateur :</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-typescript" data-lang="typescript"><span style="display:flex;"><span><span style="color:#66d9ef">import</span> { <span style="color:#a6e22e">createKernel</span>, <span style="color:#a6e22e">fetchDistro</span>, <span style="color:#a6e22e">MemoryFs</span> } <span style="color:#66d9ef">from</span> <span style="color:#e6db74">&#34;unkernel&#34;</span>;
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#a6e22e">sortie</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">MemoryFs</span>();
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#a6e22e">vm</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">createKernel</span>({
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">distro</span>: <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">fetchDistro</span>(<span style="color:#e6db74">&#34;alpine&#34;</span>),
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">mounts</span><span style="color:#f92672">:</span> { <span style="color:#e6db74">&#34;/mnt/entree&#34;</span><span style="color:#f92672">:</span> { <span style="color:#e6db74">&#34;notes.txt&#34;</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#34;un\ndeux\ntrois\n&#34;</span> }, <span style="color:#e6db74">&#34;/mnt/sortie&#34;</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">sortie</span> },
+</span></span><span style="display:flex;"><span>});
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">const</span> { <span style="color:#a6e22e">stdout</span>, <span style="color:#a6e22e">exitCode</span> } <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">vm</span>.<span style="color:#a6e22e">exec</span>(<span style="color:#e6db74">&#34;sh&#34;</span>, [<span style="color:#e6db74">&#34;-c&#34;</span>,
+</span></span><span style="display:flex;"><span>  <span style="color:#e6db74">&#34;wc -l &lt; /mnt/entree/notes.txt; sha256sum /mnt/entree/notes.txt &gt; /mnt/sortie/empreinte.txt&#34;</span>]);
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#a6e22e">stdout</span>.<span style="color:#a6e22e">trim</span>(), <span style="color:#a6e22e">exitCode</span>); <span style="color:#75715e">// 3 0
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#a6e22e">sortie</span>.<span style="color:#a6e22e">readText</span>(<span style="color:#e6db74">&#34;/empreinte.txt&#34;</span>));
+</span></span></code></pre></div><p>Cette approche s&rsquo;avère idéale pour fournir un shell sécurisé à un agent IA sans lui accorder un accès direct à votre disque dur, ou pour intégrer un terminal fonctionnel au sein d&rsquo;une documentation technique interactives.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Projet jeune mais extrêmement prometteur, unkernel repousse les frontières de l&rsquo;exécution de charges de travail Linux en dehors des environnements virtualisés traditionnels. Si une option venait à évoluer d&rsquo;ici peu, un simple <code>npx unkernel --help</code> vous remettra immédiatement sur les rails. Bon amusement !</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

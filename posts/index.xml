@@ -5,9 +5,10 @@
     <link>/posts/</link>
     <description>Recent content in Posts on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Thu, 17 Sep 2026 19:13:07 +0000</lastBuildDate>
     <atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -1335,9 +1336,8 @@ paramètres manquants
       <link>/posts/5-essential-claude-code-skills/</link>
       <pubDate>Tue, 04 Aug 2026 11:55:01 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/5-essential-claude-code-skills/</guid>
-      <description>&lt;p&gt;The &lt;strong&gt;5 essential Claude Code skills&lt;/strong&gt; focus on encoding software engineering workflows directly into &lt;code&gt;.claude/skills/&lt;/code&gt; Markdown configurations. Rather than typing repetitive prompts, these skills enforce structured development loops, deep architecture analysis, and automated testing across your codebase.&lt;a class=&#34;link&#34; href=&#34;https://www.maketime.fr/articles/meilleurs-skills-claude-2026&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;1. The &amp;ldquo;Grill Me&amp;rdquo; Plan Vetting Loop&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Core Purpose&lt;/strong&gt;: Forces Claude to thoroughly interview you about a development plan before writing any code.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;How It Works&lt;/strong&gt;: Restricts premature generation by making the AI ask rigorous, sequential clarifying questions.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Value&lt;/strong&gt;: Uncovers hidden technical dependencies and map architecture flaws early in the design tree.&lt;a class=&#34;link&#34; href=&#34;https://www.youtube.com/watch?v=EJyuu6zlQCg&amp;amp;t=12&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-      <content:encoded><![CDATA[<p>The <strong>5 essential Claude Code skills</strong> focus on encoding software engineering workflows directly into <code>.claude/skills/</code> Markdown configurations. Rather than typing repetitive prompts, these skills enforce structured development loops, deep architecture analysis, and automated testing across your codebase.<a class="link" href="https://www.maketime.fr/articles/meilleurs-skills-claude-2026"  target="_blank" rel="noopener"
-    ></a></p>
+      <description>&lt;p&gt;The &lt;strong&gt;5 essential Claude Code skills&lt;/strong&gt; focus on encoding software engineering workflows directly into &lt;code&gt;.claude/skills/&lt;/code&gt; Markdown configurations. Rather than typing repetitive prompts, these skills enforce structured development loops, deep architecture analysis, and automated testing across your codebase.&lt;a href=&#34;https://www.maketime.fr/articles/meilleurs-skills-claude-2026&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;1. The &amp;ldquo;Grill Me&amp;rdquo; Plan Vetting Loop&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Core Purpose&lt;/strong&gt;: Forces Claude to thoroughly interview you about a development plan before writing any code.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;How It Works&lt;/strong&gt;: Restricts premature generation by making the AI ask rigorous, sequential clarifying questions.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Value&lt;/strong&gt;: Uncovers hidden technical dependencies and map architecture flaws early in the design tree.&lt;a href=&#34;https://www.youtube.com/watch?v=EJyuu6zlQCg&amp;amp;t=12&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>The <strong>5 essential Claude Code skills</strong> focus on encoding software engineering workflows directly into <code>.claude/skills/</code> Markdown configurations. Rather than typing repetitive prompts, these skills enforce structured development loops, deep architecture analysis, and automated testing across your codebase.<a href="https://www.maketime.fr/articles/meilleurs-skills-claude-2026"></a></p>
 <p>1. The &ldquo;Grill Me&rdquo; Plan Vetting Loop</p>
 <ul>
 <li>
@@ -1347,8 +1347,7 @@ paramètres manquants
 <p><strong>How It Works</strong>: Restricts premature generation by making the AI ask rigorous, sequential clarifying questions.</p>
 </li>
 <li>
-<p><strong>Value</strong>: Uncovers hidden technical dependencies and map architecture flaws early in the design tree.<a class="link" href="https://www.youtube.com/watch?v=EJyuu6zlQCg&amp;t=12"  target="_blank" rel="noopener"
-    ></a></p>
+<p><strong>Value</strong>: Uncovers hidden technical dependencies and map architecture flaws early in the design tree.<a href="https://www.youtube.com/watch?v=EJyuu6zlQCg&amp;t=12"></a></p>
 </li>
 </ul>
 <p>2. Superpowers (Structured Dev Workflows)</p>
@@ -1360,8 +1359,7 @@ paramètres manquants
 <p><strong>How It Works</strong>: Segregates execution into formal <code>/brainstorm</code>, <code>/write-plan</code>, and <code>/execute-plan</code> commands.</p>
 </li>
 <li>
-<p><strong>Value</strong>: Eliminates messy &ldquo;trial-and-error&rdquo; coding by making planning an unskippable requirement.<a class="link" href="https://www.apsodia.com/blog/top-10-des-meilleurs-skills-claude"  target="_blank" rel="noopener"
-    ></a></p>
+<p><strong>Value</strong>: Eliminates messy &ldquo;trial-and-error&rdquo; coding by making planning an unskippable requirement.<a href="https://www.apsodia.com/blog/top-10-des-meilleurs-skills-claude"></a></p>
 </li>
 </ul>
 <p>3. TDD (Test-Driven Development) Loop</p>
@@ -1373,8 +1371,7 @@ paramètres manquants
 <p><strong>How It Works</strong>: Directs Claude to draft failing unit tests before touching application logic.</p>
 </li>
 <li>
-<p><strong>Value</strong>: Assures high test coverage and prevents regressions in production repositories.<a class="link" href="https://www.youtube.com/watch?v=EJyuu6zlQCg&amp;t=12"  target="_blank" rel="noopener"
-    ></a></p>
+<p><strong>Value</strong>: Assures high test coverage and prevents regressions in production repositories.<a href="https://www.youtube.com/watch?v=EJyuu6zlQCg&amp;t=12"></a></p>
 </li>
 </ul>
 <p>4. Systematic Debugging &amp; Architecture Review</p>
@@ -1386,8 +1383,7 @@ paramètres manquants
 <p><strong>How It Works</strong>: Leverages the built-in session logs and custom architecture scripts to audit code health.</p>
 </li>
 <li>
-<p><strong>Value</strong>: Identifies structural confusions and offers optimization targets rather than applying fragile hotfixes.<a class="link" href="https://www.apsodia.com/blog/top-10-des-meilleurs-skills-claude"  target="_blank" rel="noopener"
-    ></a></p>
+<p><strong>Value</strong>: Identifies structural confusions and offers optimization targets rather than applying fragile hotfixes.<a href="https://www.apsodia.com/blog/top-10-des-meilleurs-skills-claude"></a></p>
 </li>
 </ul>
 <p>5. Frontend &amp; UI Design Systems (e.g., UI-UX Pro Max)</p>
@@ -1399,8 +1395,7 @@ paramètres manquants
 <p><strong>How It Works</strong>: Evaluates visual constraints, padding scales, accessibility rules, and animation curves.</p>
 </li>
 <li>
-<p><strong>Value</strong>: Bridges the gap between raw functional code and polished, production-ready interfaces.<a class="link" href="https://www.youtube.com/watch?v=Pe5hu7Uodgc&amp;t=589"  target="_blank" rel="noopener"
-    ></a></p>
+<p><strong>Value</strong>: Bridges the gap between raw functional code and polished, production-ready interfaces.<a href="https://www.youtube.com/watch?v=Pe5hu7Uodgc&amp;t=589"></a></p>
 </li>
 </ul>
 ]]></content:encoded>
@@ -1655,8 +1650,7 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>print(response<span style="color:#f92672">.</span>choices[<span style="color:#ae81ff">0</span>]<span style="color:#f92672">.</span>message<span style="color:#f92672">.</span>content)
 </span></span></code></pre></div><blockquote>
-<p><strong>Tip:</strong> If you’re not using Python, check out the <a class="link" href="https://github.com/bilgeai/Litellm"  target="_blank" rel="noopener"
-    >Litellm GitHub repo</a> for community wrappers in Node.js, Go, and Rust.</p>
+<p><strong>Tip:</strong> If you’re not using Python, check out the <a href="https://github.com/bilgeai/Litellm">Litellm GitHub repo</a> for community wrappers in Node.js, Go, and Rust.</p>
 </blockquote>
 <hr>
 <h2 id="3-realworld-example-building-a-chatbot-with-retrievalaugmented-generation">3. Real‑World Example: Building a Chatbot with Retrieval‑Augmented Generation</h2>
@@ -1761,10 +1755,8 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
 <hr>
 <h3 id="want-more">Want More?</h3>
 <ul>
-<li><strong>Deep Dive Video</strong>: <a class="link" href="https://youtu.be/xxxxxx"  target="_blank" rel="noopener"
-    >Litellm Architecture Overview (YouTube)</a></li>
-<li><strong>Hands‑On Repo</strong>: <a class="link" href="https://github.com/bilgeai/litellm-examples"  target="_blank" rel="noopener"
-    >litellm‑examples – GitHub</a></li>
+<li><strong>Deep Dive Video</strong>: <a href="https://youtu.be/xxxxxx">Litellm Architecture Overview (YouTube)</a></li>
+<li><strong>Hands‑On Repo</strong>: <a href="https://github.com/bilgeai/litellm-examples">litellm‑examples – GitHub</a></li>
 <li><strong>Slack Community</strong>: <code>#litellm</code> on the LangChain Slack workspace</li>
 </ul>
 <p>Happy prompting! 🎉
@@ -2401,9 +2393,8 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/free-llm-api-resources/</link>
       <pubDate>Sun, 08 Mar 2026 17:33:07 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/free-llm-api-resources/</guid>
-      <description>&lt;p&gt;&lt;a class=&#34;link&#34; href=&#34;https://github.com/cheahjs/free-llm-api-resources/blob/main/README.md&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://github.com/cheahjs/free-llm-api-resources/blob/main/README.md&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h1 id=&#34;free-llm-api-resources&#34;&gt;Free LLM API resources&lt;/h1&gt;&#xA;&lt;p&gt;This lists various services that provide free access or credits towards API-based LLM usage.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;[!NOTE]&lt;br&gt;&#xA;Please don&amp;rsquo;t abuse these services, else we might lose them.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;[!WARNING]&lt;br&gt;&#xA;This list explicitly excludes any services that are not legitimate (eg reverse engineers an existing chatbot)&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#free-providers&#34; &gt;Free Providers&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#openrouter&#34; &gt;OpenRouter&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#google-ai-studio&#34; &gt;Google AI Studio&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#nvidia-nim&#34; &gt;NVIDIA NIM&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#mistral-la-plateforme&#34; &gt;Mistral (La Plateforme)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#mistral-codestral&#34; &gt;Mistral (Codestral)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#huggingface-inference-providers&#34; &gt;HuggingFace Inference Providers&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#vercel-ai-gateway&#34; &gt;Vercel AI Gateway&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#opencode-zen&#34; &gt;OpenCode Zen&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#cerebras&#34; &gt;Cerebras&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#groq&#34; &gt;Groq&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#cohere&#34; &gt;Cohere&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#github-models&#34; &gt;GitHub Models&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#cloudflare-workers-ai&#34; &gt;Cloudflare Workers AI&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#providers-with-trial-credits&#34; &gt;Providers with trial credits&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#fireworks&#34; &gt;Fireworks&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#baseten&#34; &gt;Baseten&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#nebius&#34; &gt;Nebius&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#novita&#34; &gt;Novita&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#ai21&#34; &gt;AI21&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#upstage&#34; &gt;Upstage&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#nlp-cloud&#34; &gt;NLP Cloud&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#alibaba-cloud-international-model-studio&#34; &gt;Alibaba Cloud (International) Model Studio&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#modal&#34; &gt;Modal&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#inferencenet&#34; &gt;Inference.net&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#hyperbolic&#34; &gt;Hyperbolic&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#sambanova-cloud&#34; &gt;SambaNova Cloud&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;#scaleway-generative-apis&#34; &gt;Scaleway Generative APIs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;free-providers&#34;&gt;Free Providers&lt;/h2&gt;&#xA;&lt;h3 id=&#34;openrouter&#34;&gt;&lt;a class=&#34;link&#34; href=&#34;https://openrouter.ai&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;OpenRouter&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;Limits:&lt;/strong&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p><a class="link" href="https://github.com/cheahjs/free-llm-api-resources/blob/main/README.md"  target="_blank" rel="noopener"
-    >https://github.com/cheahjs/free-llm-api-resources/blob/main/README.md</a></p>
+      <description>&lt;p&gt;&lt;a href=&#34;https://github.com/cheahjs/free-llm-api-resources/blob/main/README.md&#34;&gt;https://github.com/cheahjs/free-llm-api-resources/blob/main/README.md&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h1 id=&#34;free-llm-api-resources&#34;&gt;Free LLM API resources&lt;/h1&gt;&#xA;&lt;p&gt;This lists various services that provide free access or credits towards API-based LLM usage.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;[!NOTE]&lt;br&gt;&#xA;Please don&amp;rsquo;t abuse these services, else we might lose them.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;[!WARNING]&lt;br&gt;&#xA;This list explicitly excludes any services that are not legitimate (eg reverse engineers an existing chatbot)&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#free-providers&#34;&gt;Free Providers&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#openrouter&#34;&gt;OpenRouter&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#google-ai-studio&#34;&gt;Google AI Studio&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#nvidia-nim&#34;&gt;NVIDIA NIM&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#mistral-la-plateforme&#34;&gt;Mistral (La Plateforme)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#mistral-codestral&#34;&gt;Mistral (Codestral)&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#huggingface-inference-providers&#34;&gt;HuggingFace Inference Providers&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#vercel-ai-gateway&#34;&gt;Vercel AI Gateway&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#opencode-zen&#34;&gt;OpenCode Zen&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#cerebras&#34;&gt;Cerebras&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#groq&#34;&gt;Groq&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#cohere&#34;&gt;Cohere&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#github-models&#34;&gt;GitHub Models&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#cloudflare-workers-ai&#34;&gt;Cloudflare Workers AI&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#providers-with-trial-credits&#34;&gt;Providers with trial credits&lt;/a&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#fireworks&#34;&gt;Fireworks&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#baseten&#34;&gt;Baseten&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#nebius&#34;&gt;Nebius&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#novita&#34;&gt;Novita&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#ai21&#34;&gt;AI21&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#upstage&#34;&gt;Upstage&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#nlp-cloud&#34;&gt;NLP Cloud&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#alibaba-cloud-international-model-studio&#34;&gt;Alibaba Cloud (International) Model Studio&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#modal&#34;&gt;Modal&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#inferencenet&#34;&gt;Inference.net&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#hyperbolic&#34;&gt;Hyperbolic&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#sambanova-cloud&#34;&gt;SambaNova Cloud&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/posts/free-llm-api-resources/#scaleway-generative-apis&#34;&gt;Scaleway Generative APIs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;free-providers&#34;&gt;Free Providers&lt;/h2&gt;&#xA;&lt;h3 id=&#34;openrouter&#34;&gt;&lt;a href=&#34;https://openrouter.ai&#34;&gt;OpenRouter&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;Limits:&lt;/strong&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/cheahjs/free-llm-api-resources/blob/main/README.md">https://github.com/cheahjs/free-llm-api-resources/blob/main/README.md</a></p>
 <h1 id="free-llm-api-resources">Free LLM API resources</h1>
 <p>This lists various services that provide free access or credits towards API-based LLM usage.</p>
 <blockquote>
@@ -2415,102 +2406,75 @@ Please don&rsquo;t abuse these services, else we might lose them.</p>
 This list explicitly excludes any services that are not legitimate (eg reverse engineers an existing chatbot)</p>
 </blockquote>
 <ul>
-<li><a class="link" href="#free-providers" >Free Providers</a>
+<li><a href="/posts/free-llm-api-resources/#free-providers">Free Providers</a>
 <ul>
-<li><a class="link" href="#openrouter" >OpenRouter</a></li>
-<li><a class="link" href="#google-ai-studio" >Google AI Studio</a></li>
-<li><a class="link" href="#nvidia-nim" >NVIDIA NIM</a></li>
-<li><a class="link" href="#mistral-la-plateforme" >Mistral (La Plateforme)</a></li>
-<li><a class="link" href="#mistral-codestral" >Mistral (Codestral)</a></li>
-<li><a class="link" href="#huggingface-inference-providers" >HuggingFace Inference Providers</a></li>
-<li><a class="link" href="#vercel-ai-gateway" >Vercel AI Gateway</a></li>
-<li><a class="link" href="#opencode-zen" >OpenCode Zen</a></li>
-<li><a class="link" href="#cerebras" >Cerebras</a></li>
-<li><a class="link" href="#groq" >Groq</a></li>
-<li><a class="link" href="#cohere" >Cohere</a></li>
-<li><a class="link" href="#github-models" >GitHub Models</a></li>
-<li><a class="link" href="#cloudflare-workers-ai" >Cloudflare Workers AI</a></li>
+<li><a href="/posts/free-llm-api-resources/#openrouter">OpenRouter</a></li>
+<li><a href="/posts/free-llm-api-resources/#google-ai-studio">Google AI Studio</a></li>
+<li><a href="/posts/free-llm-api-resources/#nvidia-nim">NVIDIA NIM</a></li>
+<li><a href="/posts/free-llm-api-resources/#mistral-la-plateforme">Mistral (La Plateforme)</a></li>
+<li><a href="/posts/free-llm-api-resources/#mistral-codestral">Mistral (Codestral)</a></li>
+<li><a href="/posts/free-llm-api-resources/#huggingface-inference-providers">HuggingFace Inference Providers</a></li>
+<li><a href="/posts/free-llm-api-resources/#vercel-ai-gateway">Vercel AI Gateway</a></li>
+<li><a href="/posts/free-llm-api-resources/#opencode-zen">OpenCode Zen</a></li>
+<li><a href="/posts/free-llm-api-resources/#cerebras">Cerebras</a></li>
+<li><a href="/posts/free-llm-api-resources/#groq">Groq</a></li>
+<li><a href="/posts/free-llm-api-resources/#cohere">Cohere</a></li>
+<li><a href="/posts/free-llm-api-resources/#github-models">GitHub Models</a></li>
+<li><a href="/posts/free-llm-api-resources/#cloudflare-workers-ai">Cloudflare Workers AI</a></li>
 </ul>
 </li>
-<li><a class="link" href="#providers-with-trial-credits" >Providers with trial credits</a>
+<li><a href="/posts/free-llm-api-resources/#providers-with-trial-credits">Providers with trial credits</a>
 <ul>
-<li><a class="link" href="#fireworks" >Fireworks</a></li>
-<li><a class="link" href="#baseten" >Baseten</a></li>
-<li><a class="link" href="#nebius" >Nebius</a></li>
-<li><a class="link" href="#novita" >Novita</a></li>
-<li><a class="link" href="#ai21" >AI21</a></li>
-<li><a class="link" href="#upstage" >Upstage</a></li>
-<li><a class="link" href="#nlp-cloud" >NLP Cloud</a></li>
-<li><a class="link" href="#alibaba-cloud-international-model-studio" >Alibaba Cloud (International) Model Studio</a></li>
-<li><a class="link" href="#modal" >Modal</a></li>
-<li><a class="link" href="#inferencenet" >Inference.net</a></li>
-<li><a class="link" href="#hyperbolic" >Hyperbolic</a></li>
-<li><a class="link" href="#sambanova-cloud" >SambaNova Cloud</a></li>
-<li><a class="link" href="#scaleway-generative-apis" >Scaleway Generative APIs</a></li>
+<li><a href="/posts/free-llm-api-resources/#fireworks">Fireworks</a></li>
+<li><a href="/posts/free-llm-api-resources/#baseten">Baseten</a></li>
+<li><a href="/posts/free-llm-api-resources/#nebius">Nebius</a></li>
+<li><a href="/posts/free-llm-api-resources/#novita">Novita</a></li>
+<li><a href="/posts/free-llm-api-resources/#ai21">AI21</a></li>
+<li><a href="/posts/free-llm-api-resources/#upstage">Upstage</a></li>
+<li><a href="/posts/free-llm-api-resources/#nlp-cloud">NLP Cloud</a></li>
+<li><a href="/posts/free-llm-api-resources/#alibaba-cloud-international-model-studio">Alibaba Cloud (International) Model Studio</a></li>
+<li><a href="/posts/free-llm-api-resources/#modal">Modal</a></li>
+<li><a href="/posts/free-llm-api-resources/#inferencenet">Inference.net</a></li>
+<li><a href="/posts/free-llm-api-resources/#hyperbolic">Hyperbolic</a></li>
+<li><a href="/posts/free-llm-api-resources/#sambanova-cloud">SambaNova Cloud</a></li>
+<li><a href="/posts/free-llm-api-resources/#scaleway-generative-apis">Scaleway Generative APIs</a></li>
 </ul>
 </li>
 </ul>
 <h2 id="free-providers">Free Providers</h2>
-<h3 id="openrouter"><a class="link" href="https://openrouter.ai"  target="_blank" rel="noopener"
-    >OpenRouter</a></h3>
+<h3 id="openrouter"><a href="https://openrouter.ai">OpenRouter</a></h3>
 <p><strong>Limits:</strong></p>
-<p><a class="link" href="https://openrouter.ai/docs/api/reference/limits"  target="_blank" rel="noopener"
-    >20 requests/minute
+<p><a href="https://openrouter.ai/docs/api/reference/limits">20 requests/minute
 50 requests/day
 Up to 1000 requests/day with $10 lifetime topup</a></p>
 <p>Models share a common quota.</p>
 <ul>
-<li><a class="link" href="https://openrouter.ai/google/gemma-3-12b-it:free"  target="_blank" rel="noopener"
-    >Gemma 3 12B Instruct</a></li>
-<li><a class="link" href="https://openrouter.ai/google/gemma-3-27b-it:free"  target="_blank" rel="noopener"
-    >Gemma 3 27B Instruct</a></li>
-<li><a class="link" href="https://openrouter.ai/google/gemma-3-4b-it:free"  target="_blank" rel="noopener"
-    >Gemma 3 4B Instruct</a></li>
-<li><a class="link" href="https://openrouter.ai/nousresearch/hermes-3-llama-3.1-405b:free"  target="_blank" rel="noopener"
-    >Hermes 3 Llama 3.1 405B</a></li>
-<li><a class="link" href="https://openrouter.ai/meta-llama/llama-3.2-3b-instruct:free"  target="_blank" rel="noopener"
-    >Llama 3.2 3B Instruct</a></li>
-<li><a class="link" href="https://openrouter.ai/meta-llama/llama-3.3-70b-instruct:free"  target="_blank" rel="noopener"
-    >Llama 3.3 70B Instruct</a></li>
-<li><a class="link" href="https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct:free"  target="_blank" rel="noopener"
-    >Mistral Small 3.1 24B Instruct</a></li>
-<li><a class="link" href="https://openrouter.ai/arcee-ai/trinity-large-preview:free"  target="_blank" rel="noopener"
-    >arcee-ai/trinity-large-preview:free</a></li>
-<li><a class="link" href="https://openrouter.ai/arcee-ai/trinity-mini:free"  target="_blank" rel="noopener"
-    >arcee-ai/trinity-mini:free</a></li>
-<li><a class="link" href="https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition:free"  target="_blank" rel="noopener"
-    >cognitivecomputations/dolphin-mistral-24b-venice-edition:free</a></li>
-<li><a class="link" href="https://openrouter.ai/google/gemma-3n-e2b-it:free"  target="_blank" rel="noopener"
-    >google/gemma-3n-e2b-it:free</a></li>
-<li><a class="link" href="https://openrouter.ai/google/gemma-3n-e4b-it:free"  target="_blank" rel="noopener"
-    >google/gemma-3n-e4b-it:free</a></li>
-<li><a class="link" href="https://openrouter.ai/liquid/lfm-2.5-1.2b-instruct:free"  target="_blank" rel="noopener"
-    >liquid/lfm-2.5-1.2b-instruct:free</a></li>
-<li><a class="link" href="https://openrouter.ai/liquid/lfm-2.5-1.2b-thinking:free"  target="_blank" rel="noopener"
-    >liquid/lfm-2.5-1.2b-thinking:free</a></li>
-<li><a class="link" href="https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b:free"  target="_blank" rel="noopener"
-    >nvidia/nemotron-3-nano-30b-a3b:free</a></li>
-<li><a class="link" href="https://openrouter.ai/nvidia/nemotron-nano-12b-v2-vl:free"  target="_blank" rel="noopener"
-    >nvidia/nemotron-nano-12b-v2-vl:free</a></li>
-<li><a class="link" href="https://openrouter.ai/nvidia/nemotron-nano-9b-v2:free"  target="_blank" rel="noopener"
-    >nvidia/nemotron-nano-9b-v2:free</a></li>
-<li><a class="link" href="https://openrouter.ai/openai/gpt-oss-120b:free"  target="_blank" rel="noopener"
-    >openai/gpt-oss-120b:free</a></li>
-<li><a class="link" href="https://openrouter.ai/openai/gpt-oss-20b:free"  target="_blank" rel="noopener"
-    >openai/gpt-oss-20b:free</a></li>
-<li><a class="link" href="https://openrouter.ai/qwen/qwen3-4b:free"  target="_blank" rel="noopener"
-    >qwen/qwen3-4b:free</a></li>
-<li><a class="link" href="https://openrouter.ai/qwen/qwen3-coder:free"  target="_blank" rel="noopener"
-    >qwen/qwen3-coder:free</a></li>
-<li><a class="link" href="https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct:free"  target="_blank" rel="noopener"
-    >qwen/qwen3-next-80b-a3b-instruct:free</a></li>
-<li><a class="link" href="https://openrouter.ai/stepfun/step-3.5-flash:free"  target="_blank" rel="noopener"
-    >stepfun/step-3.5-flash:free</a></li>
-<li><a class="link" href="https://openrouter.ai/z-ai/glm-4.5-air:free"  target="_blank" rel="noopener"
-    >z-ai/glm-4.5-air:free</a></li>
+<li><a href="https://openrouter.ai/google/gemma-3-12b-it:free">Gemma 3 12B Instruct</a></li>
+<li><a href="https://openrouter.ai/google/gemma-3-27b-it:free">Gemma 3 27B Instruct</a></li>
+<li><a href="https://openrouter.ai/google/gemma-3-4b-it:free">Gemma 3 4B Instruct</a></li>
+<li><a href="https://openrouter.ai/nousresearch/hermes-3-llama-3.1-405b:free">Hermes 3 Llama 3.1 405B</a></li>
+<li><a href="https://openrouter.ai/meta-llama/llama-3.2-3b-instruct:free">Llama 3.2 3B Instruct</a></li>
+<li><a href="https://openrouter.ai/meta-llama/llama-3.3-70b-instruct:free">Llama 3.3 70B Instruct</a></li>
+<li><a href="https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct:free">Mistral Small 3.1 24B Instruct</a></li>
+<li><a href="https://openrouter.ai/arcee-ai/trinity-large-preview:free">arcee-ai/trinity-large-preview:free</a></li>
+<li><a href="https://openrouter.ai/arcee-ai/trinity-mini:free">arcee-ai/trinity-mini:free</a></li>
+<li><a href="https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition:free">cognitivecomputations/dolphin-mistral-24b-venice-edition:free</a></li>
+<li><a href="https://openrouter.ai/google/gemma-3n-e2b-it:free">google/gemma-3n-e2b-it:free</a></li>
+<li><a href="https://openrouter.ai/google/gemma-3n-e4b-it:free">google/gemma-3n-e4b-it:free</a></li>
+<li><a href="https://openrouter.ai/liquid/lfm-2.5-1.2b-instruct:free">liquid/lfm-2.5-1.2b-instruct:free</a></li>
+<li><a href="https://openrouter.ai/liquid/lfm-2.5-1.2b-thinking:free">liquid/lfm-2.5-1.2b-thinking:free</a></li>
+<li><a href="https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b:free">nvidia/nemotron-3-nano-30b-a3b:free</a></li>
+<li><a href="https://openrouter.ai/nvidia/nemotron-nano-12b-v2-vl:free">nvidia/nemotron-nano-12b-v2-vl:free</a></li>
+<li><a href="https://openrouter.ai/nvidia/nemotron-nano-9b-v2:free">nvidia/nemotron-nano-9b-v2:free</a></li>
+<li><a href="https://openrouter.ai/openai/gpt-oss-120b:free">openai/gpt-oss-120b:free</a></li>
+<li><a href="https://openrouter.ai/openai/gpt-oss-20b:free">openai/gpt-oss-20b:free</a></li>
+<li><a href="https://openrouter.ai/qwen/qwen3-4b:free">qwen/qwen3-4b:free</a></li>
+<li><a href="https://openrouter.ai/qwen/qwen3-coder:free">qwen/qwen3-coder:free</a></li>
+<li><a href="https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct:free">qwen/qwen3-next-80b-a3b-instruct:free</a></li>
+<li><a href="https://openrouter.ai/stepfun/step-3.5-flash:free">stepfun/step-3.5-flash:free</a></li>
+<li><a href="https://openrouter.ai/z-ai/glm-4.5-air:free">z-ai/glm-4.5-air:free</a></li>
 </ul>
-<h3 id="google-ai-studio"><a class="link" href="https://aistudio.google.com"  target="_blank" rel="noopener"
-    >Google AI Studio</a></h3>
+<h3 id="google-ai-studio"><a href="https://aistudio.google.com">Google AI Studio</a></h3>
 <p>Data is used for training when used outside of the UK/CH/EEA/EU.</p>
 <p>Model Name  Model Limits</p>
 <ul>
@@ -2523,28 +2487,23 @@ Up to 1000 requests/day with $10 lifetime topup</a></p>
 <li>Gemma 3 4B Instruct  15,000 tokens/minute 14,400 requests/day 30 requests/minute</li>
 <li>Gemma 3 1B Instruct  15,000 tokens/minute 14,400 requests/day 30 requests/minute</li>
 </ul>
-<h3 id="nvidia-nim"><a class="link" href="https://build.nvidia.com/explore/discover"  target="_blank" rel="noopener"
-    >NVIDIA NIM</a></h3>
+<h3 id="nvidia-nim"><a href="https://build.nvidia.com/explore/discover">NVIDIA NIM</a></h3>
 <p>Phone number verification required.
 Models tend to be context window limited.</p>
 <p><strong>Limits:</strong> 40 requests/minute</p>
 <ul>
-<li><a class="link" href="https://build.nvidia.com/models"  target="_blank" rel="noopener"
-    >Various open models</a></li>
+<li><a href="https://build.nvidia.com/models">Various open models</a></li>
 </ul>
-<h3 id="mistral-la-plateforme"><a class="link" href="https://console.mistral.ai/"  target="_blank" rel="noopener"
-    >Mistral (La Plateforme)</a></h3>
+<h3 id="mistral-la-plateforme"><a href="https://console.mistral.ai/">Mistral (La Plateforme)</a></h3>
 <ul>
 <li>Free tier (Experiment plan) requires opting into data training</li>
 <li>Requires phone number verification.</li>
 </ul>
 <p><strong>Limits (per-model):</strong> 1 request/second, 500,000 tokens/minute, 1,000,000,000 tokens/month</p>
 <ul>
-<li><a class="link" href="https://docs.mistral.ai/getting-started/models/models_overview/"  target="_blank" rel="noopener"
-    >Open and Proprietary Mistral models</a></li>
+<li><a href="https://docs.mistral.ai/getting-started/models/models_overview/">Open and Proprietary Mistral models</a></li>
 </ul>
-<h3 id="mistral-codestral"><a class="link" href="https://codestral.mistral.ai/"  target="_blank" rel="noopener"
-    >Mistral (Codestral)</a></h3>
+<h3 id="mistral-codestral"><a href="https://codestral.mistral.ai/">Mistral (Codestral)</a></h3>
 <ul>
 <li>Currently free to use</li>
 <li>Monthly subscription based</li>
@@ -2554,21 +2513,16 @@ Models tend to be context window limited.</p>
 <ul>
 <li>Codestral</li>
 </ul>
-<h3 id="huggingface-inference-providers"><a class="link" href="https://huggingface.co/docs/inference-providers/en/index"  target="_blank" rel="noopener"
-    >HuggingFace Inference Providers</a></h3>
+<h3 id="huggingface-inference-providers"><a href="https://huggingface.co/docs/inference-providers/en/index">HuggingFace Inference Providers</a></h3>
 <p>HuggingFace Serverless Inference limited to models smaller than 10GB. Some popular models are supported even if they exceed 10GB.</p>
-<p><strong>Limits:</strong> <a class="link" href="https://huggingface.co/docs/inference-providers/en/pricing"  target="_blank" rel="noopener"
-    >$0.10/month in credits</a></p>
+<p><strong>Limits:</strong> <a href="https://huggingface.co/docs/inference-providers/en/pricing">$0.10/month in credits</a></p>
 <ul>
 <li>Various open models across supported providers</li>
 </ul>
-<h3 id="vercel-ai-gateway"><a class="link" href="https://vercel.com/docs/ai-gateway"  target="_blank" rel="noopener"
-    >Vercel AI Gateway</a></h3>
+<h3 id="vercel-ai-gateway"><a href="https://vercel.com/docs/ai-gateway">Vercel AI Gateway</a></h3>
 <p>Routes to various supported providers.</p>
-<p><strong>Limits:</strong> <a class="link" href="https://vercel.com/docs/ai-gateway/pricing"  target="_blank" rel="noopener"
-    >$5/month</a></p>
-<h3 id="opencode-zen"><a class="link" href="https://opencode.ai/docs/zen/"  target="_blank" rel="noopener"
-    >OpenCode Zen</a></h3>
+<p><strong>Limits:</strong> <a href="https://vercel.com/docs/ai-gateway/pricing">$5/month</a></p>
+<h3 id="opencode-zen"><a href="https://opencode.ai/docs/zen/">OpenCode Zen</a></h3>
 <p>AI gateway with curated models.</p>
 <p>Free models may use data for improvement.</p>
 <ul>
@@ -2576,15 +2530,13 @@ Models tend to be context window limited.</p>
 <li>MiniMax M2.5 Free</li>
 <li>Arcee Large Preview Free</li>
 </ul>
-<h3 id="cerebras"><a class="link" href="https://cloud.cerebras.ai/"  target="_blank" rel="noopener"
-    >Cerebras</a></h3>
+<h3 id="cerebras"><a href="https://cloud.cerebras.ai/">Cerebras</a></h3>
 <p>Model Name  Model Limits</p>
 <ul>
 <li>gpt-oss-120b  30 requests/minute 60,000 tokens/minute 900 requests/hour 1,000,000 tokens/hour 14,400 requests/day 1,000,000 tokens/day</li>
 <li>Llama 3.1 8B  30 requests/minute 60,000 tokens/minute 900 requests/hour 1,000,000 tokens/hour 14,400 requests/day 1,000,000 tokens/day</li>
 </ul>
-<h3 id="groq"><a class="link" href="https://console.groq.com"  target="_blank" rel="noopener"
-    >Groq</a></h3>
+<h3 id="groq"><a href="https://console.groq.com">Groq</a></h3>
 <p>Model Name  Model Limits</p>
 <ul>
 <li>Allam 2 7B  7,000 requests/day 6,000 tokens/minute</li>
@@ -2608,11 +2560,9 @@ Models tend to be context window limited.</p>
 <li>openai/gpt-oss-safeguard-20b  1,000 requests/day 8,000 tokens/minute</li>
 <li>qwen/qwen3-32b  1,000 requests/day 6,000 tokens/minute</li>
 </ul>
-<h3 id="cohere"><a class="link" href="https://cohere.com"  target="_blank" rel="noopener"
-    >Cohere</a></h3>
+<h3 id="cohere"><a href="https://cohere.com">Cohere</a></h3>
 <p><strong>Limits:</strong></p>
-<p><a class="link" href="https://docs.cohere.com/docs/rate-limits"  target="_blank" rel="noopener"
-    >20 requests/minute
+<p><a href="https://docs.cohere.com/docs/rate-limits">20 requests/minute
 1,000 requests/month</a></p>
 <p>Models share a common monthly quota.</p>
 <ul>
@@ -2631,11 +2581,9 @@ Models tend to be context window limited.</p>
 <li>tiny-aya-global</li>
 <li>tiny-aya-water</li>
 </ul>
-<h3 id="github-models"><a class="link" href="https://github.com/marketplace/models"  target="_blank" rel="noopener"
-    >GitHub Models</a></h3>
+<h3 id="github-models"><a href="https://github.com/marketplace/models">GitHub Models</a></h3>
 <p>Extremely restrictive input/output token limits.</p>
-<p><strong>Limits:</strong> <a class="link" href="https://docs.github.com/en/github-models/prototyping-with-ai-models#rate-limits"  target="_blank" rel="noopener"
-    >Dependent on Copilot subscription tier (Free/Pro/Pro+/Business/Enterprise)</a></p>
+<p><strong>Limits:</strong> <a href="https://docs.github.com/en/github-models/prototyping-with-ai-models#rate-limits">Dependent on Copilot subscription tier (Free/Pro/Pro+/Business/Enterprise)</a></p>
 <ul>
 <li>AI21 Jamba 1.5 Large</li>
 <li>Codestral 25.01</li>
@@ -2681,10 +2629,8 @@ Models tend to be context window limited.</p>
 <li>Phi-4-multimodal-instruct</li>
 <li>Phi-4-reasoning</li>
 </ul>
-<h3 id="cloudflare-workers-ai"><a class="link" href="https://developers.cloudflare.com/workers-ai"  target="_blank" rel="noopener"
-    >Cloudflare Workers AI</a></h3>
-<p><strong>Limits:</strong> <a class="link" href="https://developers.cloudflare.com/workers-ai/platform/pricing/#free-allocation"  target="_blank" rel="noopener"
-    >10,000 neurons/day</a></p>
+<h3 id="cloudflare-workers-ai"><a href="https://developers.cloudflare.com/workers-ai">Cloudflare Workers AI</a></h3>
+<p><strong>Limits:</strong> <a href="https://developers.cloudflare.com/workers-ai/platform/pricing/#free-allocation">10,000 neurons/day</a></p>
 <ul>
 <li>@cf/aisingapore/gemma-sea-lion-v4-27b-it</li>
 <li>@cf/ibm-granite/granite-4.0-h-micro</li>
@@ -2739,54 +2685,38 @@ Models tend to be context window limited.</p>
 <li>Zephyr 7B Beta (AWQ)</li>
 </ul>
 <h2 id="providers-with-trial-credits">Providers with trial credits</h2>
-<h3 id="fireworks"><a class="link" href="https://fireworks.ai/"  target="_blank" rel="noopener"
-    >Fireworks</a></h3>
+<h3 id="fireworks"><a href="https://fireworks.ai/">Fireworks</a></h3>
 <p><strong>Credits:</strong> $1</p>
-<p><strong>Models:</strong> <a class="link" href="https://fireworks.ai/models"  target="_blank" rel="noopener"
-    >Various open models</a></p>
-<h3 id="baseten"><a class="link" href="https://app.baseten.co/"  target="_blank" rel="noopener"
-    >Baseten</a></h3>
+<p><strong>Models:</strong> <a href="https://fireworks.ai/models">Various open models</a></p>
+<h3 id="baseten"><a href="https://app.baseten.co/">Baseten</a></h3>
 <p><strong>Credits:</strong> $30</p>
-<p><strong>Models:</strong> <a class="link" href="https://www.baseten.co/library/"  target="_blank" rel="noopener"
-    >Any supported model - pay by compute time</a></p>
-<h3 id="nebius"><a class="link" href="https://tokenfactory.nebius.com/"  target="_blank" rel="noopener"
-    >Nebius</a></h3>
+<p><strong>Models:</strong> <a href="https://www.baseten.co/library/">Any supported model - pay by compute time</a></p>
+<h3 id="nebius"><a href="https://tokenfactory.nebius.com/">Nebius</a></h3>
 <p><strong>Credits:</strong> $1</p>
-<p><strong>Models:</strong> <a class="link" href="https://tokenfactory.nebius.com/models"  target="_blank" rel="noopener"
-    >Various open models</a></p>
-<h3 id="novita"><a class="link" href="https://novita.ai/?ref=ytblmjc&amp;utm_source=affiliate"  target="_blank" rel="noopener"
-    >Novita</a></h3>
+<p><strong>Models:</strong> <a href="https://tokenfactory.nebius.com/models">Various open models</a></p>
+<h3 id="novita"><a href="https://novita.ai/?ref=ytblmjc&amp;utm_source=affiliate">Novita</a></h3>
 <p><strong>Credits:</strong> $0.5 for 1 year</p>
-<p><strong>Models:</strong> <a class="link" href="https://novita.ai/models"  target="_blank" rel="noopener"
-    >Various open models</a></p>
-<h3 id="ai21"><a class="link" href="https://studio.ai21.com/"  target="_blank" rel="noopener"
-    >AI21</a></h3>
+<p><strong>Models:</strong> <a href="https://novita.ai/models">Various open models</a></p>
+<h3 id="ai21"><a href="https://studio.ai21.com/">AI21</a></h3>
 <p><strong>Credits:</strong> $10 for 3 months</p>
 <p><strong>Models:</strong> Jamba family of models</p>
-<h3 id="upstage"><a class="link" href="https://console.upstage.ai/"  target="_blank" rel="noopener"
-    >Upstage</a></h3>
+<h3 id="upstage"><a href="https://console.upstage.ai/">Upstage</a></h3>
 <p><strong>Credits:</strong> $10 for 3 months</p>
 <p><strong>Models:</strong> Solar Pro/Mini</p>
-<h3 id="nlp-cloud"><a class="link" href="https://nlpcloud.com/home"  target="_blank" rel="noopener"
-    >NLP Cloud</a></h3>
+<h3 id="nlp-cloud"><a href="https://nlpcloud.com/home">NLP Cloud</a></h3>
 <p><strong>Credits:</strong> $15</p>
 <p><strong>Requirements:</strong> Phone number verification</p>
 <p><strong>Models:</strong> Various open models</p>
-<h3 id="alibaba-cloud-international-model-studio"><a class="link" href="https://bailian.console.alibabacloud.com/"  target="_blank" rel="noopener"
-    >Alibaba Cloud (International) Model Studio</a></h3>
+<h3 id="alibaba-cloud-international-model-studio"><a href="https://bailian.console.alibabacloud.com/">Alibaba Cloud (International) Model Studio</a></h3>
 <p><strong>Credits:</strong> 1 million tokens/model</p>
-<p><strong>Models:</strong> <a class="link" href="https://www.alibabacloud.com/en/product/modelstudio"  target="_blank" rel="noopener"
-    >Various open and proprietary Qwen models</a></p>
-<h3 id="modal"><a class="link" href="https://modal.com"  target="_blank" rel="noopener"
-    >Modal</a></h3>
+<p><strong>Models:</strong> <a href="https://www.alibabacloud.com/en/product/modelstudio">Various open and proprietary Qwen models</a></p>
+<h3 id="modal"><a href="https://modal.com">Modal</a></h3>
 <p><strong>Credits:</strong> $5/month upon sign up, $30/month with payment method added</p>
 <p><strong>Models:</strong> Any supported model - pay by compute time</p>
-<h3 id="inferencenet"><a class="link" href="https://inference.net"  target="_blank" rel="noopener"
-    >Inference.net</a></h3>
+<h3 id="inferencenet"><a href="https://inference.net">Inference.net</a></h3>
 <p><strong>Credits:</strong> $1, $25 on responding to email survey</p>
 <p><strong>Models:</strong> Various open models</p>
-<h3 id="hyperbolic"><a class="link" href="https://app.hyperbolic.ai/"  target="_blank" rel="noopener"
-    >Hyperbolic</a></h3>
+<h3 id="hyperbolic"><a href="https://app.hyperbolic.ai/">Hyperbolic</a></h3>
 <p><strong>Credits:</strong> $1</p>
 <p><strong>Models:</strong></p>
 <ul>
@@ -2813,8 +2743,7 @@ Models tend to be context window limited.</p>
 <li>qwen/qwen3-next-80b-a3b-instruct</li>
 <li>qwen/qwen3-next-80b-a3b-thinking</li>
 </ul>
-<h3 id="sambanova-cloud"><a class="link" href="https://cloud.sambanova.ai/"  target="_blank" rel="noopener"
-    >SambaNova Cloud</a></h3>
+<h3 id="sambanova-cloud"><a href="https://cloud.sambanova.ai/">SambaNova Cloud</a></h3>
 <p><strong>Credits:</strong> $5 for 3 months</p>
 <p><strong>Models:</strong></p>
 <ul>
@@ -2836,8 +2765,7 @@ Models tend to be context window limited.</p>
 <li>openai/gpt-oss-120b</li>
 <li>tbd</li>
 </ul>
-<h3 id="scaleway-generative-apis"><a class="link" href="https://console.scaleway.com/generative-api/models"  target="_blank" rel="noopener"
-    >Scaleway Generative APIs</a></h3>
+<h3 id="scaleway-generative-apis"><a href="https://console.scaleway.com/generative-api/models">Scaleway Generative APIs</a></h3>
 <p><strong>Credits:</strong> 1,000,000 free tokens</p>
 <p><strong>Models:</strong></p>
 <ul>
@@ -2875,7 +2803,7 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/hugo-theme-scrap/</link>
       <pubDate>Sun, 08 Mar 2026 17:33:07 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/hugo-theme-scrap/</guid>
-      <description>&lt;link href=&#34;https://assets.calendly.com/assets/external/widget.css&#34; rel=&#34;stylesheet&#34;&gt;&#xA;    &#xA;&#xA;    &#xA;    &lt;script type=&#34;text/javascript&#34; src=&#34;https://assets.calendly.com/assets/external/widget.js&#34; async&gt;&lt;/script&gt;&#xA;&#xA;    &#xA;        &#xA;        &#xA;            &#xA;        &#xA;        &#xA;        &#xA;        &lt;a href=&#34;&#34; onclick=Calendly.initPopupWidget({url:&amp;#32;&amp;#39;https://calendly.com/brzulovic&amp;#39;});return&amp;#32;false;&gt;Schedule time with me&lt;/a&gt;&#xA;    &#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;div style=&#34;width: 90%;height: 200px;margin: 0 auto&#34;&gt;&#xA;    &lt;canvas id=&#34;c4cdf5f8cbecc8ab8ecdc14644ddf2a5&#34;&gt;&lt;/canvas&gt;&#xA;&lt;/div&gt;&#xA;&lt;script src=&#34;https://cdn.jsdelivr.net/npm/chart.js/dist/Chart.min.js&#34;&gt;&lt;/script&gt;&#xA;&lt;script type=&#34;text/javascript&#34;&gt;&#xA;    var ctx = document.getElementById(&#39;c4cdf5f8cbecc8ab8ecdc14644ddf2a5&#39;).getContext(&#39;2d&#39;);&#xA;    var options = &#xA;{&#xA;    type: &#39;bar&#39;,&#xA;    data: {&#xA;        labels: [&#39;Red&#39;, &#39;Blue&#39;, &#39;Yellow&#39;, &#39;Green&#39;, &#39;Purple&#39;, &#39;Orange&#39;],&#xA;        datasets: [{&#xA;            label: &#39;Bar Chart&#39;,&#xA;            data: [12, 19, 18, 16, 13, 14],&#xA;            backgroundColor: [&#xA;                &#39;rgba(255, 99, 132, 0.2)&#39;,&#xA;                &#39;rgba(54, 162, 235, 0.2)&#39;,&#xA;                &#39;rgba(255, 206, 86, 0.2)&#39;,&#xA;                &#39;rgba(75, 192, 192, 0.2)&#39;,&#xA;                &#39;rgba(153, 102, 255, 0.2)&#39;,&#xA;                &#39;rgba(255, 159, 64, 0.2)&#39;&#xA;            ],&#xA;            borderColor: [&#xA;                &#39;rgba(255, 99, 132, 1)&#39;,&#xA;                &#39;rgba(54, 162, 235, 1)&#39;,&#xA;                &#39;rgba(255, 206, 86, 1)&#39;,&#xA;                &#39;rgba(75, 192, 192, 1)&#39;,&#xA;                &#39;rgba(153, 102, 255, 1)&#39;,&#xA;                &#39;rgba(255, 159, 64, 1)&#39;&#xA;            ],&#xA;            borderWidth: 1&#xA;        }]&#xA;    },&#xA;    options: {&#xA;        maintainAspectRatio: false,&#xA;        scales: {&#xA;            yAxes: [{&#xA;                ticks: {&#xA;                    beginAtZero: true&#xA;                }&#xA;            }]&#xA;        }&#xA;    }&#xA;};&#xA;    new Chart(ctx, options);&#xA;&lt;/script&gt;</description>
+      <description>&lt;link href=&#34;https://assets.calendly.com/assets/external/widget.css&#34; rel=&#34;stylesheet&#34;&gt;&#xA;    &#xA;&#xA;    &#xA;    &lt;script type=&#34;text/javascript&#34; src=&#34;https://assets.calendly.com/assets/external/widget.js&#34; async&gt;&lt;/script&gt;&#xA;&#xA;    &#xA;        &#xA;        &#xA;            &#xA;        &#xA;        &#xA;        &#xA;        &lt;a href=&#34;&#34; onclick=Calendly.initPopupWidget({url:&amp;#32;&amp;#39;https://calendly.com/brzulovic&amp;#39;});return&amp;#32;false;&gt;Schedule time with me&lt;/a&gt;&#xA;    &#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;div style=&#34;width: 90%;height: 200px;margin: 0 auto&#34;&gt;&#xA;    &lt;canvas id=&#34;5fecbd512ddf4886be4ac48fdcc4cacc&#34;&gt;&lt;/canvas&gt;&#xA;&lt;/div&gt;&#xA;&lt;script src=&#34;https://cdn.jsdelivr.net/npm/chart.js/dist/Chart.min.js&#34;&gt;&lt;/script&gt;&#xA;&lt;script type=&#34;text/javascript&#34;&gt;&#xA;    var ctx = document.getElementById(&#39;5fecbd512ddf4886be4ac48fdcc4cacc&#39;).getContext(&#39;2d&#39;);&#xA;    var options = &#xA;{&#xA;    type: &#39;bar&#39;,&#xA;    data: {&#xA;        labels: [&#39;Red&#39;, &#39;Blue&#39;, &#39;Yellow&#39;, &#39;Green&#39;, &#39;Purple&#39;, &#39;Orange&#39;],&#xA;        datasets: [{&#xA;            label: &#39;Bar Chart&#39;,&#xA;            data: [12, 19, 18, 16, 13, 14],&#xA;            backgroundColor: [&#xA;                &#39;rgba(255, 99, 132, 0.2)&#39;,&#xA;                &#39;rgba(54, 162, 235, 0.2)&#39;,&#xA;                &#39;rgba(255, 206, 86, 0.2)&#39;,&#xA;                &#39;rgba(75, 192, 192, 0.2)&#39;,&#xA;                &#39;rgba(153, 102, 255, 0.2)&#39;,&#xA;                &#39;rgba(255, 159, 64, 0.2)&#39;&#xA;            ],&#xA;            borderColor: [&#xA;                &#39;rgba(255, 99, 132, 1)&#39;,&#xA;                &#39;rgba(54, 162, 235, 1)&#39;,&#xA;                &#39;rgba(255, 206, 86, 1)&#39;,&#xA;                &#39;rgba(75, 192, 192, 1)&#39;,&#xA;                &#39;rgba(153, 102, 255, 1)&#39;,&#xA;                &#39;rgba(255, 159, 64, 1)&#39;&#xA;            ],&#xA;            borderWidth: 1&#xA;        }]&#xA;    },&#xA;    options: {&#xA;        maintainAspectRatio: false,&#xA;        scales: {&#xA;            yAxes: [{&#xA;                ticks: {&#xA;                    beginAtZero: true&#xA;                }&#xA;            }]&#xA;        }&#xA;    }&#xA;};&#xA;    new Chart(ctx, options);&#xA;&lt;/script&gt;</description>
       <content:encoded><![CDATA[
 
 
@@ -2911,11 +2839,11 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
 
 
 <div style="width: 90%;height: 200px;margin: 0 auto">
-    <canvas id="c4cdf5f8cbecc8ab8ecdc14644ddf2a5"></canvas>
+    <canvas id="5fecbd512ddf4886be4ac48fdcc4cacc"></canvas>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/chart.js/dist/Chart.min.js"></script>
 <script type="text/javascript">
-    var ctx = document.getElementById('c4cdf5f8cbecc8ab8ecdc14644ddf2a5').getContext('2d');
+    var ctx = document.getElementById('5fecbd512ddf4886be4ac48fdcc4cacc').getContext('2d');
     var options = 
 {
     type: 'bar',
@@ -3108,8 +3036,7 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
 <p>Okay, let&rsquo;s get our hands dirty! Here&rsquo;s how to get CrewAI up and running:</p>
 <ol>
 <li>
-<p><strong>Install Python:</strong> Ensure you have Python 3.8 or higher installed. You can download it from <a class="link" href="https://www.python.org/downloads/"  target="_blank" rel="noopener"
-    >python.org</a>.</p>
+<p><strong>Install Python:</strong> Ensure you have Python 3.8 or higher installed. You can download it from <a href="https://www.python.org/downloads/">python.org</a>.</p>
 </li>
 <li>
 <p><strong>Create a Virtual Environment (Recommended):</strong>  Using a virtual environment keeps your project dependencies isolated.</p>
@@ -3122,8 +3049,7 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pip install crewai
 </span></span></code></pre></div></li>
 <li>
-<p><strong>Install OpenAI (or your preferred LLM provider):</strong> CrewAI supports various Large Language Models (LLMs). We&rsquo;ll use OpenAI for this example. You&rsquo;ll also need an OpenAI API key.  Get one from <a class="link" href="https://platform.openai.com"  target="_blank" rel="noopener"
-    >platform.openai.com</a>.</p>
+<p><strong>Install OpenAI (or your preferred LLM provider):</strong> CrewAI supports various Large Language Models (LLMs). We&rsquo;ll use OpenAI for this example. You&rsquo;ll also need an OpenAI API key.  Get one from <a href="https://platform.openai.com">platform.openai.com</a>.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pip install openai
 </span></span></code></pre></div></li>
 <li>
@@ -3214,25 +3140,17 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/brzulovicai/admin/</link>
       <pubDate>Sat, 31 Jan 2026 14:54:06 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/brzulovicai/admin/</guid>
-      <description>&lt;h3 id=&#34;adminbrzulovicaiip-ddnscom&#34;&gt;admin.brzulovicai.ip-ddns.com;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/veille&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/prompts&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/log/ai&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/log/ai&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/log/errors&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/log/errors&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/cache&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/cache&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/%28&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
+      <description>&lt;h3 id=&#34;adminbrzulovicaiip-ddnscom&#34;&gt;admin.brzulovicai.ip-ddns.com;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/&#34;&gt;https://admin.brzulovicai.ip-ddns.com/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/veille&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/prompts&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/log/ai&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/log/ai&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/log/errors&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/log/errors&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/cache&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/cache&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/%28&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/&#34;&gt;https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
       <content:encoded><![CDATA[<h3 id="adminbrzulovicaiip-ddnscom">admin.brzulovicai.ip-ddns.com;</h3>
 <ul>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/veille"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/veille</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/prompts"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/prompts</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/log/ai"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/log/ai</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/log/errors"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/log/errors</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/cache"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/cache</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/%28"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/(</a>.*)</li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/">https://admin.brzulovicai.ip-ddns.com/</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/veille">https://admin.brzulovicai.ip-ddns.com/n8n/veille</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/prompts">https://admin.brzulovicai.ip-ddns.com/n8n/prompts</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/log/ai">https://admin.brzulovicai.ip-ddns.com/n8n/log/ai</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/log/errors">https://admin.brzulovicai.ip-ddns.com/n8n/log/errors</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/cache">https://admin.brzulovicai.ip-ddns.com/n8n/cache</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/%28">https://admin.brzulovicai.ip-ddns.com/n8n/(</a>.*)</li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/">https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/</a></li>
 </ul>
 <hr>
 ]]></content:encoded>
@@ -3242,29 +3160,19 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/brzulovicai/api/</link>
       <pubDate>Sat, 31 Jan 2026 14:54:06 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/brzulovicai/api/</guid>
-      <description>&lt;h2 id=&#34;apibrzulovicaiip-ddnscom&#34;&gt;api.brzulovicai.ip-ddns.com;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com/@api_error&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com/@api_error&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//baserow&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//baserow&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//fabric/%28&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//fabric/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/veille&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/prompts&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/log/ai&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/log/ai&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/log/errors&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/log/errors&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/cache&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/cache&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
+      <description>&lt;h2 id=&#34;apibrzulovicaiip-ddnscom&#34;&gt;api.brzulovicai.ip-ddns.com;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com/@api_error&#34;&gt;https://api.brzulovicai.ip-ddns.com/@api_error&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//&#34;&gt;https://api.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//baserow&#34;&gt;https://api.brzulovicai.ip-ddns.com//baserow&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//fabric/%28&#34;&gt;https://api.brzulovicai.ip-ddns.com//fabric/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/veille&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/prompts&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/log/ai&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/log/ai&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/log/errors&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/log/errors&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/cache&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/cache&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;&gt;https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
       <content:encoded><![CDATA[<h2 id="apibrzulovicaiip-ddnscom">api.brzulovicai.ip-ddns.com;</h2>
 <ul>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com/@api_error"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com/@api_error</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//baserow"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//baserow</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//fabric/%28"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//fabric/(</a>.*)</li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/veille"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/veille</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/prompts"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/prompts</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/log/ai"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/log/ai</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/log/errors"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/log/errors</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/cache"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/cache</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com/@api_error">https://api.brzulovicai.ip-ddns.com/@api_error</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//">https://api.brzulovicai.ip-ddns.com//</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//baserow">https://api.brzulovicai.ip-ddns.com//baserow</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//fabric/%28">https://api.brzulovicai.ip-ddns.com//fabric/(</a>.*)</li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/veille">https://api.brzulovicai.ip-ddns.com//n8n/veille</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/prompts">https://api.brzulovicai.ip-ddns.com//n8n/prompts</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/log/ai">https://api.brzulovicai.ip-ddns.com//n8n/log/ai</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/log/errors">https://api.brzulovicai.ip-ddns.com//n8n/log/errors</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/cache">https://api.brzulovicai.ip-ddns.com//n8n/cache</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/">https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
 </ul>
 <hr>
 ]]></content:encoded>
@@ -3274,49 +3182,29 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/brzulovicai/todo/</link>
       <pubDate>Sat, 31 Jan 2026 14:54:06 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/brzulovicai/todo/</guid>
-      <description>&lt;h2 id=&#34;appbrzulovicaiip-ddnscom&#34;&gt;app.brzulovicai.ip-ddns.com;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com/&lt;/a&gt;~ ^/(form|app)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//hugo/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//hugo/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//opencode/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//opencode/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//www&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//www&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//rpimonitor&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//haproxy/dietpi&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//haproxy/dietpi&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//haproxy/zero2&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//haproxy/zero2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//openwebui&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//openwebui&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//veille&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//perplexity&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//perplexity&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com/&lt;/a&gt;~ /form-.*/&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//fabric&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//fabric&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//app&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//app&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//whisper&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//whisper&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//scrap&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//scrap&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//prompts&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
+      <description>&lt;h2 id=&#34;appbrzulovicaiip-ddnscom&#34;&gt;app.brzulovicai.ip-ddns.com;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com/&#34;&gt;https://app.brzulovicai.ip-ddns.com/&lt;/a&gt;~ ^/(form|app)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//&#34;&gt;https://app.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;&gt;https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//hugo/&#34;&gt;https://app.brzulovicai.ip-ddns.com//hugo/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//opencode/&#34;&gt;https://app.brzulovicai.ip-ddns.com//opencode/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//www&#34;&gt;https://app.brzulovicai.ip-ddns.com//www&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor&#34;&gt;https://app.brzulovicai.ip-ddns.com//rpimonitor&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2&#34;&gt;https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi&#34;&gt;https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//haproxy/dietpi&#34;&gt;https://app.brzulovicai.ip-ddns.com//haproxy/dietpi&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//haproxy/zero2&#34;&gt;https://app.brzulovicai.ip-ddns.com//haproxy/zero2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//openwebui&#34;&gt;https://app.brzulovicai.ip-ddns.com//openwebui&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//veille&#34;&gt;https://app.brzulovicai.ip-ddns.com//veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//perplexity&#34;&gt;https://app.brzulovicai.ip-ddns.com//perplexity&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com/&#34;&gt;https://app.brzulovicai.ip-ddns.com/&lt;/a&gt;~ /form-.*/&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//fabric&#34;&gt;https://app.brzulovicai.ip-ddns.com//fabric&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//app&#34;&gt;https://app.brzulovicai.ip-ddns.com//app&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//whisper&#34;&gt;https://app.brzulovicai.ip-ddns.com//whisper&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//scrap&#34;&gt;https://app.brzulovicai.ip-ddns.com//scrap&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//prompts&#34;&gt;https://app.brzulovicai.ip-ddns.com//prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
       <content:encoded><![CDATA[<h2 id="appbrzulovicaiip-ddnscom">app.brzulovicai.ip-ddns.com;</h2>
 <ul>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com/</a>~ ^/(form|app)</li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//hugo/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//hugo/</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//opencode/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//opencode/</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//www"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//www</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//rpimonitor"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//rpimonitor</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//haproxy/dietpi"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//haproxy/dietpi</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//haproxy/zero2"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//haproxy/zero2</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//openwebui"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//openwebui</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//veille"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//veille</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//perplexity"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//perplexity</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com/</a>~ /form-.*/</li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//fabric"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//fabric</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//app"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//app</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//whisper"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//whisper</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//scrap"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//scrap</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//prompts"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//prompts</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com/">https://app.brzulovicai.ip-ddns.com/</a>~ ^/(form|app)</li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//">https://app.brzulovicai.ip-ddns.com//</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/">https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//hugo/">https://app.brzulovicai.ip-ddns.com//hugo/</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//opencode/">https://app.brzulovicai.ip-ddns.com//opencode/</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//www">https://app.brzulovicai.ip-ddns.com//www</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//rpimonitor">https://app.brzulovicai.ip-ddns.com//rpimonitor</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2">https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi">https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//haproxy/dietpi">https://app.brzulovicai.ip-ddns.com//haproxy/dietpi</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//haproxy/zero2">https://app.brzulovicai.ip-ddns.com//haproxy/zero2</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//openwebui">https://app.brzulovicai.ip-ddns.com//openwebui</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//veille">https://app.brzulovicai.ip-ddns.com//veille</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//perplexity">https://app.brzulovicai.ip-ddns.com//perplexity</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com/">https://app.brzulovicai.ip-ddns.com/</a>~ /form-.*/</li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//fabric">https://app.brzulovicai.ip-ddns.com//fabric</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//app">https://app.brzulovicai.ip-ddns.com//app</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//whisper">https://app.brzulovicai.ip-ddns.com//whisper</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//scrap">https://app.brzulovicai.ip-ddns.com//scrap</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//prompts">https://app.brzulovicai.ip-ddns.com//prompts</a></li>
 </ul>
 <hr>
 ]]></content:encoded>
@@ -3326,24 +3214,16 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/brzulovicai/www/</link>
       <pubDate>Sat, 31 Jan 2026 14:54:06 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/brzulovicai/www/</guid>
-      <description>&lt;h2&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;www.brzulovicai.ip-ddns.com&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com/@notfound&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com/@notfound&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//opencode/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//opencode/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//fabric/%28&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//fabric/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//openwebui&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//openwebui&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//notebook&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//notebook&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
-      <content:encoded><![CDATA[<h2><a class="link" href="https://www.brzulovicai.ip-ddns.com"  target="_blank" rel="noopener"
-    >www.brzulovicai.ip-ddns.com</a></h2>
+      <description>&lt;h2&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com&#34;&gt;www.brzulovicai.ip-ddns.com&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com/@notfound&#34;&gt;https://www.brzulovicai.ip-ddns.com/@notfound&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//&#34;&gt;https://www.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//opencode/&#34;&gt;https://www.brzulovicai.ip-ddns.com//opencode/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//fabric/%28&#34;&gt;https://www.brzulovicai.ip-ddns.com//fabric/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//openwebui&#34;&gt;https://www.brzulovicai.ip-ddns.com//openwebui&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//notebook&#34;&gt;https://www.brzulovicai.ip-ddns.com//notebook&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;&gt;https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
+      <content:encoded><![CDATA[<h2><a href="https://www.brzulovicai.ip-ddns.com">www.brzulovicai.ip-ddns.com</a></h2>
 <ul>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com/@notfound"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com/@notfound</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//opencode/"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//opencode/</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//fabric/%28"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//fabric/(</a>.*)</li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//openwebui"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//openwebui</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//notebook"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//notebook</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com/@notfound">https://www.brzulovicai.ip-ddns.com/@notfound</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//">https://www.brzulovicai.ip-ddns.com//</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//opencode/">https://www.brzulovicai.ip-ddns.com//opencode/</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//fabric/%28">https://www.brzulovicai.ip-ddns.com//fabric/(</a>.*)</li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//openwebui">https://www.brzulovicai.ip-ddns.com//openwebui</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//notebook">https://www.brzulovicai.ip-ddns.com//notebook</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/">https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
 </ul>
 <hr>
 ]]></content:encoded>
@@ -3353,7 +3233,7 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/my-first-post/</link>
       <pubDate>Sat, 31 Jan 2026 09:45:24 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/my-first-post/</guid>
-      <description>&lt;h1 id=&#34;feature-showcase&#34;&gt;Feature Showcase&lt;/h1&gt;&#xA;&lt;p&gt;Welcome to the comprehensive demonstration of our custom Hugo shortcodes. These elements are designed to maintain the sleek, glassmorphism aesthetic of your site while providing rich content formatting options.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-interaction-alerts&#34;&gt;1. Interaction Alerts&lt;/h2&gt;&#xA;&lt;p&gt;Use these to highlight important information or warnings within your documentation or blog posts.&lt;/p&gt;&#xA;&lt;div class=&#34;my-6 p-4 rounded-xl border border-blue-400 bg-blue-400 bg-opacity-10 flex items-start&#34;&gt;&#xA;    &lt;div class=&#34;mr-4 text-blue-400&#34;&gt;&#xA;        &lt;i class=&#34;fas fa-info-circle text-xl&#34;&gt;&lt;/i&gt;&#xA;    &lt;/div&gt;&#xA;    &lt;div class=&#34;text-sm opacity-90 text-blue-100&#34;&gt;&#xA;        &lt;strong&gt;Pro Tip:&lt;/strong&gt; You can use standard Markdown inside these shortcodes, including &lt;strong&gt;bold&lt;/strong&gt;, &lt;em&gt;italics&lt;/em&gt;, and &lt;a class=&#34;link&#34; href=&#34;https://google.com&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;links&lt;/a&gt;.&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;my-6 p-4 rounded-xl border border-yellow-400 bg-yellow-400 bg-opacity-10 flex items-start&#34;&gt;&#xA;    &lt;div class=&#34;mr-4 text-yellow-400&#34;&gt;&#xA;        &lt;i class=&#34;fas fa-exclamation-triangle text-xl&#34;&gt;&lt;/i&gt;&#xA;    &lt;/div&gt;&#xA;    &lt;div class=&#34;text-sm opacity-90 text-yellow-100&#34;&gt;&#xA;        &lt;strong&gt;Attention:&lt;/strong&gt; Ensure your &lt;code&gt;config.toml&lt;/code&gt; structure matches the expected parameters for the partials to render correctly.&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;2-dynamic-grids--icons&#34;&gt;2. Dynamic Grids &amp;amp; Icons&lt;/h2&gt;&#xA;&lt;p&gt;The grid shortcode allows you to create responsive layouts. It&amp;rsquo;s perfect for listing features, services, or project milestones.&lt;/p&gt;</description>
+      <description>&lt;h1 id=&#34;feature-showcase&#34;&gt;Feature Showcase&lt;/h1&gt;&#xA;&lt;p&gt;Welcome to the comprehensive demonstration of our custom Hugo shortcodes. These elements are designed to maintain the sleek, glassmorphism aesthetic of your site while providing rich content formatting options.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-interaction-alerts&#34;&gt;1. Interaction Alerts&lt;/h2&gt;&#xA;&lt;p&gt;Use these to highlight important information or warnings within your documentation or blog posts.&lt;/p&gt;&#xA;&lt;div class=&#34;my-6 p-4 rounded-xl border border-blue-400 bg-blue-400 bg-opacity-10 flex items-start&#34;&gt;&#xA;    &lt;div class=&#34;mr-4 text-blue-400&#34;&gt;&#xA;        &lt;i class=&#34;fas fa-info-circle text-xl&#34;&gt;&lt;/i&gt;&#xA;    &lt;/div&gt;&#xA;    &lt;div class=&#34;text-sm opacity-90 text-blue-100&#34;&gt;&#xA;        &lt;strong&gt;Pro Tip:&lt;/strong&gt; You can use standard Markdown inside these shortcodes, including &lt;strong&gt;bold&lt;/strong&gt;, &lt;em&gt;italics&lt;/em&gt;, and &lt;a href=&#34;https://google.com&#34;&gt;links&lt;/a&gt;.&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;my-6 p-4 rounded-xl border border-yellow-400 bg-yellow-400 bg-opacity-10 flex items-start&#34;&gt;&#xA;    &lt;div class=&#34;mr-4 text-yellow-400&#34;&gt;&#xA;        &lt;i class=&#34;fas fa-exclamation-triangle text-xl&#34;&gt;&lt;/i&gt;&#xA;    &lt;/div&gt;&#xA;    &lt;div class=&#34;text-sm opacity-90 text-yellow-100&#34;&gt;&#xA;        &lt;strong&gt;Attention:&lt;/strong&gt; Ensure your &lt;code&gt;config.toml&lt;/code&gt; structure matches the expected parameters for the partials to render correctly.&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;2-dynamic-grids--icons&#34;&gt;2. Dynamic Grids &amp;amp; Icons&lt;/h2&gt;&#xA;&lt;p&gt;The grid shortcode allows you to create responsive layouts. It&amp;rsquo;s perfect for listing features, services, or project milestones.&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h1 id="feature-showcase">Feature Showcase</h1>
 <p>Welcome to the comprehensive demonstration of our custom Hugo shortcodes. These elements are designed to maintain the sleek, glassmorphism aesthetic of your site while providing rich content formatting options.</p>
 <h2 id="1-interaction-alerts">1. Interaction Alerts</h2>
@@ -3363,8 +3243,7 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
         <i class="fas fa-info-circle text-xl"></i>
     </div>
     <div class="text-sm opacity-90 text-blue-100">
-        <strong>Pro Tip:</strong> You can use standard Markdown inside these shortcodes, including <strong>bold</strong>, <em>italics</em>, and <a class="link" href="https://google.com"  target="_blank" rel="noopener"
-    >links</a>.
+        <strong>Pro Tip:</strong> You can use standard Markdown inside these shortcodes, including <strong>bold</strong>, <em>italics</em>, and <a href="https://google.com">links</a>.
     </div>
 </div>
 <div class="my-6 p-4 rounded-xl border border-yellow-400 bg-yellow-400 bg-opacity-10 flex items-start">

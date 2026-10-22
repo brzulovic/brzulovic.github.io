@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Comptabilité on Mišel Brzulović - Senior QA DevOps Engineer</title>
+    <link>/tags/comptabilit%C3%A9/</link>
+    <description>Recent content in Comptabilité on Mišel Brzulović - Senior QA DevOps Engineer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <managingEditor>brzulovic@gmail.com</managingEditor>
+    <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Thu, 03 Dec 2026 13:52:14 +0000</lastBuildDate>
+    <atom:link href="/tags/comptabilit%C3%A9/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Paperasse : Des skills IA pour dompter votre comptabilité et vos impôts en France</title>
+      <link>/scrapped/paperasse-skills-ia-comptabilite-francaise/</link>
+      <pubDate>Thu, 03 Dec 2026 13:52:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/paperasse-skills-ia-comptabilite-francaise/</guid>
+      <description>&lt;h2 id=&#34;introduction-à-la-phobie-administrative-20&#34;&gt;Introduction à la phobie administrative 2.0&lt;/h2&gt;&#xA;&lt;p&gt;Tenir la comptabilité d&amp;rsquo;une petite société, remplir sa déclaration d&amp;rsquo;impôts ou estimer des frais de notaire sont autant de tâches qui ont de quoi déclencher de sévères crises de phobie administrative. Heureusement, l&amp;rsquo;écosystème de l&amp;rsquo;intelligence artificielle continue d&amp;rsquo;évoluer pour s&amp;rsquo;attaquer aux complexités locales, et notamment françaises.&lt;/p&gt;&#xA;&lt;p&gt;Créé par Romain Simon, le projet &lt;strong&gt;Paperasse&lt;/strong&gt; propose des compétences (&lt;em&gt;skills&lt;/em&gt;) taillées pour des agents IA comme Claude Code, Codex, Cursor ou Mistral Vibe. Ces derniers peuvent ainsi endosser le rôle d&amp;rsquo;expert-comptable, de contrôleur fiscal, de commissaire aux comptes, de fiscaliste, de notaire ou encore de syndic de copropriété.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="introduction-à-la-phobie-administrative-20">Introduction à la phobie administrative 2.0</h2>
+<p>Tenir la comptabilité d&rsquo;une petite société, remplir sa déclaration d&rsquo;impôts ou estimer des frais de notaire sont autant de tâches qui ont de quoi déclencher de sévères crises de phobie administrative. Heureusement, l&rsquo;écosystème de l&rsquo;intelligence artificielle continue d&rsquo;évoluer pour s&rsquo;attaquer aux complexités locales, et notamment françaises.</p>
+<p>Créé par Romain Simon, le projet <strong>Paperasse</strong> propose des compétences (<em>skills</em>) taillées pour des agents IA comme Claude Code, Codex, Cursor ou Mistral Vibe. Ces derniers peuvent ainsi endosser le rôle d&rsquo;expert-comptable, de contrôleur fiscal, de commissaire aux comptes, de fiscaliste, de notaire ou encore de syndic de copropriété.</p>
+<h2 id="ce-que-contient-le-projet-paperasse">Ce que contient le projet Paperasse</h2>
+<p>Le dépôt ne se contente pas de prompts textuels. Il intègre également des scripts vérifiés pour effectuer les calculs cruciaux — des opérations que l&rsquo;on préfère généralement ne pas déléguer aveuglément à un grand modèle de langage (LLM). On y retrouve notamment :</p>
+<ul>
+<li>Le calcul de l&rsquo;impôt sur les sociétés (IS)</li>
+<li>La gestion des amortissements et de la TVA</li>
+<li>La génération de fichiers des écritures comptables (FEC), de bilans ou de factures</li>
+<li>Des connecteurs pour vos transactions Qonto et vos paiements Stripe</li>
+</ul>
+<h2 id="installation-et-test-pratique">Installation et test pratique</h2>
+<p>Pour installer et configurer l&rsquo;ensemble sur votre environnement, il suffit d&rsquo;interagir avec votre agent IA préféré à l&rsquo;aide d&rsquo;un prompt simple :</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>Installe tous les skills du repo github https://github.com/romainsimon/paperasse
+</span></span><span style="display:flex;"><span>Lance ensuite le setup pour la gestion de toute ma paperasse
+</span></span></code></pre></div><p>L&rsquo;agent se charge alors de cloner le dépôt et d&rsquo;exécuter un assistant de configuration qui vous interroge sur le nom de votre structure, votre régime de TVA et vos comptes bancaires.</p>
+<p>Lors d&rsquo;un test avec une SASU fictive (« Brioche &amp; Octets ») et un relevé bancaire minimaliste, l&rsquo;agent s&rsquo;est montré capable de trier les dépenses, de traiter des abonnements facturés à l&rsquo;étranger sans facture immédiate, et de rappeler qu&rsquo;un compte courant débiteur est strictement interdit pour le président d&rsquo;une SASU.</p>
+<h2 id="simulation-fiscale-et-limites">Simulation fiscale et limites</h2>
+<p>Le projet brille également par son agent fiscaliste, utile par exemple pour comparer le Prélèvement Forfaitaire Unique (PFU) et l&rsquo;option pour le barème progressif. Soumis à un cas pratique pour un couple pacsé, le script Python intégré a su trancher avec précision en démontrant l&rsquo;intérêt de l&rsquo;abattement de 40% sur les dividendes.</p>
+<p>Cependant, un point de vigilance s&rsquo;impose : tout repose sur des barèmes et des textes juridiques qui doivent être mis à jour régulièrement via les contributions sur le dépôt GitHub. Certains tarifs (comme ceux des notaires) peuvent parfois accuser un léger décalage s&rsquo;ils ne sont pas mis à jour en temps réel par la communauté.</p>
+<h2 id="conclusion-et-précautions">Conclusion et précautions</h2>
+<p>Bien que ce type d&rsquo;outil permette de dégrossir un travail colossal, de simuler des scénarios et de générer des factures conformes (incluant le format XML Factur-X), il ne remplacera jamais un véritable expert-comptable. Restez donc vigilants quant à la confidentialité de vos données transmises aux services IA et vérifiez toujours les montants finaux.</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

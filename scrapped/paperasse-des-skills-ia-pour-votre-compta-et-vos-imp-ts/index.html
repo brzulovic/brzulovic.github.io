@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+
+<body class="bg-gray-900 text-white min-h-screen">
+    
+    <div class="bg-animation" id="bgAnimation"></div>
+
+    
+    <div class="container mx-auto px-4 py-12 max-w">
+        
+        <a href="/"
+            class="inline-flex items-center text-sm opacity-60 hover:opacity-100 transition-opacity mb-8">
+            <i class="fas fa-arrow-left mr-2"></i> Back to Linktree
+        </a>
+
+        <article class="bg-white bg-opacity-5 backdrop-blur-lg rounded-3xl p-8 border border-white border-opacity-10">
+            <header class="mb-8">
+                <h1 class="text-4xl font-bold mb-4">Paperasse - Des skills IA pour votre compta et vos impôts</h1>
+                <div class="flex items-center text-sm opacity-60 space-x-4">
+                    <span><i class="far fa-calendar-alt mr-2"></i>December 3, 2026</span>
+                    <span><i class="far fa-clock mr-2"></i>4 min read</span>
+                </div>
+                
+                <div class="flex flex-wrap gap-2 mt-4">
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#transcript</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#french</span>
+                    
+                </div>
+                
+            </header>
+
+            <div
+                class="prose prose-invert max-w-none prose-h2:text-2xl prose-h3:text-xl prose-a:text-blue-400 hover:prose-a:underline">
+                <h2 id="transcription-complète-de-la-vidéo">Transcription complète de la vidéo</h2>
+<p>J&rsquo;adore la France, mais même si la vie y est difficile. Pourquoi? Simplement à cause de l&rsquo;administratif et de la paperasse. En tant que phobique administratif, c&rsquo;est vraiment ce qui me fait regarder de près l&rsquo;expatriation, loool.</p>
+<p>Tenir la compta d&rsquo;une petite société, remplir sa déclaration d&rsquo;impôts, estimer les frais de notaire d&rsquo;un appart&hellip; Bref, la fucking paperasse a de quoi déclencher de sévère crises de <a href="https://korben.info/phobie-administrative.html">phobie administrative</a> chez tout le monde. Alors pour nous aider, mon nouveau héro du jour, Romain Simon, a créé &ldquo;<a href="https://github.com/romainsimon/paperasse">Paperasse</a>&rdquo;, des skills pour agents IA que Claude Code, Codex, Cursor ou Mistral Vibe peuvent consulter pour endosser le rôle d&rsquo;expert-comptable, de contrôleur fiscal, de commissaire aux comptes, de fiscaliste, de notaire ou encore de syndic de copro.</p>
+<p><img src="https://korben.info/paperasse-skills-ia-comptabilite-francaise/paperasse-skills-ia-comptabilite-francaise-1.png" alt="Image 1"></p>
+<p>Son dépôt contient également des scripts vérifiés pour tout ce qui est calculs importants. En effet, ce sont des choses qu&rsquo;on ne veut surtout pas confier à un LLM. Je pense au calcul de l&rsquo;impôt sur les sociétés, aux amortissements, à la TVA, ou encore sortir un fichier des écritures comptables, un bilan ou une facture. Le projet Paperasse contient aussi des connecteurs pour vos transactions Qonto et vos paiements Stripe.</p>
+<p>Voilà, donc si, comme moi, vous êtes en détresse émotionnelle dès que vous recevez un courrier de l&rsquo;administration française, je vous invite à installer ce projet en donnant tout simplement ce prompt à votre agent IA préféré :</p>
+<pre tabindex="0"><code>Installe tous les skills du repo github https://github.com/romainsimon/paperasse
+Lance ensuite le setup pour la gestion de toute ma paperasse
+</code></pre><p>L&rsquo;agent clonera alors le dépôt et lancera un setup qui vous demandera le nom de votre société, votre régime de TVA et vos comptes bancaires. Pour mes tests, j&rsquo;ai donc inventé une SASU, Brioche &amp; Octets, avec un relevé bancaire de huit lignes bidon, et j&rsquo;ai lancé Claude Code dessus avec le skill comptable, dans un environnement vierge.</p>
+<p>En 6 minutes, il a immobilisé l&rsquo;ordinateur portable au lieu de le passer en charge, traité l&rsquo;abonnement logiciel facturé depuis l&rsquo;Irlande en deux scénarios faute de facture pour trancher, et rangé le retrait au distributeur en compte d&rsquo;attente, en rappelant qu&rsquo;un compte courant débiteur est interdit au président d&rsquo;une SASU.</p>
+<p>Côté factures, le script de validation a refusé ma première tentative, à laquelle il manquait le SIREN du client et le numéro de TVA intracommunautaire de ma boîte. Une fois corrigée, le générateur m&rsquo;a sorti un PDF qui embarque son fichier XML Factur-X.</p>
+<p><img src="https://korben.info/paperasse-skills-ia-comptabilite-francaise/paperasse-skills-ia-comptabilite-francaise-2.png" alt="Image 2"></p>
+<p><em>La facture de ma fausse SASU, une fois le SIREN du client et mon numéro de TVA ajoutés</em></p>
+<p>L&rsquo;agent fiscaliste, quant à lui, ce sera plus à même de vous aider si vous êtes un particulier. Je lui ai soumis un couple pacsé imaginaire avec un enfant, 65 000 € de salaires et 2 000 € de dividendes, en lui demandant si l&rsquo;option pour le barème battait le PFU. Il a lancé son script Python sur les deux cas et conclu que oui, de 124 €, parce qu&rsquo;avec un taux marginal de 11 %, l&rsquo;abattement de 40 % et la CSG déductible font descendre l&rsquo;impôt sur ces dividendes sous les 12,8 % du PFU. J&rsquo;ai refait le calcul à la main, ça tombe juste.</p>
+<p><img src="https://korben.info/paperasse-skills-ia-comptabilite-francaise/paperasse-skills-ia-comptabilite-francaise-3.png" alt="Image 3"></p>
+<p><em>Le fiscaliste compare PFU et option barème pour un couple pacsé imaginaire</em></p>
+<p>Par contre, tout ça repose sur des barèmes qu&rsquo;il faut tenir à jour, et c&rsquo;est là que ça coince. En effet, ces mises à jour reposent sur les issues acceptées ou non sur le projet GitHub. Par exemple, y&rsquo;en a une qui est ouverte depuis fin août qui montre que le skill &ldquo;notaire&rdquo; calcule encore les émoluments de vente avec le tarif de 2016 alors que ça a changé depuis le 1er janvier 2021, et malheureusement, que les évaluations automatiques du projet valident ces calculs faux. Le correctif a bien été proposé, comme d&rsquo;autres mais aucun n&rsquo;a été fusionnée depuis le 11 juillet.</p>
+<p>Donc voilà, c&rsquo;est un super projet, mais il faudrait encore que ça suive un petit peu derrière donc utilisez-le mais en prenant soin de bien vérifier quand même les montants / tarifs / règles sont à jour.</p>
+<p>Reste maintenant la question de vos données&hellip; En effet, vos PDF et tout ce qui concerne vos données vont partir chez le service IA que vous utilisez. Donc ça, il faut en avoir conscience même si je sais que derrière, en général, les comptables mettent tout sur des drives mal sécurisés, et que prochainement la facturation électronique va faire leaker ça dans tous les sens.</p>
+<p>Mais bon, quoi qu&rsquo;il en soit, tout ceci ne remplacera jamais un expert-comptable, donc voilà, amusez-vous, testez-le, dégrossissez vos questions avec ça, faites des simulations&hellip;etc mais ne lui faites pas 100 % confiance.</p>
+<p>Source : <a href="https://github.com/romainsimon/paperasse">GitHub</a></p>
+
+            </div>
+        </article>
+
+        <footer class="mt-12 text-center text-xs opacity-40">
+            © 2026 Mišel Brzulović | Built with Hugo
+        </footer>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

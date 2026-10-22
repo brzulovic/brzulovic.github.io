@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cloud Computing on Mišel Brzulović - Senior QA DevOps Engineer</title>
+    <link>/tags/cloud-computing/</link>
+    <description>Recent content in Cloud Computing on Mišel Brzulović - Senior QA DevOps Engineer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <managingEditor>brzulovic@gmail.com</managingEditor>
+    <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Sun, 29 Nov 2026 17:41:14 +0000</lastBuildDate>
+    <atom:link href="/tags/cloud-computing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>IA Pourquoi OVH se lance face à Mistral</title>
+      <link>/scrapped/ia-pourquoi-ovh-se-lance-face-a-mistral/</link>
+      <pubDate>Sun, 29 Nov 2026 17:41:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/ia-pourquoi-ovh-se-lance-face-a-mistral/</guid>
+      <description>&lt;p&gt;L&amp;rsquo;intelligence artificielle européenne est en ébullition. Alors que Mistral AI s&amp;rsquo;est imposé comme le champion incontesté du LLM sur le vieux continent, la confrontation directe avec les géants de l&amp;rsquo;infrastructure cloud semble inévitable. OVHcloud a décidé de franchir le pas en lançant sa propre alternative, illustrant les tensions croissantes entre les fournisseurs d&amp;rsquo;infrastructure et les créateurs de modèles d&amp;rsquo;IA.&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/3aMVA7pI6aM?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>L&rsquo;intelligence artificielle européenne est en ébullition. Alors que Mistral AI s&rsquo;est imposé comme le champion incontesté du LLM sur le vieux continent, la confrontation directe avec les géants de l&rsquo;infrastructure cloud semble inévitable. OVHcloud a décidé de franchir le pas en lançant sa propre alternative, illustrant les tensions croissantes entre les fournisseurs d&rsquo;infrastructure et les créateurs de modèles d&rsquo;IA.<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/3aMVA7pI6aM?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+</p>
+<p>European artificial intelligence is boiling over. While Mistral AI has established itself as the undisputed LLM champion on the old continent, a direct confrontation with cloud infrastructure giants seems inevitable. OVHcloud has decided to take the plunge by launching its own alternative, illustrating the growing tensions between infrastructure providers and AI model creators.</p>
+<h2 id="-version-française">🇫🇷 Version Française</h2>
+<h3 id="1-résumé-exécutif--points-clés">1. Résumé Exécutif &amp; Points Clés</h3>
+<ul>
+<li><strong>Nouveau concurrent :</strong> OVHcloud lance son propre modèle d&rsquo;IA baptisé « Olala », marquant son entrée directe sur le marché des Large Language Models (LLM).</li>
+<li><strong>Échec des négociations :</strong> Les deux fleurons français ont tenté de trouver un terrain d&rsquo;entente commercial et technologique, sans succès.</li>
+<li><strong>Licences restrictives :</strong> Les conditions d&rsquo;utilisation et les licences à poids libres de Mistral interdisent souvent aux hébergeurs de fournir des services &ldquo;Model as a Service&rdquo; sans accord préalable, créant des frictions majeures.</li>
+<li><strong>Souveraineté vs Pragmatisme :</strong> Cet épisode relance le débat sur la stratégie industrielle française et européenne dans la course à l&rsquo;intelligence artificielle.</li>
+</ul>
+<h3 id="2-chronologie-des-moments-forts">2. Chronologie des Moments Forts</h3>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=0s">00:00</a> - Introduction sur l&rsquo;arrivée d&rsquo;un concurrent français face à Mistral.</li>
+<li><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=5s">00:05</a> - Annexe et explications sur l&rsquo;échec des discussions entre OVHcloud et Mistral.</li>
+<li><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=10s">00:10</a> - Présentation de la vision d&rsquo;Octave Klaba et du lancement du projet « Olala ».</li>
+</ul>
+<h3 id="3-analyse-détaillée">3. Analyse Détaillée</h3>
+<p>La stratégie initiale reposait sur une complémentarité évidente : d&rsquo;un côté un créateur de modèles d&rsquo;IA de pointe, de l&rsquo;autre un géant européen du cloud capable de fournir l&rsquo;infrastructure nécessaire à grande échelle. Cependant, des divergences sur les conditions d&rsquo;exploitation commerciale et les clauses de licence ont bloqué toute synergie.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Acteur</th>
+					<th>Rôle Stratégique</th>
+					<th>Positionnement face à l&rsquo;IA</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Mistral AI</strong></td>
+					<td>Concepteur de Modèles LLM</td>
+					<td>Modèles propriétaires ou à licence restrictive pour les hébergeurs</td>
+			</tr>
+			<tr>
+					<td><strong>OVHcloud</strong></td>
+					<td>Hébergeur &amp; Fournisseur Cloud</td>
+					<td>Volonté d&rsquo;indépendance avec le lancement d&rsquo;&ldquo;Olala&rdquo;</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="4-extraits--citations-clés">4. Extraits &amp; Citations Clés</h3>
+<blockquote>
+<p>« Tu ne veux pas bosser avec moi, j&rsquo;ai besoin d&rsquo;un produit comme le tiens, je me débrouille tout seul. » - <strong>Octave Klaba (Fondateur d&rsquo;OVHcloud)</strong></p>
+</blockquote>
+<h3 id="5-conclusion">5. Conclusion</h3>
+<p>Le lancement d&rsquo;Olala par OVHcloud démontre qu&rsquo;en l&rsquo;absence de partenariats solides, l&rsquo;écosystème tech européen risque la fragmentation. Toutefois, cela stimule aussi la concurrence interne et pousse les acteurs à clarifier leurs modèles de licence.</p>
+<hr>
+<h2 id="-english-version">🇬🇧 English Version</h2>
+<h3 id="1-executive-summary--key-takeaways">1. Executive Summary &amp; Key Takeaways</h3>
+<ul>
+<li><strong>New Challenger:</strong> OVHcloud has launched its own AI model named &ldquo;Olala,&rdquo; marking its direct entry into the Large Language Model (LLM) market.</li>
+<li><strong>Failed Negotiations:</strong> The two French tech flagships attempted to reach a commercial and technological agreement, but ultimately failed.</li>
+<li><strong>Restrictive Licensing:</strong> Mistral&rsquo;s open-weights licenses often prohibit hosting providers from offering &ldquo;Model as a Service&rdquo; without prior consent, creating severe friction.</li>
+<li><strong>Sovereignty vs. Pragmatism:</strong> This episode reignites the debate on industrial strategy in Europe regarding the global AI race.</li>
+</ul>
+<h3 id="2-timestamped-chapter-breakdown">2. Timestamped Chapter Breakdown</h3>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=0s">00:00</a> - Introduction to the emergence of a French competitor to Mistral.</li>
+<li><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=5s">00:05</a> - Insights into the breakdown of discussions between OVHcloud and Mistral.</li>
+<li><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=10s">00:10</a> - Presentation of Octave Klaba&rsquo;s vision and the launch of the &ldquo;Olala&rdquo; project.</li>
+</ul>
+<h3 id="3-detailed-topic-deep-dive">3. Detailed Topic Deep-Dive</h3>
+<p>The initial strategy relied on an obvious complementarity: a cutting-edge AI model creator on one side, and a European cloud giant capable of delivering scalable infrastructure on the other. However, disagreements over commercial terms and licensing clauses halted any synergy.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Actor</th>
+					<th>Strategic Role</th>
+					<th>AI Positioning</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Mistral AI</strong></td>
+					<td>LLM Model Designer</td>
+					<td>Proprietary or restrictive licenses for hosting providers</td>
+			</tr>
+			<tr>
+					<td><strong>OVHcloud</strong></td>
+					<td>Cloud &amp; Infrastructure Provider</td>
+					<td>Seeking independence with the launch of &ldquo;Olala&rdquo;</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="4-key-quotes--speaker-insights">4. Key Quotes &amp; Speaker Insights</h3>
+<blockquote>
+<p>&ldquo;If you don&rsquo;t want to work with me and I need a product like yours, I&rsquo;ll figure it out on my own.&rdquo; - <strong>Octave Klaba (OVHcloud Founder)</strong></p>
+</blockquote>
+<h3 id="5-conclusion--related-resources">5. Conclusion &amp; Related Resources</h3>
+<p>OVHcloud&rsquo;s launch of Olala proves that without solid partnerships, Europe&rsquo;s tech ecosystem risks fragmentation. Nevertheless, it also drives internal competition and forces companies to clarify their licensing models moving forward.</p>
+<h2 id="full-video-transcript--transcription-complète">Full Video Transcript / Transcription complète</h2>
+<p>Title: IA : pourquoi OVH se lance face à Mistral 💥</p>
+<p>URL Source: <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">https://www.youtube.com/watch?v=3aMVA7pI6aM</a></p>
+<p>Warning: Target URL returned error 401: Unauthorized</p>
+<p>Markdown Content:
+Back <a href="https://www.youtube.com/" title="YouTube Home"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 1"></a></p>
+<p>Skip navigation</p>
+<p>Search</p>
+<p>Search with your voice</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://accounts.google.com/ServiceLogin?service=youtube&amp;uilel=3&amp;passive=true&amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D3aMVA7pI6aM&amp;hl=en&amp;ec=65620">Sign in</a></p>
+<p><a href="https://www.youtube.com/" title="YouTube Home"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 2"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">Video 2</a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">IA : pourquoi OVH se lance face à Mistral 💥</a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p>Tap to unmute</p>
+<p>2x</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 3"></a></p>
+<h2 id="ia--pourquoi-ovh-se-lance-face-à-mistral-">IA : pourquoi OVH se lance face à Mistral 💥</h2>
+<p>BFM Tech 27,402 views 2d ago</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p>Copy link</p>
+<p>Info</p>
+<p>Shopping</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 4"></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 5"></a></p>
+<p>If playback doesn&rsquo;t begin shortly, try restarting your device.</p>
+<p>•</p>
+<p>You&rsquo;re signed out</p>
+<p>Videos you watch may be added to the TV&rsquo;s watch history and influence TV recommendations. To avoid this, cancel and sign in to YouTube on your computer.</p>
+<p>Cancel Confirm</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+<p>Share</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM" title="Share link"></a>- [x] Include playlist</p>
+<p>An error occurred while retrieving sharing information. Please try again later.</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 6"></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=0s">0:00</a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a><a href="https://www.youtube.com/watch?v=7Jk8FFFqLW0"></a></p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=0s">0:00</a> / <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=0s">0:00</a></p>
+<p>Live</p>
+<p>•Watch full video</p>
+<p>•</p>
+<p>•</p>
+<p><a href="https://www.youtube.com/watch?v=7Jk8FFFqLW0">45:07 Cette limite physique va faire tomber Nvidia Underscore_ 789K • 9d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=CU25o-ZBrnM">16:14 Cyberattack: Hackers at the heart of the Pentagon?franceinfo 55K • 8h ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=9rOl-YdF1QQ">41:14 Un smartphone extensible chez Samsung en 2028 ?BFM Tech 14K • 2d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=OMGLflsivL4">24:51 Michel Drucker à Pascal Praud : &ldquo;Vous devriez vous regarder plus souvent&quot;Europe 1 269K • 2d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=Ry_QWNORsz4">30:10 Mathieu Kassovitz recadre violemment Yann Moix sur le plateau d&rsquo;ONPC On n&rsquo;est pas couché 75K • 13d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=b2nyFVZb5eM">34:30 This wasn&rsquo;t supposed to happen so soon…Grand Angle and 3 more 87K • 9h ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=qQBc4sZGeiU">13:04 BYD: &ldquo;How do you expect us to compete with the Chinese on cars?&rdquo; Didier protests Les Grandes Gueules and RMC 136K • 4d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=GN0vWNR3zjw">1:19:52 L&rsquo;Europe veut réunir 50 milliards de dollars pour l&rsquo;IA et le quantique - Tech&amp;Co du 25/11/2026 BFM Tech 4.4K • 3d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=QoEBRbSOFTs">1:20:35 Elon Musk : feu vert pour envoyer ses data centers dans l&rsquo;espace-Tech&amp;Co la quotidienne du 26/11/26 BFM Tech 8K • 2d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=VVb6y1v_yac">38:35 Survivre à la crise du jeu vidéo | Documentaire | ARTE ARTE and 2 more 127K • 13d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=NassZvMEWtM">27:09 MÉLENCHON, SEUL REMPART FACE AU RN ? SÉGOLÈNE ROYAL RÉPOND Le Média 256K • 1d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=_sgPpClVXyk">51:11 Is mathematics finished after Riemann? I asked the best mathematician I know Simone Rizzo and Paolo Caressa 100K • 1d ago Live Playlist ()Mix (50+)</a></p>
+<p>Sign in to confirm you’re not a bot</p>
+<p>This helps protect our community</p>
+<p><a href="https://accounts.google.com/ServiceLogin?service=youtube&amp;uilel=3&amp;passive=true&amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253D3aMVA7pI6aM&amp;hl=en">Sign in</a><a href="https://support.google.com/youtube/answer/3037019#zippy=%2Ccheck-that-youre-signed-into-youtube">Learn more</a></p>
+<h1 id="ia--pourquoi-ovh-se-lance-face-à-mistral--1">IA : pourquoi OVH se lance face à Mistral 💥</h1>
+<p><a href="https://www.youtube.com/@BFM_Tech"><img src="https://yt3.ggpht.com/oxmQSUO2xazmjI4XG-QhrprM1wsT6Kb8e3vght9InhKbGpImM8AF5QYGWV5LlY6iMaPhzvsQEw=s48-c-k-c0x00ffffff-no-rj" alt="Image 7: BFM Tech"></a></p>
+<p><a href="https://www.youtube.com/@BFM_Tech">BFM Tech</a></p>
+<p>BFM Tech</p>
+<p>581K subscribers</p>
+<p>Subscribe</p>
+<p>Subscribed</p>
+<p>361</p>
+<p>Download</p>
+<p>27K views 2d ago<a href="https://www.youtube.com/hashtag/mistral">#mistral</a><a href="https://www.youtube.com/hashtag/ia">#ia</a><a href="https://www.youtube.com/hashtag/technology">#technology</a></p>
+<p>27,402 views • Nov 27, 2026 • #mistral #ia #technology</p>
+<p>Mistral a désormais un concurrent&hellip; français. OVHcloud a lancé son propre modèle d&rsquo;IA, Olala. Pourtant, les deux entreprises ont tenté de s&rsquo;entendre, sans parvenir à trouver un accord. …more</p>
+<p>more</p>
+<p>Transcript</p>
+<p>Follow along using the transcript.</p>
+<p>Show transcript</p>
+<p><a href="https://www.youtube.com/@BFM_Tech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 8"> ### BFM Tech 581K subscribers</a></p>
+<p><a href="https://www.youtube.com/channel/UCUaHJ0fTA-1theR8A8Polmw/videos">Videos</a><a href="https://www.youtube.com/channel/UCUaHJ0fTA-1theR8A8Polmw/about">About</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IWUNMQ1lYQjBUMU1LY1VVeG1RajlnZ3xBQnJ0NjlsaVlVc2ZPVWFPTy1zSUJOUFhMZE5BdGxBSXd0UGhkOWxPbS1mR3otWGVHQVBNUUlKOVd0cVJweEJKaGYwb3NIOEpFTDJ0WDRYclh0eUV6QlE0bTNUbW1NSHNMZjJs&amp;q=https%3A%2F%2Fwww.instagram.com%2Fbfm_tech%2F"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 9"> Instagram</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IWm51MnhMd0lrbFBLcy1WY1dYT1FvbnxBQnJ0NjlsVzM1TVZwbzdKSXVDNDlSWTZyTzBuUThwSWFTeTlyVHBtQk1xRk55V2NSb1F1UDVpTlZObzhzcHphY3JjZ1NuRWViTWJxNUJYWHRsT0EwdGg5ZVlleGFRcW1BY1Jt&amp;q=https%3A%2F%2Fwww.facebook.com%2Fbfmtech%3Flocale%3Dfr_FR"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 10"> Facebook</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IYjAxZDhabTNPYUlYM0VwUTdlUFBGbHxBQnJ0NjltR1Y3RUJabUtGVEpObjNWMy1MY1d4bC1HVjdPOVpvVHJLNnpFa3J1RksteXM4Tm03YUxoWkp6b01pTFd3S1J4LWhaazNqOElyQjRaUl96N2N4UEdKRXIyWk15MXBs&amp;q=https%3A%2F%2Fwww.tiktok.com%2F%40bfmtech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 11"> TikTok</a></p>
+<h2 id="video-details">Video details</h2>
+<p>Date</p>
+<p>Nov 27, 2026</p>
+<p>Views</p>
+<p>27,402</p>
+<p>Likes</p>
+<p>361</p>
+<p>Show less</p>
+<p><a href="https://www.youtube.com/hashtag/mistral"></a><a href="https://www.youtube.com/hashtag/mistral">#mistral</a><a href="https://www.youtube.com/hashtag/ia">#ia</a><a href="https://www.youtube.com/hashtag/technology">#technology</a></p>
+<h1 id="ia--pourquoi-ovh-se-lance-face-à-mistral--2">IA : pourquoi OVH se lance face à Mistral 💥</h1>
+<p>27,402 views 27K views</p>
+<p>Nov 27, 2026</p>
+<p>361</p>
+<p>Download</p>
+<h2 id="61-comments">61 Comments</h2>
+<p>Sort comments</p>
+<p>Sort by</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">Top Show featured comments</a><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">Newest Show recent comments, including potential spam</a></p>
+<p><img src="https://yt3.ggpht.com/a/default-user=s48-c-k-c0x00ffffff-no-rj" alt="Image 12: Default profile photo"></p>
+<p>Add a comment&hellip;</p>
+<p><img src="https://yt3.ggpht.com/Uzl0dzF2swhtwtRN1Ntr5HaGzFAuE3BiSRpNNy6AfHCTX1ySNgVs8064QjJFM9g_DdcrNd_6xNY=s88-c-k-c0x00ffffff-no-rj" alt="Image 13"></p>
+<h3 id="tamazgha1972"><a href="https://www.youtube.com/@Tamazgha1972">@Tamazgha1972</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgzaOTRNLkeO7lWs-7h4AaABAg">2 days ago</a></p>
+<p>Bravo</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>8</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://yt3.ggpht.com/ytc/AIdro_kSCQlAZFlGc02UfkhNnLzmdJkmXiQTKQlXJRsQMp0=s88-c-k-c0x00ffffff-no-rj" alt="Image 14"></p>
+<h3 id="testman9541"><a href="https://www.youtube.com/@testman9541">@testman9541</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=Ugzyl8bQCOb9yq8zhTV4AaABAg">23 hours ago</a></p>
+<p>Il faut comprendre que la licence actuelle dites à poids libre des modèles de Mistral interdit spécifiquement à des hébergeurs de les utiliser pour fournir un service de LLM (usage Model as a Service strictement interdit). Sur le coup je pense que Mistral se tire une balle dans le pied <img src="https://www.youtube.com/s/gaming/emoji/7ff574f2/emoji_u1f44c.png" alt="Image 15: 👌"> les gens vont continuer à utiliser des modèles chinois meilleurs et à poids vraiment ouvert même si les données d&rsquo;apprentissage sont censurées et le modèle presente une couche de censure. La license oblige à passer un accord avec Mistral mais qui se retrouve en position de force. Ce n&rsquo;est pas quelque chose que les entreprises apprécient. Si Mistral veut que les entreprises d&rsquo;hébergement françaises et européennes poussent leurs IA en priorité, il va falloir qu&rsquo;ils changent d&rsquo;attitude et passent leurs futurs modèles en poids libres integral <img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 16: 👌"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 17: 🙂">‍<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 18: ↕">️ à bon entendeur Monsieur M &hellip;</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>2</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://yt3.ggpht.com/oF5F45HeNvH9QKM4j4ChPUjluZZDvquAvjHjWFU6_yuLXPlgzTBdftiTMCxJojILYWcZsjqBnQ=s88-c-k-c0x00ffffff-no-rj" alt="Image 19"></p>
+<h3 id="jeanpleurederire"><a href="https://www.youtube.com/@Jeanpleurederire">@Jeanpleurederire</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=Ugw7G0JQTpyTyPYfJah4AaABAg">1 day ago</a></p>
+<p>En France, nous avons d’excellents ingénieurs, et nous ne sommes pas capables de proposer mieux que Mistral ?</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>4</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p>4 replies</p>
+<p>Hide replies</p>
+<p>4 replies</p>
+<p><img src="https://yt3.ggpht.com/ytc/AIdro_lbt1NidQ4VdFp9wmZ5GL_I7v8iWlfLsmTPztZ966MdCWX3HyB8AR4y_ozf4bQkMiOO-w=s88-c-k-c0x00ffffff-no-rj" alt="Image 20"></p>
+<h3 id="mko-u5d"><a href="https://www.youtube.com/@mko-u5d">@mko-u5d</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=Ugx5ooOrutFQ3CHA8ah4AaABAg">1 day ago</a></p>
+<p>Attention ça va cramer</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>3</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p>1 reply</p>
+<p>Hide replies</p>
+<p>1 reply</p>
+<p><img src="https://yt3.ggpht.com/J_SB_U9HJseBwp8HG4RO4OKPahqsH3WRm0qLDxPV2C7YT5-1H3iqOs7NcFsjIDdHkFBtG1W6Tg=s88-c-k-c0x00ffffff-no-rj" alt="Image 21"></p>
+<h3 id="nuitsdeterremer4324"><a href="https://www.youtube.com/@nuitsdeterremer4324">@nuitsdeterremer4324</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=Ugy_vbmpfh6iUnjdcPd4AaABAg">4 hours ago</a></p>
+<p>Le nom Olala ainsi que leur logo ça ressemble a une marque de bombec des années 80&hellip; Super départ</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://yt3.ggpht.com/C6vMa4H4OSaEXv1bh0hsXmHbgOTkedtVR-sZEM_fBn7F-HCZwskO0jU6lwiX_eNcOiZKKzFQ=s88-c-k-c0x00ffffff-no-rj" alt="Image 22"></p>
+<h3 id="user-k86hc34g"><a href="https://www.youtube.com/@user-k86hc34g">@user-k86hc34g</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgzT9vD_n3VCCVMDs_t4AaABAg">1 day ago</a></p>
+<p>Il a raison, autant je n’aimais pas trop Octave et OVH il y a 3-4 ans autant je trouve qu’ils deviennent intéressants et pragmatiques. Je suis très en phase avec sa vision, «tu ne veux pas bosser avec moi j’ai besoin d’un produit comme le tiens je me débrouille tout seul».</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>4</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 23"></p>
+<h3 id="ericetfabienne"><a href="https://www.youtube.com/@EricEtFabienne">@EricEtFabienne</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=Ugw3rAO267KfqLYRyWZ4AaABAg">11 hours ago</a></p>
+<p>Mais tellement ! Après malheureusement mistral a pris des decisions qui mettent en avant une pause sur le terrain et donc va à mon sens à l’inverse de ses intérêts… mais ils préfèrent ecouter les politiques en place donc …</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 24"></p>
+<h3 id="20seb"><a href="https://www.youtube.com/@2.0Seb">@2.0Seb</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=Ugyx_QClCHFGe2VJWHF4AaABAg">9 hours ago</a></p>
+<p>OVH c’est la daube française qui ne survit que grâce aux subventions publiques et commandes publiques</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>2</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 25"></p>
+<h3 id="mrnewsminecraft"><a href="https://www.youtube.com/@MrNewsminecraft">@MrNewsminecraft</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=Ugw0Db8DfzPFHPiXQBN4AaABAg">1 hour ago (edited)</a></p>
+<p>Pourquoi on s&rsquo;autosabote constamment en France ? Pour du fric ? On va continuer à dépendre des autres comme des rigolos parce que deux boites qui pourraient bosser ensemble ne veulent pas ? Évidemment y&rsquo;a pas qu&rsquo;OVH qui fait de l&rsquo;hébergement en France, mais c&rsquo;est quand meme le plus gros. Surtout que les deux ont des business complémentaires&hellip; c&rsquo;est pas mistral qui va faire du cloud ni OVH qui va faire de l&rsquo;IA&hellip;</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 26"></p>
+<h3 id="humanophobe_convaincu"><a href="https://www.youtube.com/@Humanophobe_Convaincu">@Humanophobe_Convaincu</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgxwySGl9xVosy9vo-94AaABAg">1 day ago</a></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 27: ☺">️<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 28: 🙏"> Chapeau Mr, vous devriez créer votre propre LLM, Tramontane IA !!! Dans 10 ans, le Mistral ne soufflera plus sur vos platebandes.</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>1</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 29"></p>
+<h3 id="flavmusic"><a href="https://www.youtube.com/@flavmusic">@flavmusic</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgzP7FpWyJey4AyTAzx4AaABAg">2 days ago</a></p>
+<p>Elle dépasse quel géant mondial ? Vous pouvez pas vous empêcher de faire du sensationnalisme alors que ce qu&rsquo;elle a fait est déjà génial et utile pour beaucoup de cas d&rsquo;usage</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 30"></p>
+<h3 id="inconito___"><a href="https://www.youtube.com/@Inconito___">@Inconito___</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=Ugw1EIfnYM3KZEfZD6h4AaABAg">1 day ago</a></p>
+<p>Il a dit le contraire récemment, il faut être un peu cohérent. Et à la fin il nous font une annonce d&rsquo;un petit model avec une context window ridicule qui ne servira sûrement a rien</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 31"></p>
+<h3 id="umwurf42"><a href="https://www.youtube.com/@umwurf42">@umwurf42</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=Ugzn4xt_3MABcZkXZo54AaABAg">2 days ago</a></p>
+<p>Même la DA du projet est slopesque a souhait. Ca laisse a présager de qualité du projet</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p>5 replies</p>
+<p>Hide replies</p>
+<p>5 replies</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 32"></p>
+<h3 id="baba-oh8eb"><a href="https://www.youtube.com/@Baba-oh8eb">@Baba-oh8eb</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgximZiapQZChTHKx5t4AaABAg">5 hours ago</a></p>
+<p>OVH c&rsquo;est une catastrophe</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>2</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 33"></p>
+<h3 id="nicolasbreneol7211"><a href="https://www.youtube.com/@nicolasbreneol7211">@nicolasbreneol7211</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgznvEcOMOukiT8NQup4AaABAg">2 days ago</a></p>
+<p>Je suis degouté par Mistral C&rsquo;est une blague ce Mensh !</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>5</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p>1 reply</p>
+<p>Hide replies</p>
+<p>1 reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 34"></p>
+<h3 id="aestarethvt"><a href="https://www.youtube.com/@AestarethVT">@AestarethVT</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgwAREX36rSwEQaPDK14AaABAg">18 hours ago</a></p>
+<p>Après OVH j&rsquo;entend que des mauvaises choses hein</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 35"></p>
+<h3 id="noureb3833"><a href="https://www.youtube.com/@noureb3833">@noureb3833</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgyDhTlZzoEWAaUDo7x4AaABAg">8 hours ago</a></p>
+<p>Mistral IA est un supercherie, ils se font passer pour un modele Francais quand tout les investissements sont des USA .Ils sont juste la pour vendre de IA &ldquo;souveraine&rdquo; et faire rentrer le vers dans la pomme</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 36"></p>
+<h3 id="timbnb"><a href="https://www.youtube.com/@TimBnb">@TimBnb</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgxG0o7YQKR7CpmUyQN4AaABAg">2 days ago</a></p>
+<p>Chut, c’est actuellement la pépite nationale en IA, interdit d’en parler. Bien qu’internationalement, on est casi inexistant sur tous les benchmark.</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>6</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p>4 replies</p>
+<p>Hide replies</p>
+<p>4 replies</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 37"></p>
+<h3 id="philtoa334"><a href="https://www.youtube.com/@philtoa334">@philtoa334</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgxIba3bWrKLIGnMA5B4AaABAg">2 days ago</a></p>
+<p>Mistral c&rsquo;est vraiment bidon . C&rsquo;est malheureux.</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>4</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p>4 replies</p>
+<p>Hide replies</p>
+<p>4 replies</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 38"></p>
+<h3 id="yoannnnnnnn1"><a href="https://www.youtube.com/@Yoannnnnnnn1">@Yoannnnnnnn1</a></h3>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;lc=UgzZe-Uf7ugs3dix6cN4AaABAg">1 day ago</a></p>
+<p>Bravoooo ! Mistral n&rsquo;est plus français</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p>2 replies</p>
+<p>Hide replies</p>
+<p>2 replies</p>
+<h2 id="comments-61">Comments 61</h2>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">Top Show featured comments</a><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM">Newest Show recent comments, including potential spam</a></p>
+<h2 id="in-this-video">In this video</h2>
+<p>Transcript</p>
+<h2 id="ia--pourquoi-ovh-se-lance-face-à-mistral--3">IA : pourquoi OVH se lance face à Mistral 💥</h2>
+<p><a href="https://www.youtube.com/@BFM_Tech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 39: BFM Tech"></a></p>
+<p>BFM Tech</p>
+<p>BFM Tech</p>
+<p>361 Likes</p>
+<p>27K Views</p>
+<p>Nov 27 2026</p>
+<p>Mistral a désormais un concurrent&hellip; français. OVHcloud a lancé son propre modèle d&rsquo;IA, Olala. Pourtant, les deux entreprises ont tenté de s&rsquo;entendre, sans parvenir à trouver un accord. 💬 Octave Klaba, fondateur d&rsquo;OVHcloud 🟦 Retrouvez l&rsquo;actu high-tech et culture web en temps réel sur l’application BFM ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWkp2RnNSTml2RXVZamxmNVBDaWREaXxBQnJ0NjlrQjZqSTl4a242TzlOcnd1YTktZDRGdXFKLWlWc0lxYm1OdXB0VkotMVlfNnNtd3BqV0tMc05qYlZjVDV3NEFwc0FHN21Ddk5RM3RlNUV6RzZ5TE93V19kaUt0dl91&amp;q=https%3A%2F%2Fl.bfmtv.com%2FLMuL&amp;v=3aMVA7pI6aM">https://l.bfmtv.com/LMuL</a> 🔔 Abonnez-vous pour ne rien rater de BFM Tech ► <a href="https://www.youtube.com/channel/UCUsBMOIUl_ad6JUOC16DpmQ"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 40">/@bfmbusiness</a> 🎙️🎧 Nos podcasts disponibles sur toutes les plateformes d’écoutes ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWklwR3BvLTFOMzNHNHVjNlNtaGlmWHxBQnJ0NjltNVBEanp0aW54YWtvT0dIQXYwVV93clljcDJIZG5SUDBIaHJlNzN5WUFkNFoxVTF4Z3Q3bElxbTNIRXJSY1NfSEo5MFg4M1F3NUFGWk1fUWVqSVQ4dW5JWXk5TXNx&amp;q=https%3A%2F%2Fwww.bfmtv.com%2Ftech%2Fpodcasts%2F&amp;v=3aMVA7pI6aM">https://www.bfmtv.com/tech/podcasts/</a> 🌐 Nouveautés, innovations, cybersécurité, smartphones, astuces, conseils d&rsquo;achat, tests produits et plus encore… Toute l’actu BFM Tech sur notre site ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWkxxZjkyQ2RfVzY0ODktYlhobXpOZ3xBQnJ0NjlsMk9JTWFrSXFCYWRBSFdRTWx0aVNNcWVFbXktYnZxa0tlMmgtMXowUTZCQTNkOWJFQkQ4QTZhNHVrcFlOUTNOS2lBVFVxSlhlWFFvNDdHc2Z4TkhLajk5YzIwYVhY&amp;q=https%3A%2F%2Fwww.bfmtv.com%2Ftech%2F&amp;v=3aMVA7pI6aM">https://www.bfmtv.com/tech/</a> ➡️ Suivez BFM Tech sur nos réseaux sociaux TikTok ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IYlVrc3ZXS2N4ckJ0OVA2U3BsenFROXxBQnJ0NjltSUZXVlQ3RndzVHUtU21WTzFJU2ZJeTdCa1Z1RFBPUlBfZ2tIZ2V2TFpENmVScklxXy14SVp6OVlxSjh4bjNqV2VBemY0bVl1aFlLNTNNN1M1bkFpQTBTNXNvMW1y&amp;q=https%3A%2F%2Fwww.tiktok.com%2F%40bfmtech&amp;v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 41">/bfmtech</a> Facebook ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IYXVlWkUyZkM4UkFOS1Y2TTB3VWJQT3xBQnJ0NjlrSUFXNFFvUHhyTlIwdFFKVkZxWC16RC0wZW14Q2tuaEFzWVEzazFudjhoVFBKMlI4X1JjVHFrQVRnU3Y0RER6b0R2cVplMWZickx2SXBGdEYtR0RKUU9lMnhOU3Qt&amp;q=https%3A%2F%2Fwww.facebook.com%2Fbfmtech%2F&amp;v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 42">/bfmtech</a> X ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWnFuSlAtcHNtUmtfdlJDLW5EeU5VbnxBQnJ0NjlsbmpnODhvLXdTcUo2aGhSNVB5M2I0VWpSeEg2N2Zxa01vd0tTMno0WW9EdF9RVmtSdEpJd0p4ZG9jTFltZG9mNUNSVDZSam1yY05nVFNPNWdxOG0yOE1RVGZsa1BM&amp;q=https%3A%2F%2Fx.com%2Fbfmtech_&amp;v=3aMVA7pI6aM">https://x.com/bfmtech_</a> Instagram ► <a href="https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUlxb01IWnB2TWRRdFJTR0pkVV9CUTdHTWl1aXxBQnJ0NjluNlBLUlF4T1h2cVVHa3lwRndoOWhiRWNVdVJ5NnI1LTIyUTN4cTIwbnppSXc5b3JCYjRWVkRrOUxvMjl2WU1DaGV4dVNyeDBlV1VndG5JRy04YVZSWk5rUDYzaXF3&amp;q=https%3A%2F%2Fwww.instagram.com%2Fbfm_tech%2F&amp;v=3aMVA7pI6aM"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 43">/bfm_tech</a><a href="https://www.youtube.com/hashtag/ia">#ia</a><a href="https://www.youtube.com/hashtag/mistral">#mistral</a><a href="https://www.youtube.com/hashtag/technology">#technology</a>…&hellip;more</p>
+<p>&hellip;more Show less</p>
+<p>Transcript</p>
+<p>Follow along using the transcript.</p>
+<p>Show transcript</p>
+<p><a href="https://www.youtube.com/@BFM_Tech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 44"> ### BFM Tech 581K subscribers</a></p>
+<p><a href="https://www.youtube.com/channel/UCUaHJ0fTA-1theR8A8Polmw/videos">Videos</a><a href="https://www.youtube.com/channel/UCUaHJ0fTA-1theR8A8Polmw/about">About</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IWUNMQ1lYQjBUMU1LY1VVeG1RajlnZ3xBQnJ0NjlsaVlVc2ZPVWFPTy1zSUJOUFhMZE5BdGxBSXd0UGhkOWxPbS1mR3otWGVHQVBNUUlKOVd0cVJweEJKaGYwb3NIOEpFTDJ0WDRYclh0eUV6QlE0bTNUbW1NSHNMZjJs&amp;q=https%3A%2F%2Fwww.instagram.com%2Fbfm_tech%2F"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 45"> Instagram</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IWm51MnhMd0lrbFBLcy1WY1dYT1FvbnxBQnJ0NjlsVzM1TVZwbzdKSXVDNDlSWTZyTzBuUThwSWFTeTlyVHBtQk1xRk55V2NSb1F1UDVpTlZObzhzcHphY3JjZ1NuRWViTWJxNUJYWHRsT0EwdGg5ZVlleGFRcW1BY1Jt&amp;q=https%3A%2F%2Fwww.facebook.com%2Fbfmtech%3Flocale%3Dfr_FR"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 46"> Facebook</a><a href="https://www.youtube.com/redirect?event=Watch_SD_EP&amp;redir_token=QUlxb01IYjAxZDhabTNPYUlYM0VwUTdlUFBGbHxBQnJ0NjltR1Y3RUJabUtGVEpObjNWMy1MY1d4bC1HVjdPOVpvVHJLNnpFa3J1RksteXM4Tm03YUxoWkp6b01pTFd3S1J4LWhaazNqOElyQjRaUl96N2N4UEdKRXIyWk15MXBs&amp;q=https%3A%2F%2Fwww.tiktok.com%2F%40bfmtech"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 47"> TikTok</a></p>
+<h2 id="video-details-1">Video details</h2>
+<p>Date</p>
+<p>Nov 27, 2026</p>
+<p>Views</p>
+<p>27,402</p>
+<p>Likes</p>
+<p>361</p>
+<h2 id="transcript">Transcript</h2>
+<p>NaN / NaN</p>
+<p><a href="https://www.youtube.com/watch?v=7Jk8FFFqLW0"><img src="https://i.ytimg.com/vi/7Jk8FFFqLW0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLDy7pZ4ea44b4KmZBcA2_6b0ku1JA" alt="Image 48"> 45:07</a></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 49"></p>
+<h3 id="cette-limite-physique-va-faire-tomber-nvidia"><a href="https://www.youtube.com/watch?v=7Jk8FFFqLW0">Cette limite physique va faire tomber Nvidia</a></h3>
+<p>Underscore_</p>
+<p>789K 9d ago</p>
+<p>[<img src="https://i.ytimg.com/vi/CU25o-ZBrnM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLBYhg_GegL3RrsJF7nXNa5GjQrEcg" alt="Image 50"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=974s">16:14</a> New](<a href="https://www.youtube.com/watch?v=CU25o-ZBrnM">https://www.youtube.com/watch?v=CU25o-ZBrnM</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 51"></p>
+<h3 id="cyberattack-hackers-at-the-heart-of-the-pentagon"><a href="https://www.youtube.com/watch?v=CU25o-ZBrnM">Cyberattack: Hackers at the heart of the Pentagon?</a></h3>
+<p>franceinfo</p>
+<p>55K 8h ago</p>
+<p>[<img src="https://i.ytimg.com/vi/9rOl-YdF1QQ/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCWBklN8I2Oqey-avDSK5foEInXfg" alt="Image 52"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=2474s">41:14</a> New](<a href="https://www.youtube.com/watch?v=9rOl-YdF1QQ">https://www.youtube.com/watch?v=9rOl-YdF1QQ</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 53"></p>
+<h3 id="un-smartphone-extensible-chez-samsung-en-2028-"><a href="https://www.youtube.com/watch?v=9rOl-YdF1QQ">Un smartphone extensible chez Samsung en 2028 ?</a></h3>
+<p>BFM Tech</p>
+<p>14K 2d ago</p>
+<p>[<img src="https://i.ytimg.com/vi/OMGLflsivL4/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLBbyfqgMJKmsVX8PuHEWd-ngpsDVA" alt="Image 54"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=1491s">24:51</a> New](<a href="https://www.youtube.com/watch?v=OMGLflsivL4">https://www.youtube.com/watch?v=OMGLflsivL4</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 55"></p>
+<h3 id="michel-drucker-à-pascal-praud--vous-devriez-vous-regarder-plus-souvent"><a href="https://www.youtube.com/watch?v=OMGLflsivL4">Michel Drucker à Pascal Praud : &ldquo;Vous devriez vous regarder plus souvent&rdquo;</a></h3>
+<p>Europe 1</p>
+<p>269K 2d ago</p>
+<p><a href="https://www.youtube.com/watch?v=Ry_QWNORsz4"><img src="https://i.ytimg.com/vi/Ry_QWNORsz4/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLD5fj3_q1DQykn_YmVCsDB-ci_Pwg" alt="Image 56"> 30:10</a></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 57"></p>
+<h3 id="mathieu-kassovitz-recadre-violemment-yann-moix-sur-le-plateau-donpc"><a href="https://www.youtube.com/watch?v=Ry_QWNORsz4">Mathieu Kassovitz recadre violemment Yann Moix sur le plateau d&rsquo;ONPC</a></h3>
+<p>On n&rsquo;est pas couché</p>
+<p>75K 13d ago</p>
+<p>[<img src="https://i.ytimg.com/vi/b2nyFVZb5eM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCX5I3aez-Zgbacdik2DaJXkvqPaQ" alt="Image 58"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=2070s">34:30</a> New](<a href="https://www.youtube.com/watch?v=b2nyFVZb5eM&amp;pp=ugUHEgVlbi1VU9IHCQk3CAGHKiGM7w%3D%3D">https://www.youtube.com/watch?v=b2nyFVZb5eM&pp=ugUHEgVlbi1VU9IHCQk3CAGHKiGM7w%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 59"></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 60"></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 61"></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 62"></p>
+<h3 id="this-wasnt-supposed-to-happen-so-soon"><a href="https://www.youtube.com/watch?v=b2nyFVZb5eM&amp;pp=ugUHEgVlbi1VU9IHCQk3CAGHKiGM7w%3D%3D">This wasn&rsquo;t supposed to happen so soon…</a></h3>
+<p>Grand Angle and 3 more</p>
+<p>87K 9h ago</p>
+<p>Auto-dubbed</p>
+<p>[<img src="https://i.ytimg.com/vi/qQBc4sZGeiU/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLD-yC7BZHNkpPNHfSm1pejPVmV3ZA" alt="Image 63"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=784s">13:04</a> New](<a href="https://www.youtube.com/watch?v=qQBc4sZGeiU&amp;pp=ugUHEgVlbi1VUw%3D%3D">https://www.youtube.com/watch?v=qQBc4sZGeiU&pp=ugUHEgVlbi1VUw%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 64"></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 65"></p>
+<h3 id="byd-how-do-you-expect-us-to-compete-with-the-chinese-on-cars-didier-protests"><a href="https://www.youtube.com/watch?v=qQBc4sZGeiU&amp;pp=ugUHEgVlbi1VUw%3D%3D">BYD: &ldquo;How do you expect us to compete with the Chinese on cars?&rdquo; Didier protests</a></h3>
+<p>Les Grandes Gueules and RMC</p>
+<p>136K 4d ago</p>
+<p>Auto-dubbed</p>
+<p>[<img src="https://i.ytimg.com/vi/GN0vWNR3zjw/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLDz1E_Aso7VMVv1Q6-dOFhyW6GtPQ" alt="Image 66"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=4792s">1:19:52</a> New](<a href="https://www.youtube.com/watch?v=GN0vWNR3zjw">https://www.youtube.com/watch?v=GN0vWNR3zjw</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 67"></p>
+<h3 id="leurope-veut-réunir-50-milliards-de-dollars-pour-lia-et-le-quantique---techco-du-25112026"><a href="https://www.youtube.com/watch?v=GN0vWNR3zjw">L&rsquo;Europe veut réunir 50 milliards de dollars pour l&rsquo;IA et le quantique - Tech&amp;Co du 25/11/2026</a></h3>
+<p>BFM Tech</p>
+<p>4.4K 3d ago</p>
+<p>[<img src="https://i.ytimg.com/vi/QoEBRbSOFTs/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLDVnbkXEbrV4W0T3_8vxM60bS6w7g" alt="Image 68"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=4835s">1:20:35</a> New](<a href="https://www.youtube.com/watch?v=QoEBRbSOFTs">https://www.youtube.com/watch?v=QoEBRbSOFTs</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 69"></p>
+<h3 id="elon-musk--feu-vert-pour-envoyer-ses-data-centers-dans-lespace-techco-la-quotidienne-du-261126"><a href="https://www.youtube.com/watch?v=QoEBRbSOFTs">Elon Musk : feu vert pour envoyer ses data centers dans l&rsquo;espace-Tech&amp;Co la quotidienne du 26/11/26</a></h3>
+<p>BFM Tech</p>
+<p>8K 2d ago</p>
+<p><a href="https://www.youtube.com/watch?v=VVb6y1v_yac"><img src="https://i.ytimg.com/vi/VVb6y1v_yac/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLD6gWmJVit50tWf3_lFqJntHf_QGg" alt="Image 70"> 38:35</a></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 71"></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 72"></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 73"></p>
+<h3 id="survivre-à-la-crise-du-jeu-vidéo--documentaire--arte"><a href="https://www.youtube.com/watch?v=VVb6y1v_yac">Survivre à la crise du jeu vidéo | Documentaire | ARTE</a></h3>
+<p>ARTE and 2 more</p>
+<p>127K 13d ago</p>
+<p>[<img src="https://i.ytimg.com/vi/NassZvMEWtM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLBxaxmmL9pMXLkoH408Y4_g3sP-tQ" alt="Image 74"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=1629s">27:09</a> New](<a href="https://www.youtube.com/watch?v=NassZvMEWtM">https://www.youtube.com/watch?v=NassZvMEWtM</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 75"></p>
+<h3 id="mélenchon-seul-rempart-face-au-rn--ségolène-royal-répond"><a href="https://www.youtube.com/watch?v=NassZvMEWtM">MÉLENCHON, SEUL REMPART FACE AU RN ? SÉGOLÈNE ROYAL RÉPOND</a></h3>
+<p>Le Média</p>
+<p>256K 1d ago</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 76"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=3071s">51:11</a> New](<a href="https://www.youtube.com/watch?v=_sgPpClVXyk&amp;pp=ugUHEgVlbi1VUw%3D%3D">https://www.youtube.com/watch?v=_sgPpClVXyk&pp=ugUHEgVlbi1VUw%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 77"></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 78"></p>
+<h3 id="is-mathematics-finished-after-riemann-i-asked-the-best-mathematician-i-know"><a href="https://www.youtube.com/watch?v=_sgPpClVXyk&amp;pp=ugUHEgVlbi1VUw%3D%3D">Is mathematics finished after Riemann? I asked the best mathematician I know</a></h3>
+<p>Simone Rizzo and Paolo Caressa</p>
+<p>100K 1d ago</p>
+<p>Auto-dubbed</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 79"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=853s">14:13</a> New](<a href="https://www.youtube.com/watch?v=9bpDQP7Dr5k&amp;pp=0gcJCTcIAYcqIYzv">https://www.youtube.com/watch?v=9bpDQP7Dr5k&pp=0gcJCTcIAYcqIYzv</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 80"></p>
+<h3 id="-the-electric-bike-with-infinite-range--pi-pop--qvema"><a href="https://www.youtube.com/watch?v=9bpDQP7Dr5k&amp;pp=0gcJCTcIAYcqIYzv">⚡️ The electric bike with infinite range! | PI POP | QVEMA</a></h3>
+<p>Qui Veut Être Mon Associé ? Amplify</p>
+<p>124K 5d ago</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 81"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=3897s">1:04:57</a> New](<a href="https://www.youtube.com/watch?v=Am0dcSnXBGA">https://www.youtube.com/watch?v=Am0dcSnXBGA</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 82"></p>
+<h3 id="xbox-a-25-ans--des-hauts-des-bas-des-idées-et-des-ratés"><a href="https://www.youtube.com/watch?v=Am0dcSnXBGA">Xbox a 25 ans : des hauts, des bas, des idées et des ratés</a></h3>
+<p>BFM Tech</p>
+<p>15K 3d ago</p>
+<p><a href="https://www.youtube.com/watch?v=X83r-u_cm_M"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 83"> 50:16</a></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 84"></p>
+<h3 id="we-finally-figured-out-how-claude-overtook-chatgpt-with-defendintelligence"><a href="https://www.youtube.com/watch?v=X83r-u_cm_M">We finally figured out how Claude overtook ChatGPT (with @DefendIntelligence)</a></h3>
+<p>Finary</p>
+<p>473K 2w ago</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 85"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=670s">11:10</a> New](<a href="https://www.youtube.com/watch?v=lFa9UyB6JdE&amp;pp=ugUHEgVlbi1VUw%3D%3D">https://www.youtube.com/watch?v=lFa9UyB6JdE&pp=ugUHEgVlbi1VUw%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 86"></p>
+<h3 id="fabrice-luchini-analyzes-the-world-after"><a href="https://www.youtube.com/watch?v=lFa9UyB6JdE&amp;pp=ugUHEgVlbi1VUw%3D%3D">Fabrice Luchini analyzes the &ldquo;world after&rdquo;</a></h3>
+<p>C à vous - France Télévisions</p>
+<p>29K 10h ago</p>
+<p>Auto-dubbed</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 87"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=1003s">16:43</a> New](<a href="https://www.youtube.com/watch?v=I7Di9ifpc6s&amp;pp=ugUHEgVlbi1VUw%3D%3D">https://www.youtube.com/watch?v=I7Di9ifpc6s&pp=ugUHEgVlbi1VUw%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 88"></p>
+<h3 id="the-real-reasons-behind-christine-lagardes-departure"><a href="https://www.youtube.com/watch?v=I7Di9ifpc6s&amp;pp=ugUHEgVlbi1VUw%3D%3D">The REAL Reasons Behind Christine Lagarde&rsquo;s Departure</a></h3>
+<p>MoneyRadar</p>
+<p>404K 5d ago</p>
+<p>Auto-dubbed</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 89"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=1315s">21:55</a> New](<a href="https://www.youtube.com/watch?v=qgL_IbP2qKg">https://www.youtube.com/watch?v=qgL_IbP2qKg</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 90"></p>
+<h3 id="openai-insider-an-ai-accident-is-the-most-likely-way-people-will-die"><a href="https://www.youtube.com/watch?v=qgL_IbP2qKg">OpenAI insider: An AI accident is the most likely way people will die</a></h3>
+<p>CNN</p>
+<p>2M 5d ago</p>
+<p><a href="https://www.youtube.com/watch?v=IQ4l8CJO3SA&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 91"> 19:00</a></p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 92"></p>
+<h3 id="ai-will-destroy-social-media--éric-larchevêque"><a href="https://www.youtube.com/watch?v=IQ4l8CJO3SA&amp;pp=ugUHEgVlbi1VUw%3D%3D">AI will destroy social media | Éric Larchevêque</a></h3>
+<p>Éric Larchevêque</p>
+<p>140K 11d ago</p>
+<p>Auto-dubbed</p>
+<p>[<img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 93"> <a href="https://www.youtube.com/watch?v=3aMVA7pI6aM&amp;t=3344s">55:44</a> New](<a href="https://www.youtube.com/watch?v=EWgTHGFVvmI">https://www.youtube.com/watch?v=EWgTHGFVvmI</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=3aMVA7pI6aM" alt="Image 94"></p>
+<h3 id="de-quoi-seront-faites-les-batteries-du-futur--le-pepr-batteries"><a href="https://www.youtube.com/watch?v=EWgTHGFVvmI">De quoi seront faites les batteries du futur ? [Le PEPR Batteries]</a></h3>
+<p>ScienceEtonnante</p>
+<p>287K 2d ago</p>
+<p>Show more</p>
+<p>Show more</p>
+<p><a href="https://www.youtube.com/watch?v=3aMVA7pI6aM"></a></p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

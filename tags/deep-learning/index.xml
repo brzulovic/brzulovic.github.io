@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Deep Learning on Mišel Brzulović - Senior QA DevOps Engineer</title>
+    <link>/tags/deep-learning/</link>
+    <description>Recent content in Deep Learning on Mišel Brzulović - Senior QA DevOps Engineer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <managingEditor>brzulovic@gmail.com</managingEditor>
+    <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Thu, 03 Dec 2026 10:11:07 +0000</lastBuildDate>
+    <atom:link href="/tags/deep-learning/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GPU gratuits pour entraîner vos modèles de deep learning</title>
+      <link>/scrapped/gpu-gratuits-deep-learning/</link>
+      <pubDate>Thu, 03 Dec 2026 10:11:07 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/gpu-gratuits-deep-learning/</guid>
+      <description>&lt;h1 id=&#34;gpu-gratuits-pour-entraîner-vos-modèles-de-deep-learning&#34;&gt;GPU gratuits pour entraîner vos modèles de deep learning&lt;/h1&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;em&gt;« Le coût du matériel ne doit plus être un frein à l&amp;rsquo;innovation en IA. »&lt;/em&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;L&amp;rsquo;entraînement de modèles de deep learning nécessite souvent des ressources de calcul intensives, notamment des GPU. Heureusement, plusieurs plateformes offrent un accès gratuit à des GPU, permettant aux étudiants, chercheurs et développeurs indépendants de prototyper et d&amp;rsquo;expérimenter sans investissement matériel lourd.&lt;/p&gt;&#xA;&lt;h2 id=&#34;principales-plateformes-offrant-des-gpu-gratuits&#34;&gt;Principales plateformes offrant des GPU gratuits&lt;/h2&gt;&#xA;&lt;h3 id=&#34;1-googlecolab&#34;&gt;1. Google Colab&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;GPU disponibles&lt;/strong&gt; : NVIDIA Tesla K80, T4, P100, voire P4 selon la disponibilité.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Durée d&amp;rsquo;exécution&lt;/strong&gt; : sessions de 12 h maximum, avec une limite quotidienne de 12 h d&amp;rsquo;utilisation.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Stockage&lt;/strong&gt; : accès à Google Drive pour persister les données.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h4 id=&#34;exemple-dinstallation-de-pytorch-sur-colab&#34;&gt;Exemple d&amp;rsquo;installation de PyTorch sur Colab&lt;/h4&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;import&lt;/span&gt; torch&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;print(torch&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;__version__)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;print(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;GPU disponible :&amp;#39;&lt;/span&gt;, torch&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;cuda&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;is_available())&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;2-kaggle-kernels&#34;&gt;2. Kaggle Kernels&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;GPU disponibles&lt;/strong&gt; : NVIDIA Tesla P100.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Limites&lt;/strong&gt; : 30 heures d&amp;rsquo;utilisation GPU par semaine, 9 heures par session.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Avantages&lt;/strong&gt; : accès direct aux jeux de données publics de Kaggle et environnement pré‑configuré.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;3-microsoft-azure-for-students&#34;&gt;3. Microsoft Azure for Students&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Offre&lt;/strong&gt; : $100 de crédit Azure valable 12 mois, incluant des VM avec GPU (NV series).&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Conditions&lt;/strong&gt; : inscription avec une adresse e‑mail académique valide.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Utilisation&lt;/strong&gt; : idéal pour des projets plus longs ou des déploiements légers.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;4-aws-free-tier--programme-educatif&#34;&gt;4. AWS Free Tier + Programme Educatif&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Free Tier&lt;/strong&gt; : aucune instance GPU gratuite, mais le &lt;strong&gt;AWS Educate&lt;/strong&gt; propose des crédits (jusqu&amp;rsquo;à $100) pour les étudiants.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;GPU accessibles&lt;/strong&gt; : p2.xlarge (NVIDIA K80) ou g4dn.xlarge (NVIDIA T4) selon les crédits.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;5-autres-ressources&#34;&gt;5. Autres ressources&lt;/h3&gt;&#xA;&lt;table&gt;&#xA;&#x9;&lt;thead&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;Plateforme&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;GPU&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;Limite d&amp;rsquo;usage&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;Conditions&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/thead&gt;&#xA;&#x9;&lt;tbody&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;Paperspace Free&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;P4000&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;6 h/mois&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;Inscription simple&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;Google Cloud Platform (GCP) – Crédit de $300&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;T4, V100&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;90 jours&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;Nouveau compte&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;IBM Cloud – Lite Plan&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;Aucun GPU gratuit (mais accès à CPU haute performance)&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;-&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;-&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;conseils-pour-optimiser-lusage-des-gpu-gratuits&#34;&gt;Conseils pour optimiser l’usage des GPU gratuits&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;Sauvegarder régulièrement&lt;/strong&gt; vos checkpoints sur Google Drive ou un bucket S3 afin d&amp;rsquo;éviter la perte de progrès lors de la fin de session.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Utiliser des batch sizes adaptés&lt;/strong&gt; à la mémoire du GPU (ex. 16‑32 pour un K80).&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Profiler votre code&lt;/strong&gt; avec &lt;code&gt;torch.cuda.profiler&lt;/code&gt; ou &lt;code&gt;tf.profiler&lt;/code&gt; pour identifier les goulots d&amp;rsquo;étranglement.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Planifier les exécutions&lt;/strong&gt; pendant les heures creuses (nuit/fin de semaine) pour augmenter les chances d&amp;rsquo;obtenir un GPU plus puissant.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;limitations-et-bonnes-pratiques&#34;&gt;Limitations et bonnes pratiques&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Temps limité&lt;/strong&gt; : les sessions sont interrompues après quelques heures ; prévoyez des scripts de reprise.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Quota partagé&lt;/strong&gt; : les GPU sont alloués en fonction de la disponibilité globale du service.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Respect des politiques&lt;/strong&gt; : ne pas exécuter de tâches de minage ou de charge abusive, sous peine de suspension du compte.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h2&gt;&#xA;&lt;p&gt;Les GPU gratuits offrent une porte d&amp;rsquo;entrée précieuse pour quiconque souhaite se lancer dans le deep learning sans budget matériel. En combinant plusieurs plateformes (Colab, Kaggle, Azure for Students) et en adoptant de bonnes pratiques d’utilisation, il est possible de mener des expériences significatives, d’apprendre et même de publier des modèles compétitifs.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h1 id="gpu-gratuits-pour-entraîner-vos-modèles-de-deep-learning">GPU gratuits pour entraîner vos modèles de deep learning</h1>
+<blockquote>
+<p><em>« Le coût du matériel ne doit plus être un frein à l&rsquo;innovation en IA. »</em></p>
+</blockquote>
+<h2 id="introduction">Introduction</h2>
+<p>L&rsquo;entraînement de modèles de deep learning nécessite souvent des ressources de calcul intensives, notamment des GPU. Heureusement, plusieurs plateformes offrent un accès gratuit à des GPU, permettant aux étudiants, chercheurs et développeurs indépendants de prototyper et d&rsquo;expérimenter sans investissement matériel lourd.</p>
+<h2 id="principales-plateformes-offrant-des-gpu-gratuits">Principales plateformes offrant des GPU gratuits</h2>
+<h3 id="1-googlecolab">1. Google Colab</h3>
+<ul>
+<li><strong>GPU disponibles</strong> : NVIDIA Tesla K80, T4, P100, voire P4 selon la disponibilité.</li>
+<li><strong>Durée d&rsquo;exécution</strong> : sessions de 12 h maximum, avec une limite quotidienne de 12 h d&rsquo;utilisation.</li>
+<li><strong>Stockage</strong> : accès à Google Drive pour persister les données.</li>
+</ul>
+<h4 id="exemple-dinstallation-de-pytorch-sur-colab">Exemple d&rsquo;installation de PyTorch sur Colab</h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> torch
+</span></span><span style="display:flex;"><span>print(torch<span style="color:#f92672">.</span>__version__)
+</span></span><span style="display:flex;"><span>print(<span style="color:#e6db74">&#39;GPU disponible :&#39;</span>, torch<span style="color:#f92672">.</span>cuda<span style="color:#f92672">.</span>is_available())
+</span></span></code></pre></div><h3 id="2-kaggle-kernels">2. Kaggle Kernels</h3>
+<ul>
+<li><strong>GPU disponibles</strong> : NVIDIA Tesla P100.</li>
+<li><strong>Limites</strong> : 30 heures d&rsquo;utilisation GPU par semaine, 9 heures par session.</li>
+<li><strong>Avantages</strong> : accès direct aux jeux de données publics de Kaggle et environnement pré‑configuré.</li>
+</ul>
+<h3 id="3-microsoft-azure-for-students">3. Microsoft Azure for Students</h3>
+<ul>
+<li><strong>Offre</strong> : $100 de crédit Azure valable 12 mois, incluant des VM avec GPU (NV series).</li>
+<li><strong>Conditions</strong> : inscription avec une adresse e‑mail académique valide.</li>
+<li><strong>Utilisation</strong> : idéal pour des projets plus longs ou des déploiements légers.</li>
+</ul>
+<h3 id="4-aws-free-tier--programme-educatif">4. AWS Free Tier + Programme Educatif</h3>
+<ul>
+<li><strong>Free Tier</strong> : aucune instance GPU gratuite, mais le <strong>AWS Educate</strong> propose des crédits (jusqu&rsquo;à $100) pour les étudiants.</li>
+<li><strong>GPU accessibles</strong> : p2.xlarge (NVIDIA K80) ou g4dn.xlarge (NVIDIA T4) selon les crédits.</li>
+</ul>
+<h3 id="5-autres-ressources">5. Autres ressources</h3>
+<table>
+	<thead>
+			<tr>
+					<th>Plateforme</th>
+					<th>GPU</th>
+					<th>Limite d&rsquo;usage</th>
+					<th>Conditions</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Paperspace Free</td>
+					<td>P4000</td>
+					<td>6 h/mois</td>
+					<td>Inscription simple</td>
+			</tr>
+			<tr>
+					<td>Google Cloud Platform (GCP) – Crédit de $300</td>
+					<td>T4, V100</td>
+					<td>90 jours</td>
+					<td>Nouveau compte</td>
+			</tr>
+			<tr>
+					<td>IBM Cloud – Lite Plan</td>
+					<td>Aucun GPU gratuit (mais accès à CPU haute performance)</td>
+					<td>-</td>
+					<td>-</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="conseils-pour-optimiser-lusage-des-gpu-gratuits">Conseils pour optimiser l’usage des GPU gratuits</h2>
+<ol>
+<li><strong>Sauvegarder régulièrement</strong> vos checkpoints sur Google Drive ou un bucket S3 afin d&rsquo;éviter la perte de progrès lors de la fin de session.</li>
+<li><strong>Utiliser des batch sizes adaptés</strong> à la mémoire du GPU (ex. 16‑32 pour un K80).</li>
+<li><strong>Profiler votre code</strong> avec <code>torch.cuda.profiler</code> ou <code>tf.profiler</code> pour identifier les goulots d&rsquo;étranglement.</li>
+<li><strong>Planifier les exécutions</strong> pendant les heures creuses (nuit/fin de semaine) pour augmenter les chances d&rsquo;obtenir un GPU plus puissant.</li>
+</ol>
+<h2 id="limitations-et-bonnes-pratiques">Limitations et bonnes pratiques</h2>
+<ul>
+<li><strong>Temps limité</strong> : les sessions sont interrompues après quelques heures ; prévoyez des scripts de reprise.</li>
+<li><strong>Quota partagé</strong> : les GPU sont alloués en fonction de la disponibilité globale du service.</li>
+<li><strong>Respect des politiques</strong> : ne pas exécuter de tâches de minage ou de charge abusive, sous peine de suspension du compte.</li>
+</ul>
+<h2 id="conclusion">Conclusion</h2>
+<p>Les GPU gratuits offrent une porte d&rsquo;entrée précieuse pour quiconque souhaite se lancer dans le deep learning sans budget matériel. En combinant plusieurs plateformes (Colab, Kaggle, Azure for Students) et en adoptant de bonnes pratiques d’utilisation, il est possible de mener des expériences significatives, d’apprendre et même de publier des modèles compétitifs.</p>
+<blockquote>
+<p><strong>Astuce</strong> : créez un compte sur chaque service, synchronisez vos notebooks via GitHub et automatisez la sauvegarde des modèles. Vous disposerez ainsi d’un « cluster » virtuel gratuit et résilient.</p>
+</blockquote>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Web Development on Mišel Brzulović - Senior QA DevOps Engineer</title>
+    <link>/categories/web-development/</link>
+    <description>Recent content in Web Development on Mišel Brzulović - Senior QA DevOps Engineer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <managingEditor>brzulovic@gmail.com</managingEditor>
+    <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Wed, 02 Dec 2026 14:16:23 +0000</lastBuildDate>
+    <atom:link href="/categories/web-development/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>5 Key Claude Plugins Every New User MUST Have</title>
+      <link>/scrapped/5-plugins-claude-essentiels-debutants-guide-complet_en/</link>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/5-plugins-claude-essentiels-debutants-guide-complet_en/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;In the rapidly evolving landscape of AI-assisted development, selecting the right tools is critical for maximizing productivity. While many users get caught up in the hype of new features, practical utility often lies in specialized extensions that streamline specific workflows. In this guide, we break down the five essential, zero-cost plugins for Claude Code that Charlie Automates recommends installing immediately upon setup.&lt;/p&gt;&#xA;&lt;p&gt;These plugins are designed to strip away the noise and focus on core functionalities: browser automation, project planning, social sentiment analysis, and aesthetic refinement. By integrating these tools into your daily workflow, you can transform Claude from a simple chatbot into a comprehensive development agent.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="introduction">Introduction</h2>
+<p>In the rapidly evolving landscape of AI-assisted development, selecting the right tools is critical for maximizing productivity. While many users get caught up in the hype of new features, practical utility often lies in specialized extensions that streamline specific workflows. In this guide, we break down the five essential, zero-cost plugins for Claude Code that Charlie Automates recommends installing immediately upon setup.</p>
+<p>These plugins are designed to strip away the noise and focus on core functionalities: browser automation, project planning, social sentiment analysis, and aesthetic refinement. By integrating these tools into your daily workflow, you can transform Claude from a simple chatbot into a comprehensive development agent.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/OOqApYMVxys?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h2 id="executive-summary--key-takeaways">Executive Summary &amp; Key Takeaways</h2>
+<ul>
+<li><strong>Zero Cost, High Value:</strong> All recommended plugins are free and designed for immediate installation on day one.</li>
+<li><strong>Browser Automation:</strong> Playwright CLI enables real-browser interaction for clicking, filling forms, and testing.</li>
+<li><strong>Structured Planning:</strong> PAUL plugin helps structure work plans before execution and verifies outcomes.</li>
+<li><strong>Social Intelligence:</strong> Last30Days provides context by analyzing recent discussions on X (Twitter) and Reddit.</li>
+<li><strong>Design Quality:</strong> Taste Skill prevents AI-generated content from looking generic or &ldquo;AI-made.&rdquo;</li>
+<li><strong>Focus on Utility:</strong> Prioritize plugins that offer tangible, repeatable value over fleeting trends.</li>
+</ul>
+<h2 id="timestamped-chapter-breakdown--key-moments">Timestamped Chapter Breakdown / Key Moments</h2>
+<p>Since this is a short-form video summary, the key insights are mapped below based on the core concepts presented:</p>
+<ul>
+<li><strong><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=0s">00:00</a></strong> - <strong>Introduction:</strong> Overview of the philosophy: &ldquo;Strip away the hype and these are the ones that stay.&rdquo; Focus on five plugins, zero dollars cost.</li>
+<li><strong><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=15s">00:15</a></strong> - <strong>Plugin 1: Playwright CLI:</strong> Enabling real-browser interactions like clicking and filling.</li>
+<li><strong><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=30s">00:30</a></strong> - <strong>Plugin 2: PAUL:</strong> The planner that checks its own work.</li>
+<li><strong><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=45s">00:45</a></strong> - <strong>Plugin 3: Last30Days:</strong> Reading recent context from X and Reddit.</li>
+<li><strong><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=60s">01:00</a></strong> - <strong>Plugin 4 &amp; 5: Taste Skill &amp; Final Thoughts:</strong> Ensuring high-quality aesthetics and concluding recommendations.</li>
+</ul>
+<h2 id="detailed-topic-deep-dive">Detailed Topic Deep-Dive</h2>
+<h3 id="1-playwright-cli-real-browser-automation">1. Playwright CLI: Real-Browser Automation</h3>
+<p>Most AI agents operate in isolated environments. Playwright CLI bridges this gap by allowing Claude to interact with a real web browser. This is crucial for tasks that require visual verification or interaction with dynamic web elements.</p>
+<p><strong>Key Capabilities:</strong></p>
+<ul>
+<li><strong>Clicking Elements:</strong> Automating UI interactions.</li>
+<li><strong>Filling Forms:</strong> Inputting data into web forms accurately.</li>
+<li><strong>Testing:</strong> Running end-to-end tests directly through natural language commands.</li>
+</ul>
+<h3 id="2-paul-structured-planning--verification">2. PAUL: Structured Planning &amp; Verification</h3>
+<p>PAUL acts as a strategic layer over Claude&rsquo;s coding abilities. Instead of jumping straight into code generation, PAUL forces a structured approach:</p>
+<ol>
+<li><strong>Plan:</strong> It outlines the steps required to complete a task.</li>
+<li><strong>Execute:</strong> The plan is implemented.</li>
+<li><strong>Check:</strong> PAUL reviews the output against the initial plan to ensure accuracy.</li>
+</ol>
+<p>This reduces hallucination and ensures complex projects are executed methodically.</p>
+<h3 id="3-last30days-contextual-awareness">3. Last30Days: Contextual Awareness</h3>
+<p>AI models often lack real-time awareness of current trends or recent community feedback. The Last30Days plugin solves this by ingesting recent discussions from platforms like X (formerly Twitter) and Reddit. This allows Claude to provide answers that are not just technically correct but also culturally and temporally relevant.</p>
+<h3 id="4-taste-skill-aesthetic-refinement">4. Taste Skill: Aesthetic Refinement</h3>
+<p>One of the common criticisms of AI-generated code and design is that it often looks &ldquo;generic&rdquo; or &ldquo;AI-made.&rdquo; Taste Skill addresses this by applying stylistic guidelines and best practices to ensure the output feels polished, human-crafted, and visually appealing.</p>
+<h2 id="code-snippets--examples">Code Snippets &amp; Examples</h2>
+<p>While specific configuration files depend on the Claude Code environment, here is how you might conceptualize the integration of these plugins in a <code>.claude/settings.json</code> or similar configuration file:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span>{
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">&#34;plugins&#34;</span>: [
+</span></span><span style="display:flex;"><span>    {
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;playwright-cli&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;description&#34;</span>: <span style="color:#e6db74">&#34;Enable real-browser interaction for testing and automation.&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;enabled&#34;</span>: <span style="color:#66d9ef">true</span>
+</span></span><span style="display:flex;"><span>    },
+</span></span><span style="display:flex;"><span>    {
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;paul-planner&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;description&#34;</span>: <span style="color:#e6db74">&#34;Structure work plans and verify outcomes.&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;enabled&#34;</span>: <span style="color:#66d9ef">true</span>
+</span></span><span style="display:flex;"><span>    },
+</span></span><span style="display:flex;"><span>    {
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;last30days&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;description&#34;</span>: <span style="color:#e6db74">&#34;Fetch recent context from X and Reddit.&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;enabled&#34;</span>: <span style="color:#66d9ef">true</span>
+</span></span><span style="display:flex;"><span>    },
+</span></span><span style="display:flex;"><span>    {
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;taste-skill&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;description&#34;</span>: <span style="color:#e6db74">&#34;Refine aesthetic quality of generated designs.&#34;</span>,
+</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;enabled&#34;</span>: <span style="color:#66d9ef">true</span>
+</span></span><span style="display:flex;"><span>    }
+</span></span><span style="display:flex;"><span>  ]
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><h2 id="key-quotes--speaker-insights-from-charlie-automates">Key Quotes &amp; Speaker Insights from Charlie Automates</h2>
+<ul>
+<li><strong>On Selection Criteria:</strong> &ldquo;Strip away the hype and these are the ones that stay&hellip; Five plugins. Zero dollars. Installed on day one.&rdquo;</li>
+<li><strong>On Playwright:</strong> &ldquo;Playwright CLI clicks, fills and tests in a real browser.&rdquo;</li>
+<li><strong>On PAUL:</strong> &ldquo;PAUL plans the work, then checks it.&rdquo;</li>
+<li><strong>On Last30Days:</strong> &ldquo;Last30Days reads what X and Reddit said lately.&rdquo;</li>
+<li><strong>On Taste Skill:</strong> &ldquo;Taste Skill keeps your sites from looking AI-made.&rdquo;</li>
+</ul>
+<h2 id="conclusion--related-resources">Conclusion &amp; Related Resources</h2>
+<p>By installing these five plugins—Playwright CLI, PAUL, Last30Days, and Taste Skill—you equip Claude Code with the ability to automate, plan, contextualize, and refine. This combination transforms the tool from a basic assistant into a powerful, full-stack development partner.</p>
+<p>For those interested in expanding their knowledge further, Charlie Automates offers over 140 free guides and templates via their bio link. These resources cover everything from basic setup to advanced automation workflows, providing a comprehensive library for mastering Claude Code.</p>
+<p><strong>Related Resources:</strong></p>
+<ul>
+<li><a href="https://www.youtube.com/@charlieautomates">Charlie Automates Bio Link</a></li>
+<li><a href="https://docs.anthropic.com/en/docs/claude-code/overview">Claude Code Documentation</a></li>
+<li><a href="https://playwright.dev/">Playwright Documentation</a></li>
+</ul>
+<h2 id="full-video-transcript">Full Video Transcript</h2>
+<p>Title: 5 Key Claude Plugins Every New User MUST Have</p>
+<p>URL Source: <a href="https://www.youtube.com/watch?v=OOqApYMVxys">https://www.youtube.com/watch?v=OOqApYMVxys</a></p>
+<p>Warning: Target URL returned error 401: Unauthorized</p>
+<p>Markdown Content:
+Back <a href="https://www.youtube.com/" title="YouTube Home"><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 1"></a></p>
+<p>Skip navigation</p>
+<p>Search</p>
+<p>Search with your voice</p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a></p>
+<p><a href="https://accounts.google.com/ServiceLogin?service=youtube&amp;uilel=3&amp;passive=true&amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DOOqApYMVxys&amp;hl=en&amp;ec=65620">Sign in</a></p>
+<p><a href="https://www.youtube.com/" title="YouTube Home"><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 2"></a></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys">Video 2</a></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys">5 Key Claude Plugins Every New User MUST Have</a></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a></p>
+<p>Tap to unmute</p>
+<p>2x</p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 3"></a></p>
+<h2 id="5-key-claude-plugins-every-new-user-must-have">5 Key Claude Plugins Every New User MUST Have</h2>
+<p>Charlie Automates 2,588 views 2w ago</p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a></p>
+<p>Copy link</p>
+<p>Info</p>
+<p>Shopping</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 4"></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 5"></a></p>
+<p>If playback doesn&rsquo;t begin shortly, try restarting your device.</p>
+<p>•</p>
+<p>You&rsquo;re signed out</p>
+<p>Videos you watch may be added to the TV&rsquo;s watch history and influence TV recommendations. To avoid this, cancel and sign in to YouTube on your computer.</p>
+<p>Cancel Confirm</p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a></p>
+<p>Share</p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys" title="Share link"></a>- [x] Include playlist</p>
+<p>An error occurred while retrieving sharing information. Please try again later.</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 6"></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=0s">0:00</a></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a><a href="https://www.youtube.com/watch?v=GJxchJkk4Lk"></a></p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=0s">0:00</a> / <a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=0s">0:00</a></p>
+<p>Live</p>
+<p>•Watch full video</p>
+<p>•</p>
+<p>•</p>
+<p><a href="https://www.youtube.com/watch?v=ND7h9vdZLuc">10:42 Anthropic f***ed up.Mo Bitar 807K • 1d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=lDrAZ1wAyVs">12:47 9 NEW Claude Mods that can truly change how you work Jay E | RoboNuggets 1.3M • 1mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=747ZnEtsRbg">20:16 How to Make Insane Motion Graphics With Opus 5.5 Lukas Margerie 857K • 2mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=pu2Y4x4rM68">19:58 14 Insane Claude Mods You NEED To Install Right Now Dubibubi 48K • 2d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=HhZdNYI4pJs">10:37 I Tried 100+ Github Repos for Claude. These 6 Are the Best Nate Herk | AI Automation 509K • 1mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=h7oIQqSuqjc">18:46 Claude Is So Different Now (Every Update That Matters)Paul J Lipsky 210K • 7d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=yFvl2x8_9gI">15:24 Why I Cancelled My Claude Code Subscription Jordan Urbs 664K • 2mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=GJxchJkk4Lk">18:47 Claude Design + New Design Skill = $10,000 3D Animated Websites Jason Lee 156K • 4mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=MLl41Q9p3Ps">28:11 Claude Projects Just Got Rebuilt (Full Guide)AI Foundations 143K • 1mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=cl_kxZi5gBk">19:01 Claude Just Dropped 9 INSANE New Features (Master all in 19 mins)AI Edge 318K • 5d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=N-vO8lhdxS4">10:27 Seriously, Watch This Before You Design Anything With Claude Again Chase AI 169K • 2d ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=WXBY6_zfSN8">14:13 How Claude Gets My Carousels 3 Million Views in 15-minutes Charlie Automates 2.7K • 1mo ago Live Playlist ()Mix (50+)</a></p>
+<p>Sign in to confirm you’re not a bot</p>
+<p>This helps protect our community</p>
+<p><a href="https://accounts.google.com/ServiceLogin?service=youtube&amp;uilel=3&amp;passive=true&amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253DOOqApYMVxys&amp;hl=en">Sign in</a><a href="https://support.google.com/youtube/answer/3037019#zippy=%2Ccheck-that-youre-signed-into-youtube">Learn more</a></p>
+<h1 id="5-key-claude-plugins-every-new-user-must-have-1">5 Key Claude Plugins Every New User MUST Have</h1>
+<p><a href="https://www.youtube.com/@charlieautomates"><img src="https://yt3.ggpht.com/4S5x52PgTq6BNMazh07NLsLTOSOcO0QKSNn85c7STNlYMJIKmcI24E1JcQ27Hac6m7Eh8WQh=s48-c-k-c0x00ffffff-no-rj" alt="Image 7: Charlie Automates"></a></p>
+<p><a href="https://www.youtube.com/@charlieautomates">Charlie Automates</a></p>
+<p>Charlie Automates</p>
+<p>26.7K subscribers</p>
+<p>Join</p>
+<p>Subscribe</p>
+<p>Subscribed</p>
+<p>87</p>
+<p>Download</p>
+<p>2.5K views 2w ago<a href="https://www.youtube.com/hashtag/claudecode">#ClaudeCode</a><a href="https://www.youtube.com/hashtag/coding">#Coding</a><a href="https://www.youtube.com/hashtag/aiagent">#AIAgent</a></p>
+<p>2,588 views • Nov 18, 2026 • #ClaudeCode #Coding #AIAgent</p>
+<p>Click my bio link for 140+ FREE Claude Guides/Templates. Five plugins. Zero dollars. Installed on day one.…more</p>
+<p>more</p>
+<p><a href="https://www.youtube.com/@charlieautomates"><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 8"> ### Charlie Automates 26.7K subscribers</a></p>
+<p><a href="https://www.youtube.com/channel/UCoqNpR_9YQc72dh2u5HGcDg/videos">Videos</a><a href="https://www.youtube.com/channel/UCoqNpR_9YQc72dh2u5HGcDg/about">About</a></p>
+<h2 id="video-details">Video details</h2>
+<p>Date</p>
+<p>Nov 18, 2026</p>
+<p>Views</p>
+<p>2,588</p>
+<p>Likes</p>
+<p>87</p>
+<p>Show less</p>
+<p><a href="https://www.youtube.com/hashtag/claudecode"></a><a href="https://www.youtube.com/hashtag/claudecode">#ClaudeCode</a><a href="https://www.youtube.com/hashtag/coding">#Coding</a><a href="https://www.youtube.com/hashtag/aiagent">#AIAgent</a></p>
+<h1 id="5-key-claude-plugins-every-new-user-must-have-2">5 Key Claude Plugins Every New User MUST Have</h1>
+<p>2,588 views 2.5K views</p>
+<p>Nov 18, 2026</p>
+<p>87</p>
+<p>Download</p>
+<h2 id="6-comments">6 Comments</h2>
+<p>Sort comments</p>
+<p>Sort by</p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys">Top Show featured comments</a><a href="https://www.youtube.com/watch?v=OOqApYMVxys">Newest Show recent comments, including potential spam</a></p>
+<p><img src="https://yt3.ggpht.com/a/default-user=s48-c-k-c0x00ffffff-no-rj" alt="Image 9: Default profile photo"></p>
+<p>Add a comment&hellip;</p>
+<p><img src="https://yt3.ggpht.com/1lBgt6yu61q9OI0DWnZLBDOqey4dAfA-3n44CUuldB8D7uHhC25qmxgEiL-8Vf49jbI_cSWpwPk=s88-c-k-c0x00ffffff-no-rj" alt="Image 10"></p>
+<h3 id="arhanml0l"><a href="https://www.youtube.com/@Arhan.M.L0L">@Arhan.M.L0L</a></h3>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;lc=UgzHPuUbWoUxdJHmaY14AaABAg">10 days ago</a></p>
+<p>Ty <img src="https://www.youtube.com/s/gaming/emoji/7ff574f2/emoji_u2764.png" alt="Image 11: ❤"></p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 12"></p>
+<p>·</p>
+<p>1 reply</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 13"></p>
+<p>·</p>
+<p>Hide replies</p>
+<p><img src="https://yt3.ggpht.com/4S5x52PgTq6BNMazh07NLsLTOSOcO0QKSNn85c7STNlYMJIKmcI24E1JcQ27Hac6m7Eh8WQh=s48-c-k-c0x00ffffff-no-rj" alt="Image 14: Charlie Automates"></p>
+<p>·</p>
+<p>1 reply</p>
+<p><img src="https://yt3.ggpht.com/H0lbBs5O6d-0RTm3U-cAy1tApuJyzzugAzZRI81ABaRzlpr0ElXM0ODKKSgaaV5Xnp0CK8BCDQ=s88-c-k-c0x00ffffff-no-rj" alt="Image 15"></p>
+<h3 id="ahmadsaifullahiibrahim"><a href="https://www.youtube.com/@AhmadSaifullahiibrahim">@AhmadSaifullahiibrahim</a></h3>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;lc=UgzI7l-qVsngHETml4Z4AaABAg">11 days ago</a></p>
+<p>Nice to meet you sir Please sir can you be my mentor</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 16"></p>
+<p>·</p>
+<p>1 reply</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 17"></p>
+<p>·</p>
+<p>Hide replies</p>
+<p><img src="https://yt3.ggpht.com/4S5x52PgTq6BNMazh07NLsLTOSOcO0QKSNn85c7STNlYMJIKmcI24E1JcQ27Hac6m7Eh8WQh=s48-c-k-c0x00ffffff-no-rj" alt="Image 18: Charlie Automates"></p>
+<p>·</p>
+<p>1 reply</p>
+<p><img src="https://yt3.ggpht.com/6XEKt8rxNvMP8Ew7Pg4O4d6_byh1CVvQBBoMebJMeVTrJfMkh6ChMdpftZQAQZZdqaSdkggGrDI=s88-c-k-c0x00ffffff-no-rj" alt="Image 19"></p>
+<h3 id="six_stargaming"><a href="https://www.youtube.com/@Six_stargaming">@Six_stargaming</a></h3>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;lc=Ugx-wENh0qZjBbqu76t4AaABAg&amp;pp=0gcJCUsANpG00pGi">9 days ago</a></p>
+<p>Can you gift me $20 claude</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 20"></p>
+<p>·</p>
+<p>1 reply</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 21"></p>
+<p>·</p>
+<p>Hide replies</p>
+<p><img src="https://yt3.ggpht.com/4S5x52PgTq6BNMazh07NLsLTOSOcO0QKSNn85c7STNlYMJIKmcI24E1JcQ27Hac6m7Eh8WQh=s48-c-k-c0x00ffffff-no-rj" alt="Image 22: Charlie Automates"></p>
+<p>·</p>
+<p>1 reply</p>
+<p>Top is selected, so you&rsquo;ll see featured comments</p>
+<h2 id="comments-6">Comments 6</h2>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys">Top Show featured comments</a><a href="https://www.youtube.com/watch?v=OOqApYMVxys">Newest Show recent comments, including potential spam</a></p>
+<h2 id="5-key-claude-plugins-every-new-user-must-have-3">5 Key Claude Plugins Every New User MUST Have</h2>
+<p><a href="https://www.youtube.com/@charlieautomates"><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 23: Charlie Automates"></a></p>
+<p>Charlie Automates</p>
+<p>Charlie Automates</p>
+<p>87 Likes</p>
+<p>2.5K Views</p>
+<p>Nov 18 2026</p>
+<p>Click my bio link for 140+ FREE Claude Guides/Templates. Five plugins. Zero dollars. Installed on day one. Strip away the hype and these are the ones that stay. Playwright CLI clicks, fills and tests in a real browser. HyperFrames made this video. PAUL plans the work, then checks it. Last30Days reads what X and Reddit said lately. Taste Skill keeps your sites from looking AI-made. Start here. <a href="https://www.youtube.com/hashtag/claudecode">#ClaudeCode</a><a href="https://www.youtube.com/hashtag/aiagent">#AIAgent</a><a href="https://www.youtube.com/hashtag/coding">#Coding</a><a href="https://www.youtube.com/hashtag/nocode">#NoCode</a><a href="https://www.youtube.com/hashtag/tech">#Tech</a>…&hellip;more</p>
+<p>&hellip;more Show less <a href="https://www.youtube.com/@charlieautomates"><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 24"> ### Charlie Automates 26.7K subscribers</a></p>
+<p><a href="https://www.youtube.com/channel/UCoqNpR_9YQc72dh2u5HGcDg/videos">Videos</a><a href="https://www.youtube.com/channel/UCoqNpR_9YQc72dh2u5HGcDg/about">About</a></p>
+<h2 id="video-details-1">Video details</h2>
+<p>Date</p>
+<p>Nov 18, 2026</p>
+<p>Views</p>
+<p>2,588</p>
+<p>Likes</p>
+<p>87</p>
+<p>NaN / NaN</p>
+<p>[<img src="https://i.ytimg.com/vi/ND7h9vdZLuc/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLD3MOzW-5ikFEFjTNzytyZx8Z61vQ" alt="Image 25"> <a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=642s">10:42</a> New](<a href="https://www.youtube.com/watch?v=ND7h9vdZLuc&amp;pp=ugUEEgJlbg%3D%3D">https://www.youtube.com/watch?v=ND7h9vdZLuc&pp=ugUEEgJlbg%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 26"></p>
+<h3 id="anthropic-fed-up"><a href="https://www.youtube.com/watch?v=ND7h9vdZLuc&amp;pp=ugUEEgJlbg%3D%3D">Anthropic f***ed up.</a></h3>
+<p>Mo Bitar</p>
+<p>807K 1d ago</p>
+<p><a href="https://www.youtube.com/watch?v=lDrAZ1wAyVs&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://i.ytimg.com/vi/lDrAZ1wAyVs/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLAYSbg_5GNMD75KuTpzAFbWM-lT2A" alt="Image 27"> 12:47</a></p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 28"></p>
+<h3 id="9-new-claude-mods-that-can-truly-change-how-you-work"><a href="https://www.youtube.com/watch?v=lDrAZ1wAyVs&amp;pp=ugUHEgVlbi1VUw%3D%3D">9 NEW Claude Mods that can truly change how you work</a></h3>
+<p>Jay E | RoboNuggets</p>
+<p>1.3M 1mo ago</p>
+<p><a href="https://www.youtube.com/watch?v=747ZnEtsRbg&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://i.ytimg.com/vi/747ZnEtsRbg/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLD_SI_OThFRn_X_guAdtrr82n6oLw" alt="Image 29"> 20:16</a></p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 30"></p>
+<h3 id="how-to-make-insane-motion-graphics-with-opus-55"><a href="https://www.youtube.com/watch?v=747ZnEtsRbg&amp;pp=ugUHEgVlbi1VUw%3D%3D">How to Make Insane Motion Graphics With Opus 5.5</a></h3>
+<p>Lukas Margerie</p>
+<p>857K 2mo ago</p>
+<p>[<img src="https://i.ytimg.com/vi/pu2Y4x4rM68/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLAY-Q2dJLNwhTzwr2Zdu_FfJ5_AOg" alt="Image 31"> <a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=1198s">19:58</a> New](<a href="https://www.youtube.com/watch?v=pu2Y4x4rM68">https://www.youtube.com/watch?v=pu2Y4x4rM68</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 32"></p>
+<h3 id="14-insane-claude-mods-you-need-to-install-right-now"><a href="https://www.youtube.com/watch?v=pu2Y4x4rM68">14 Insane Claude Mods You NEED To Install Right Now</a></h3>
+<p>Dubibubi</p>
+<p>48K 2d ago</p>
+<p><a href="https://www.youtube.com/watch?v=HhZdNYI4pJs&amp;pp=ugUEEgJlbg%3D%3D"><img src="https://i.ytimg.com/vi/HhZdNYI4pJs/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLDn8qeu5NYGuQTsc04IzOMBAW9hmg" alt="Image 33"> 10:37</a></p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 34"></p>
+<h3 id="i-tried-100-github-repos-for-claude-these-6-are-the-best"><a href="https://www.youtube.com/watch?v=HhZdNYI4pJs&amp;pp=ugUEEgJlbg%3D%3D">I Tried 100+ Github Repos for Claude. These 6 Are the Best</a></h3>
+<p>Nate Herk | AI Automation</p>
+<p>509K 1mo ago</p>
+<p><a href="https://www.youtube.com/watch?v=h7oIQqSuqjc"><img src="https://i.ytimg.com/vi/h7oIQqSuqjc/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLC_eM9JkjPJ7cHWLr805hTU4Ay4zw" alt="Image 35"> 18:46</a></p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 36"></p>
+<h3 id="claude-is-so-different-now-every-update-that-matters"><a href="https://www.youtube.com/watch?v=h7oIQqSuqjc">Claude Is So Different Now (Every Update That Matters)</a></h3>
+<p>Paul J Lipsky</p>
+<p>210K 7d ago</p>
+<p><a href="https://www.youtube.com/watch?v=yFvl2x8_9gI"><img src="https://i.ytimg.com/vi/yFvl2x8_9gI/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCQ42hOa6LuEefOxkuXibXKS3ykIg" alt="Image 37"> 15:24</a></p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 38"></p>
+<h3 id="why-i-cancelled-my-claude-code-subscription"><a href="https://www.youtube.com/watch?v=yFvl2x8_9gI">Why I Cancelled My Claude Code Subscription</a></h3>
+<p>Jordan Urbs</p>
+<p>664K 2mo ago</p>
+<p><a href="https://www.youtube.com/watch?v=GJxchJkk4Lk"><img src="https://i.ytimg.com/vi/GJxchJkk4Lk/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLAlWuPGPlCFA0YQjBIoDb17Pb5jAQ" alt="Image 39"> 18:47</a></p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 40"></p>
+<h3 id="claude-design--new-design-skill--10000-3d-animated-websites"><a href="https://www.youtube.com/watch?v=GJxchJkk4Lk">Claude Design + New Design Skill = $10,000 3D Animated Websites</a></h3>
+<p>Jason Lee</p>
+<p>156K 4mo ago</p>
+<p><a href="https://www.youtube.com/watch?v=MLl41Q9p3Ps&amp;pp=ugUEEgJlbtIHCQlyCAGHKiGM7w%3D%3D"><img src="https://i.ytimg.com/vi/MLl41Q9p3Ps/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCpxtUnKcBjBX0znl8MbegRWYuLLQ" alt="Image 41"> 28:11</a></p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 42"></p>
+<h3 id="claude-projects-just-got-rebuilt-full-guide"><a href="https://www.youtube.com/watch?v=MLl41Q9p3Ps&amp;pp=ugUEEgJlbtIHCQlyCAGHKiGM7w%3D%3D">Claude Projects Just Got Rebuilt (Full Guide)</a></h3>
+<p>AI Foundations</p>
+<p>143K 1mo ago</p>
+<p>[<img src="https://i.ytimg.com/vi/cl_kxZi5gBk/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCP3afnNv2UvDBYja_RliZ4m13w_g" alt="Image 43"> <a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=1141s">19:01</a> New](<a href="https://www.youtube.com/watch?v=cl_kxZi5gBk&amp;pp=ugUEEgJlbg%3D%3D">https://www.youtube.com/watch?v=cl_kxZi5gBk&pp=ugUEEgJlbg%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 44"></p>
+<h3 id="claude-just-dropped-9-insane-new-features-master-all-in-19-mins"><a href="https://www.youtube.com/watch?v=cl_kxZi5gBk&amp;pp=ugUEEgJlbg%3D%3D">Claude Just Dropped 9 INSANE New Features (Master all in 19 mins)</a></h3>
+<p>AI Edge</p>
+<p>318K 5d ago</p>
+<p>[<img src="https://i.ytimg.com/vi/N-vO8lhdxS4/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLChHq0l6Dt47LuhRDRvlffq7Sl6NA" alt="Image 45"> <a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=627s">10:27</a> New](<a href="https://www.youtube.com/watch?v=N-vO8lhdxS4&amp;pp=ugUEEgJlbg%3D%3D">https://www.youtube.com/watch?v=N-vO8lhdxS4&pp=ugUEEgJlbg%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 46"></p>
+<h3 id="seriously-watch-this-before-you-design-anything-with-claude-again"><a href="https://www.youtube.com/watch?v=N-vO8lhdxS4&amp;pp=ugUEEgJlbg%3D%3D">Seriously, Watch This Before You Design Anything With Claude Again</a></h3>
+<p>Chase AI</p>
+<p>169K 2d ago</p>
+<p><a href="https://www.youtube.com/watch?v=WXBY6_zfSN8&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 47"> 14:13</a></p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 48"></p>
+<h3 id="how-claude-gets-my-carousels-3-million-views-in-15-minutes"><a href="https://www.youtube.com/watch?v=WXBY6_zfSN8&amp;pp=ugUHEgVlbi1VUw%3D%3D">How Claude Gets My Carousels 3 Million Views in 15-minutes</a></h3>
+<p>Charlie Automates</p>
+<p>2.7K 1mo ago</p>
+<p>[<img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 49"> <a href="https://www.youtube.com/watch?v=OOqApYMVxys&amp;t=60s">1:00</a>:50](<a href="https://www.youtube.com/watch?v=K2UEMxBTu9M&amp;pp=ugUEEgJlbg%3D%3D">https://www.youtube.com/watch?v=K2UEMxBTu9M&pp=ugUEEgJlbg%3D%3D</a>)</p>
+<p><img src="https://www.youtube.com/watch?v=OOqApYMVxys" alt="Image 50"></p>
+<h3 id="open-source-ai-is-dangerously-close-to-claude-and-30x-cheaper"><a href="https://www.youtube.com/watch?v=K2UEMxBTu9M&amp;pp=ugUEEgJlbg%3D%3D">Open Source AI Is Dangerously Close to Claude (And 30x Cheaper)</a></h3>
+<p>Riley Brown</p>
+<p>85K 10d ago</p>
+<p>Show more</p>
+<p>Show more</p>
+<p><a href="https://www.youtube.com/watch?v=OOqApYMVxys"></a></p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

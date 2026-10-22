@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+
+<body class="bg-gray-900 text-white min-h-screen">
+    
+    <div class="bg-animation" id="bgAnimation"></div>
+
+    
+    <div class="container mx-auto px-4 py-12 max-w">
+        
+        <a href="/"
+            class="inline-flex items-center text-sm opacity-60 hover:opacity-100 transition-opacity mb-8">
+            <i class="fas fa-arrow-left mr-2"></i> Back to Linktree
+        </a>
+
+        <article class="bg-white bg-opacity-5 backdrop-blur-lg rounded-3xl p-8 border border-white border-opacity-10">
+            <header class="mb-8">
+                <h1 class="text-4xl font-bold mb-4">GPU gratuits pour entraîner vos modèles de deep learning</h1>
+                <div class="flex items-center text-sm opacity-60 space-x-4">
+                    <span><i class="far fa-calendar-alt mr-2"></i>December 3, 2026</span>
+                    <span><i class="far fa-clock mr-2"></i>3 min read</span>
+                </div>
+                
+                <div class="flex flex-wrap gap-2 mt-4">
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#GPU gratuit</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#Google Colab</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#Kaggle</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#Paperspace Gradient</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#Entraînement modèle</span>
+                    
+                </div>
+                
+            </header>
+
+            <div
+                class="prose prose-invert max-w-none prose-h2:text-2xl prose-h3:text-xl prose-a:text-blue-400 hover:prose-a:underline">
+                <h2 id="introductionnnoui-vous-avez-bien-lu-il-est-possible-daccéder-à-des-gpu-gratuits-pour-entraîner-vos-modèles-de-deep-learning-sans-période-dessai-limitée-sans-crédit-gratuit-à-épuiser-et-sans-carte-bancaire-à-fournir-dans-cet-article-nous-passons-en-revue-trois-plateformes-majeures-qui-offrent-ce-type-de-service-gradient-paperspace-googlecolab-et-kagglennillustration-dun-gpunn-comparaison-rapidenn-plateforme--gpu-disponible--mémoire-gpu--temps-dexécution-max-par-session--temps-dinactivité-avant-arrêt--stockage-gratuit--remarques-">Introduction\n\nOui, vous avez bien lu : il est possible d’accéder à des <strong>GPU gratuits</strong> pour entraîner vos modèles de deep learning, sans période d’essai limitée, sans crédit gratuit à épuiser et sans carte bancaire à fournir. Dans cet article, nous passons en revue trois plateformes majeures qui offrent ce type de service : <strong>Gradient</strong> (Paperspace), <strong>Google Colab</strong> et <strong>Kaggle</strong>.\n\n<img src="/images/gpu-free.jpg" alt="Illustration d’un GPU">\n\n## Comparaison rapide\n\n| Plateforme | GPU disponible | Mémoire GPU | Temps d&rsquo;exécution max. par session | Temps d’inactivité avant arrêt | Stockage gratuit | Remarques |</h2>
+<p>|&mdash;&mdash;&mdash;&mdash;|&mdash;&mdash;&mdash;&mdash;&mdash;-|&mdash;&mdash;&mdash;&mdash;|&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&ndash;|&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;|&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;|&mdash;&mdash;&mdash;-|
+| <strong>Gradient</strong> | NVIDIA Tesla P100 | 16 Go | 12 h | 30 min | 15 Go (Google Drive) | Notebook partagé, MLOps complet |
+| <strong>Google Colab</strong> | NVIDIA Tesla K80 / T4 / P100 (selon disponibilité) | 12 Go (K80) – 16 Go (T4/P100) | 12 h (session) | 90 min | 15 Go (Google Drive) | Accès via compte Google, extensions Pro disponibles |
+| <strong>Kaggle</strong> | NVIDIA Tesla P100 | 16 Go | 9 h | 30 min | 20 Go (Kaggle Datasets) | Notebooks intégrés aux compétitions |
+\n&gt; <strong>Note</strong> : les spécifications exactes peuvent varier en fonction de la disponibilité des ressources et des politiques internes des plateformes.\n\n## Gradient (Paperspace)\n\n<a href="https://gradient.paperspace.com/free-gpu">Gradient</a> propose une solution MLOps complète hébergée dans le cloud. Le <strong>Community Notebook</strong> permet de créer des notebooks Jupyter publics qui s’exécutent sur des GPU et CPU gratuits.\n\n- <strong>Avantages</strong>\n  - Interface professionnelle avec gestion de versions, pipelines et déploiement.\n  - Possibilité de partager facilement les notebooks avec la communauté.\n  - Accès à un stockage de 15 Go via Google Drive.\n- <strong>Limites</strong>\n  - Temps d’inactivité de 30 minutes avant arrêt du notebook.\n  - Pas de GPU dédié : les ressources sont allouées en fonction de la disponibilité.\n\n## Google Colab\n\nGoogle Colab est sans doute la plateforme la plus connue pour l’accès gratuit à des GPU. Elle s’intègre directement à Google Drive, ce qui simplifie la gestion des données.\n\n- <strong>Avantages</strong>\n  - Large communauté, nombreux tutoriels et notebooks d’exemple.\n  - Possibilité de passer à <strong>Colab Pro</strong> (payant) pour plus de ressources et de temps d’exécution.\n  - 15 Go de stockage gratuit via Drive.\n- <strong>Limites</strong>\n  - Le type de GPU (K80, T4, P100) dépend de la disponibilité du moment.\n  - Session maximale de 12 h, puis redémarrage obligatoire.\n  - Inactivité de 90 minutes entraîne la déconnexion.\n\n## Kaggle\n\nKaggle, la plateforme de compétitions de data science, offre également des notebooks exécutés sur des GPU gratuits.\n\n- <strong>Avantages</strong>\n  - Accès direct aux jeux de données hébergés sur Kaggle (jusqu’à 20 Go).\n  - Environnement pré‑configuré avec les bibliothèques les plus courantes.\n  - Idéal pour tester rapidement des modèles dans le cadre de compétitions.\n- <strong>Limites</strong>\n  - Temps d’exécution limité à 9 h par session.\n  - Inactivité de 30 minutes entraîne l’arrêt du notebook.\n\n## Conclusion\n\nLes trois plateformes offrent des solutions viables pour entraîner des modèles de deep learning sans frais. Le choix dépend surtout de vos besoins spécifiques :\n\n- <strong>Gradient</strong> si vous cherchez une solution MLOps intégrée et la possibilité de partager des notebooks publics.\n- <strong>Google Colab</strong> pour la flexibilité, la communauté massive et l’accès à un large éventail de GPU.\n- <strong>Kaggle</strong> si vous travaillez déjà avec les jeux de données de la plateforme ou participez à des compétitions.\n\nEn combinant ces services, il est possible de créer un workflow complet, de la collecte de données à l’entraînement, le tout sans dépenser un centime.\n\n&mdash;\n\n<em>Cet article a été rédigé à partir d’un post publié le 21 août 2021 sur Medium.</em></p>
+
+            </div>
+        </article>
+
+        <footer class="mt-12 text-center text-xs opacity-40">
+            © 2026 Mišel Brzulović | Built with Hugo
+        </footer>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

@@ -5,11 +5,64 @@
     <link>/tags/workflow/</link>
     <description>Recent content in Workflow on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
-    <lastBuildDate>Mon, 05 Oct 2026 11:00:44 +0000</lastBuildDate>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Fri, 20 Nov 2026 09:32:19 +0000</lastBuildDate>
     <atom:link href="/tags/workflow/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>n8n Révolutionne l&#39;Automatisation avec ses Agents IA / n8n Revolutionizes Automation with AI Agents</title>
+      <link>/scrapped/n8n-revolutionne-automatisation-agents-ia/</link>
+      <pubDate>Fri, 20 Nov 2026 09:32:19 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/n8n-revolutionne-automatisation-agents-ia/</guid>
+      <description>&lt;h2 id=&#34;-version-française&#34;&gt;🇫🇷 Version Française&lt;/h2&gt;&#xA;&lt;p&gt;n8n franchit une étape majeure dans le domaine de l&amp;rsquo;automatisation low-code en intégrant nativement des agents IA capables de raisonner et d&amp;rsquo;exécuter des tâches complexes. Cette mise à jour positionne n8n comme un sérieux concurrent face aux solutions intégrées du marché.&lt;/p&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/Hu5_Z6yEhKE?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;h3 id=&#34;points-clés-et-takeaways&#34;&gt;Points Clés et Takeaways&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Autonomie accrue&lt;/strong&gt; : Les agents ne se contentent plus de suivre des workflows linéaires ; ils prennent des décisions basées sur le contexte.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Flexibilité technique&lt;/strong&gt; : Intégration transparente avec divers outils (Slack, CRM, API).&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Accessibilité&lt;/strong&gt; : Une interface visuelle qui simplifie la création de logique complexe.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;chronologie-des-moments-forts&#34;&gt;Chronologie des moments forts&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;[00:00] Introduction sur l&amp;rsquo;évolution de l&amp;rsquo;automatisation.&lt;/li&gt;&#xA;&lt;li&gt;[02:30] Démonstration des nouveaux agents IA dans n8n.&lt;/li&gt;&#xA;&lt;li&gt;[05:45] Comparaison avec les solutions concurrentes.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;plongée-technique&#34;&gt;Plongée Technique&lt;/h3&gt;&#xA;&lt;p&gt;Les agents n8n utilisent un modèle de &amp;ldquo;Chain of Thought&amp;rdquo; pour analyser les inputs utilisateurs, interroger des bases de connaissances (Vector DB) et déclencher des actions via des outils connectés.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="-version-française">🇫🇷 Version Française</h2>
+<p>n8n franchit une étape majeure dans le domaine de l&rsquo;automatisation low-code en intégrant nativement des agents IA capables de raisonner et d&rsquo;exécuter des tâches complexes. Cette mise à jour positionne n8n comme un sérieux concurrent face aux solutions intégrées du marché.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Hu5_Z6yEhKE?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h3 id="points-clés-et-takeaways">Points Clés et Takeaways</h3>
+<ul>
+<li><strong>Autonomie accrue</strong> : Les agents ne se contentent plus de suivre des workflows linéaires ; ils prennent des décisions basées sur le contexte.</li>
+<li><strong>Flexibilité technique</strong> : Intégration transparente avec divers outils (Slack, CRM, API).</li>
+<li><strong>Accessibilité</strong> : Une interface visuelle qui simplifie la création de logique complexe.</li>
+</ul>
+<h3 id="chronologie-des-moments-forts">Chronologie des moments forts</h3>
+<ul>
+<li>[00:00] Introduction sur l&rsquo;évolution de l&rsquo;automatisation.</li>
+<li>[02:30] Démonstration des nouveaux agents IA dans n8n.</li>
+<li>[05:45] Comparaison avec les solutions concurrentes.</li>
+</ul>
+<h3 id="plongée-technique">Plongée Technique</h3>
+<p>Les agents n8n utilisent un modèle de &ldquo;Chain of Thought&rdquo; pour analyser les inputs utilisateurs, interroger des bases de connaissances (Vector DB) et déclencher des actions via des outils connectés.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Exemple de déploiement n8n en docker</span>
+</span></span><span style="display:flex;"><span>docker run -it --rm --name n8n -p 5678:5678 docker.n8n.io/n8nio/n8n
+</span></span></code></pre></div><h2 id="-english-version">🇬🇧 English Version</h2>
+<p>n8n has taken a massive leap in the low-code automation space by natively integrating AI agents capable of complex reasoning and task execution. This update establishes n8n as a formidable contender against existing market solutions.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Hu5_Z6yEhKE?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h3 id="executive-summary--key-takeaways">Executive Summary &amp; Key Takeaways</h3>
+<ul>
+<li><strong>Enhanced Autonomy</strong> : Agents no longer follow strict linear workflows; they make decisions based on the provided context.</li>
+<li><strong>Technical Flexibility</strong> : Seamless integration with various tools like Slack, CRMs, and custom APIs.</li>
+<li><strong>User Accessibility</strong> : A visual interface that simplifies the development of complex logic.</li>
+</ul>
+<h3 id="timestamped-chapter-breakdown">Timestamped Chapter Breakdown</h3>
+<ul>
+<li>[00:00] Introduction to the evolution of automation.</li>
+<li>[02:30] Demonstration of the new n8n AI agent features.</li>
+<li>[05:45] Comparative analysis with leading competitors.</li>
+</ul>
+<h3 id="deep-dive-into-ai-agents">Deep Dive into AI Agents</h3>
+<p>n8n agents leverage &ldquo;Chain of Thought&rdquo; processing to analyze user inputs, query knowledge bases (Vector DBs), and trigger actions through connected tools, effectively acting as an autonomous workforce.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Quick n8n deployment via Docker</span>
+</span></span><span style="display:flex;"><span>docker run -it --rm --name n8n -p 5678:5678 docker.n8n.io/n8nio/n8n
+</span></span></code></pre></div>]]></content:encoded>
+    </item>
     <item>
       <title>Claude Second Brain &amp; Folder Workflow / Guide Complet : Système Second Cerveau avec Claude</title>
       <link>/scrapped/claude-second-brain-folder-workflow-guide/</link>

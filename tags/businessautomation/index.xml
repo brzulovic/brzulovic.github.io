@@ -5,9 +5,10 @@
     <link>/tags/businessautomation/</link>
     <description>Recent content in BusinessAutomation on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Thu, 10 Sep 2026 01:31:36 +0000</lastBuildDate>
     <atom:link href="/tags/businessautomation/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -70,8 +71,7 @@
 </span></span><span style="display:flex;"><span>npx create-ai-agent --name<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;business-automation&#34;</span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e"># Define triggers and logic based on the identified pain points</span>
 </span></span></code></pre></div><h3 id="conclusion--resources">Conclusion &amp; Resources</h3>
-<p>Start by identifying one bottleneck in your process. Whether you are a beginner or a professional, the path to AI adoption is paved with small, consistent, and automated wins. For more, visit <a class="link" href="https://live.alegria.group/go"  target="_blank" rel="noopener"
-    >Alegria Group&rsquo;s official portal</a>.</p>
+<p>Start by identifying one bottleneck in your process. Whether you are a beginner or a professional, the path to AI adoption is paved with small, consistent, and automated wins. For more, visit <a href="https://live.alegria.group/go">Alegria Group&rsquo;s official portal</a>.</p>
 ]]></content:encoded>
     </item>
   </channel>

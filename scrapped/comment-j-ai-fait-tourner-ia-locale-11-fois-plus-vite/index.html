@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+
+<body class="bg-gray-900 text-white min-h-screen">
+    
+    <div class="bg-animation" id="bgAnimation"></div>
+
+    
+    <div class="container mx-auto px-4 py-12 max-w">
+        
+        <a href="/"
+            class="inline-flex items-center text-sm opacity-60 hover:opacity-100 transition-opacity mb-8">
+            <i class="fas fa-arrow-left mr-2"></i> Back to Linktree
+        </a>
+
+        <article class="bg-white bg-opacity-5 backdrop-blur-lg rounded-3xl p-8 border border-white border-opacity-10">
+            <header class="mb-8">
+                <h1 class="text-4xl font-bold mb-4">Comment j&#39;ai fait tourner une IA locale 11 fois plus vite sur le même PC</h1>
+                <div class="flex items-center text-sm opacity-60 space-x-4">
+                    <span><i class="far fa-calendar-alt mr-2"></i>November 30, 2026</span>
+                    <span><i class="far fa-clock mr-2"></i>16 min read</span>
+                </div>
+                
+                <div class="flex flex-wrap gap-2 mt-4">
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#llama.cpp</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#Qwen</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#MoE</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#Inférence Locale</span>
+                    
+                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#GPU</span>
+                    
+                </div>
+                
+            </header>
+
+            <div
+                class="prose prose-invert max-w-none prose-h2:text-2xl prose-h3:text-xl prose-a:text-blue-400 hover:prose-a:underline">
+                <p>Faire tourner des modèles d&rsquo;intelligence artificielle de pointe directement en local sur sa propre machine est devenu le Graal de nombreux passionnés de technologie. Pourtant, les contraintes matérielles se dressent rapidement comme un mur infranchissable face à des géants comptant des centaines de milliards de paramètres.</p>
+<p>Dans cette exploration technique menée par Nathan Inline, découvrez comment il est parvenu à faire passer les performances de Qwen 3.8 Flash Next de 7 misérables tokens par seconde à un impressionnant 83 tokens par seconde en décodage et 2 200 tokens par seconde en pré-remplissage, le tout sans changer de machine.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/VFC16Tb3lwU?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h2 id="1-executive-summary--key-takeaways">1. Executive Summary &amp; Key Takeaways</h2>
+<ul>
+<li><strong>Le goulot d&rsquo;étranglement principal</strong> : Ce n&rsquo;est pas nécessairement la carte graphique qui limite vos performances, mais plutôt la gestion de la mémoire RAM et les bandes passantes.</li>
+<li><strong>Le choix du moteur</strong> : Le moteur d&rsquo;inférence utilisé a un impact bien plus déterminant sur la vitesse que la force brute du matériel.</li>
+<li><strong>Quantification intelligente</strong> : Un modèle finement quantifié (bien conçu) surpasse souvent des quants plus lourds et mal adaptés à votre architecture.</li>
+<li><strong>Attention aux cartes secondaires</strong> : Ajouter une deuxième carte graphique plus lente peut paradoxalement ralentir l&rsquo;ensemble du pipeline de calcul au lieu de l&rsquo;aider.</li>
+<li><strong>Mesurer avant d&rsquo;agir</strong> : Ne changez pas de modèle à l&rsquo;aveugle ; mesurez précisément les goulets d&rsquo;étranglement de chaque couche.</li>
+</ul>
+<h2 id="2-chronologie-des-moments-forts-timestamped-chapters">2. Chronologie des moments forts (Timestamped Chapters)</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=0s">00:00</a> - <strong>Le rêve</strong> : Introduction au défi de faire tourner un modèle massif sur un setup local standard.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s">00:29</a> - <strong>Ma machine</strong> : Présentation détaillée du matériel utilisé (RTX 5060 Ti 16GB, RTX 3070 8GB, Ryzen 9 3900X, 46GB DDR4).</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s">00:52</a> - <strong>Le gros problème</strong> : Les limitations initiales et les performances décevantes de départ (7 tokens/sec).</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s">01:17</a> - <strong>Premiers pas avec llama.cpp</strong> : Utilisation du framework incontournable pour l&rsquo;inférence locale.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=100s">01:40</a> - <strong>Première bonne nouvelle</strong> : Premières optimisations et gains de vitesse notables.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=121s">02:01</a> - <strong>Le piège du Q4_K_M</strong> : Pourquoi certains formats de quantification ne sont pas adaptés aux architectures complexes.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=146s">02:26</a> - <strong>Changer de moteur (MTP)</strong> : Passage à des approches d&rsquo;inférence alternatives.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=171s">02:51</a> - <strong>La grosse peur</strong> : Instabilité du serveur et crashs inattendus.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=193s">03:13</a> - <strong>Tout réécrire</strong> : Refonte de la configuration et nettoyage des paramètres.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=209s">03:29</a> - <strong>La grosse déception (Basalt)</strong> : Analyse des limites de certains outils tiers.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=235s">03:55</a> - <strong>Le mystère des 63 tokens par seconde</strong> : Comprendre pourquoi une couche spécifique ralentissait l&rsquo;ensemble.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=257s">04:17</a> - <strong>Le bon quant (UD-IQ2_XS)</strong> : La découverte de la quantification idéale pour libérer le potentiel du modèle.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=285s">04:45</a> - <strong>Le chemin parcouru</strong> : Bilan intermédiaire des optimisations.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=295s">04:55</a> - <strong>La carte de trop (RTX 3070)</strong> : Pourquoi la seconde GPU s&rsquo;est révélée contre-productive.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=318s">05:18</a> - <strong>Et s&rsquo;il y avait mieux ? (Swift, Edge0)</strong> : Exploration d&rsquo;alternatives logicielles.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=340s">05:40</a> - <strong>Le concurrent (Tinfield-1)</strong> : Comparatif avec d&rsquo;autres configurations du marché.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=356s">05:56</a> - <strong>Le duel</strong> : Benchmarks comparatifs en conditions réelles.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=397s">06:37</a> - <strong>Ce que j&rsquo;ai appris</strong> : Synthèse des leçons tirées de cette aventure.</li>
+<li><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=417s">06:57</a> - <strong>La fin</strong> : Conclusion et ouverture vers de futurs tests.</li>
+</ul>
+<h2 id="3-detailed-topic-deep-dive">3. Detailed Topic Deep-Dive</h2>
+<p>L&rsquo;optimisation d&rsquo;un modèle de type Mixture of Experts (MoE) tel que Qwen sur du matériel grand public impose de comprendre précisément comment les données transitent entre la mémoire centrale et la mémoire vidéo (VRAM).</p>
+<p>| Composant Matériel | Rôle dans le Setup | Impact sur l&rsquo;Inférence |
+|&mdash;|&mdash;|&mdash;|&gt;
+| <strong>RTX 5060 Ti (16GB)</strong> | Traitement principal des couches chaudes | Détermine la vitesse maximale de décodage |
+| <strong>RTX 3070 (8GB)</strong> | Support secondaire (retirée par la suite) | Introduisait une latence de transfert |
+| <strong>Ryzen 9 3900X &amp; RAM</strong> | Stockage des poids non logés sur le GPU | Goulot d&rsquo;étranglement potentiel pour le pré-remplissage |</p>
+<p>Le passage d&rsquo;un profil de quantification standard (<code>Q4_K_M</code>) à un format plus optimisé (<code>UD-IQ2_XS</code>) a permis d&rsquo;alléger drastiquement la charge mémoire sans sacrifier la pertinence sémantique des réponses générées.</p>
+<h2 id="4-code-snippets--examples">4. Code Snippets &amp; Examples</h2>
+<p>Pour configurer et lancer efficacement votre serveur d&rsquo;inférence optimisé avec <code>llama.cpp</code> en ciblant les bons paramètres de threads et de déchargement GPU (offload), voici un exemple de commande type :</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>./llama-server <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>  -m ./models/qwen-3.8-flash-next-ud-iq2_xs.gguf <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>  -c <span style="color:#ae81ff">4096</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>  -ngl <span style="color:#ae81ff">48</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>  --threads <span style="color:#ae81ff">12</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>  --mlock
+</span></span></code></pre></div><ul>
+<li><strong><code>-ngl 48</code></strong> : Permet de décharger l&rsquo;intégralité des couches du modèle sur la VRAM de la carte graphique principale.</li>
+<li><strong><code>--mlock</code></strong> : Empêche le système d&rsquo;exploitation de swapper la mémoire RAM vers le fichier d&rsquo;échange (swap), garantissant une latence minimale.</li>
+</ul>
+<h2 id="5-key-quotes--speaker-insights">5. Key Quotes &amp; Speaker Insights</h2>
+<blockquote>
+<p>&ldquo;En trois mois de galères, d&rsquo;erreurs et de bonnes surprises, j&rsquo;ai compris que le véritable frein ne venait pas de la puissance brute de la carte graphique, mais de la manière dont les couches du modèle communiquent avec la mémoire.&rdquo;
+— <strong>Nathan Inline</strong></p>
+</blockquote>
+<p>L&rsquo;approche itérative démontre qu&rsquo;une configuration logicielle finement ajustée surpasse largement l&rsquo;achat compulsif de matériel supplémentaire.</p>
+<h2 id="6-conclusion--related-resources">6. Conclusion &amp; Related Resources</h2>
+<p>L&rsquo;optimisation de modèles massifs en local n&rsquo;est plus l&rsquo;apanage des data centers équipés de clusters hors de prix. Avec de bonnes pratiques de quantification, des moteurs d&rsquo;exécution performants et une analyse rigoureuse des goulots d&rsquo;étranglement, il est tout à fait possible d&rsquo;obtenir des performances de production sur un simple PC de joueur.</p>
+<h3 id="ressources-utiles-">Ressources utiles :</h3>
+<ul>
+<li><a href="https://github.com/ggerganov/llama.cpp">Dépôt officiel llama.cpp</a></li>
+<li>Documentation sur les formats de quantification GGUF</li>
+<li>Communautés de partage de configurations d&rsquo;IA locales</li>
+</ul>
+<h2 id="transcription-complète-de-la-vidéo">Transcription complète de la vidéo</h2>
+<p>Title: My local AI is 11x faster (same PC)</p>
+<p>URL Source: <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">https://www.youtube.com/watch?v=VFC16Tb3lwU</a></p>
+<p>Warning: Target URL returned error 401: Unauthorized</p>
+<p>Markdown Content:
+Back <a href="https://www.youtube.com/" title="Meet the advent calendar unboxing community"><img src="https://www.gstatic.com/youtube/img/promos/7dbb410b1af223a6b7dbe2684ed48da6dd72ce4087659cfaa73e1fbd396293ea_122x56.webp" alt="Image 1: Meet the advent calendar unboxing community"></a></p>
+<p>Skip navigation</p>
+<p>Search</p>
+<p>Search with your voice</p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"></a></p>
+<p><a href="https://accounts.google.com/ServiceLogin?service=youtube&amp;uilel=3&amp;passive=true&amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DVFC16Tb3lwU&amp;hl=en&amp;ec=65620">Sign in</a></p>
+<p><a href="https://www.youtube.com/" title="Meet the advent calendar unboxing community"><img src="https://www.gstatic.com/youtube/img/promos/7dbb410b1af223a6b7dbe2684ed48da6dd72ce4087659cfaa73e1fbd396293ea_122x56.webp" alt="Image 2: Meet the advent calendar unboxing community"></a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"></a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"></a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">Video 2</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"></a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"></a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">My local AI is 11x faster (same PC)</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"></a></p>
+<p>Tap to unmute</p>
+<p>2x</p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 3"></a></p>
+<h2 id="my-local-ai-is-11x-faster-same-pc">My local AI is 11x faster (same PC)</h2>
+<p>Nathan Inline 34,504 views 2w ago</p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"></a></p>
+<p>Copy link</p>
+<p>Info</p>
+<p>Shopping</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 4"></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 5"></a></p>
+<p>If playback doesn&rsquo;t begin shortly, try restarting your device.</p>
+<p>•</p>
+<p>You&rsquo;re signed out</p>
+<p>Videos you watch may be added to the TV&rsquo;s watch history and influence TV recommendations. To avoid this, cancel and sign in to YouTube on your computer.</p>
+<p>Cancel Confirm</p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"></a></p>
+<p>Share</p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU" title="Share link"></a>- [x] Include playlist</p>
+<p>An error occurred while retrieving sharing information. Please try again later.</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 6"></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=0s">0:00</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"></a><a href="https://www.youtube.com/watch?v=AiytemqB_F0"></a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=0s">0:00</a> / <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=0s">0:00</a></p>
+<p>Live</p>
+<p>•Watch full video</p>
+<p>•</p>
+<p>Le rêve</p>
+<p>•</p>
+<p><a href="https://www.youtube.com/watch?v=bItXp5CWpjs">35:30 //. 132 Running an AI locally: tools, models and hardware configuration Double Slash //29K • 6mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=Y38vHYbsdEQ">30:31 Ce que manigancent les géants de l&rsquo;IA vous coûtera CHER (les assistants pesonnels)Kang et ses PC 53K • 1mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=f9uAG3AQGWM">26:34 How to Build RAG From Scratch in 50 Lines of Python - Full Tutorial Tech With Tim 104K • 4w ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=S80kWlxtYYw">26:52 Generating CRAZY returns thanks to AI?Hasheur 164K • 1mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=ALFExNTmANo">16:00 RISC-V, the new chip war Les Echos 467K • 2w ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=AiytemqB_F0">39:00 On ne paie plus les développeurs pour écrire du code ? (même le code critique)Underscore_ 1.5M • 2mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=A4N_5ykH1tU">28:54 We Got NEURAL NETWORKS All Wrong (Here’s Why)Christophe Pauly 140K • 10mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=He8tUwLzLnU">30:14 MCP Servers Explained &amp; Built Tech With Tim 146K • 2mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=D8ntavOKDss">19:47 Which GRAPHICS CARD to choose in November 2026? (1080p, 1440p &amp; 4K)Yada 2.0 105K • 2w ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=bzs0wFP_6ck">45:07 Can Open Source AI Kill ChatGPT? (Mistral AI Interview)Underscore_ 850K • 1y ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=2BpCk4d2Cc0">37:44 Prompt Engineering Full Course Tech With Tim 453K • 8mo ago Live Playlist ()Mix (50+)</a><a href="https://www.youtube.com/watch?v=Dgq6k0T_iiY">16:31 QWEN 3.8 FLASH NEXT: The best settings Nathan Inline 13K • 2mo ago Live Playlist ()Mix (50+)</a></p>
+<p>Sign in to confirm you’re not a bot</p>
+<p>This helps protect our community</p>
+<p><a href="https://accounts.google.com/ServiceLogin?service=youtube&amp;uilel=3&amp;passive=true&amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253DVFC16Tb3lwU&amp;hl=en">Sign in</a><a href="https://support.google.com/youtube/answer/3037019#zippy=%2Ccheck-that-youre-signed-into-youtube">Learn more</a></p>
+<h1 id="my-local-ai-is-11x-faster-same-pc-1">My local AI is 11x faster (same PC)</h1>
+<p>Auto-dubbed</p>
+<p><a href="https://www.youtube.com/@nathaninline"><img src="https://yt3.ggpht.com/8frh8D830vNPPZ2LGbcoRLLSyM1giV0U30Zh94sDsWNow7CDSXbf9At2L4hjjmunmydoLNNxvA=s48-c-k-c0x00ffffff-no-rj" alt="Image 7: Nathan Inline"></a></p>
+<p><a href="https://www.youtube.com/@nathaninline">Nathan Inline</a></p>
+<p>Nathan Inline</p>
+<p>4.78K subscribers</p>
+<p>Join</p>
+<p>Subscribe</p>
+<p>Subscribed</p>
+<p>518</p>
+<p>Download</p>
+<p>34K views 2w ago<a href="https://www.youtube.com/hashtag/llamacpp">#llamacpp</a><a href="https://www.youtube.com/hashtag/moe">#MoE</a><a href="https://www.youtube.com/hashtag/qwen">#Qwen</a></p>
+<p>34,504 views • Nov 14, 2026 • #llamacpp #MoE #Qwen</p>
+<p>In this video, I&rsquo;ll tell you how I ran Qwen 3.8 Flash Next, a model with 177 billion parameters, on my small 16GB graphics card. At first, it responded at 7 tokens per second. Now, it runs at 83 tokens per second in decode and 2,200 in prefill. Same model, same…more</p>
+<p>more</p>
+<p>How this was made</p>
+<p>Auto-dubbed</p>
+<p>Audio tracks for some languages were automatically generated. <a href="https://support.google.com/youtube/answer/15569972?hl=en">Learn more</a></p>
+<h2 id="chapters">Chapters</h2>
+<p>View all</p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 8"> ### Le rêve ### Le rêve 0:00</a></p>
+<h3 id="le-rêve"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">Le rêve</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=0s">0:00</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 9"> ### Ma machine ### Ma machine 0:29</a></p>
+<h3 id="ma-machine"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s">Ma machine</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s">0:29</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 10"> ### Le gros problème ### Le gros problème 0:52</a></p>
+<h3 id="le-gros-problème"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s">Le gros problème</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s">0:52</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 11"> ### Premiers pas avec llama.cpp ### Premiers pas avec llama.cpp 1:17</a></p>
+<h3 id="premiers-pas-avec-llamacpp"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s">Premiers pas avec llama.cpp</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s">1:17</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=100s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 12"> ### Première bonne nouvelle ### Première bonne nouvelle 1:40</a></p>
+<h3 id="première-bonne-nouvelle"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=100s">Première bonne nouvelle</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=100s">1:40</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=121s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 13"> ### Le piège du Q4_K_M ### Le piège du Q4_K_M 2:01</a></p>
+<h3 id="le-piège-du-q4_k_m"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=121s">Le piège du Q4_K_M</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=121s">2:01</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=146s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 14"> ### Changer de moteur (MTP) ### Changer de moteur (MTP) 2:26</a></p>
+<h3 id="changer-de-moteur-mtp"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=146s">Changer de moteur (MTP)</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=146s">2:26</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=171s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 15"> ### La grosse peur ### La grosse peur 2:51</a></p>
+<h3 id="la-grosse-peur"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=171s">La grosse peur</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=171s">2:51</a></p>
+<p>Transcript</p>
+<p>Follow along using the transcript.</p>
+<p>Show transcript</p>
+<p><a href="https://www.youtube.com/@nathaninline"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 16"> ### Nathan Inline 4.78K subscribers</a></p>
+<p><a href="https://www.youtube.com/channel/UC3CLYEIx3LNyMRe20fbrLIg/videos">Videos</a><a href="https://www.youtube.com/channel/UC3CLYEIx3LNyMRe20fbrLIg/about">About</a></p>
+<h2 id="video-details">Video details</h2>
+<p>Date</p>
+<p>Nov 14, 2026</p>
+<p>Views</p>
+<p>34,504</p>
+<p>Likes</p>
+<p>518</p>
+<p>Show less</p>
+<p><a href="https://www.youtube.com/hashtag/llamacpp"></a><a href="https://www.youtube.com/hashtag/llamacpp">#llamacpp</a><a href="https://www.youtube.com/hashtag/moe">#MoE</a><a href="https://www.youtube.com/hashtag/qwen">#Qwen</a></p>
+<h1 id="my-local-ai-is-11x-faster-same-pc-2">My local AI is 11x faster (same PC)</h1>
+<p>Auto-dubbed</p>
+<p>34,504 views 34K views</p>
+<p>Nov 14, 2026</p>
+<p>518</p>
+<p>Download</p>
+<h2 id="105-comments">105 Comments</h2>
+<p>Sort comments</p>
+<p>Sort by</p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">Top Show featured comments</a><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">Newest Show recent comments, including potential spam</a></p>
+<p><img src="https://yt3.ggpht.com/a/default-user=s48-c-k-c0x00ffffff-no-rj" alt="Image 17: Default profile photo"></p>
+<p>Add a comment&hellip;</p>
+<p><img src="https://yt3.ggpht.com/UtUkWusHmW3ydjVfjuEdDY3XjPYL-QShmkZJ4kLvvE3qBEuRZ0k-oZa6MaDrhkASUKWPZJyM8Mw=s88-c-k-c0x00ffffff-no-rj" alt="Image 18"></p>
+<h3 id="pfffiou"><a href="https://www.youtube.com/@pfffiou">@pfffiou</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgyWcBdQMf4gwaLTlRd4AaABAg">2 weeks ago</a></p>
+<p>Merci de partager tes recherches, c&rsquo;est non seulement très sympa mais aussi très utile pour (essayer de) comprendre</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>4</p>
+<p>Dislike</p>
+<p><img src="https://yt3.ggpht.com/8frh8D830vNPPZ2LGbcoRLLSyM1giV0U30Zh94sDsWNow7CDSXbf9At2L4hjjmunmydoLNNxvA=s88-c-k-c0x00ffffff-no-rj" alt="Image 19"></p>
+<p>❤ by @nathaninline</p>
+<p>Reply</p>
+<p><img src="https://yt3.ggpht.com/ytc/AIdro_nuiXdUblM2kHfKF9ewBzzXXdI-WqUFsIG82fGs2ak=s88-c-k-c0x00ffffff-no-rj" alt="Image 20"></p>
+<h3 id="yannlerner1294"><a href="https://www.youtube.com/@yannlerner1294">@yannlerner1294</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgzZx6NHpjXS4tr0CM94AaABAg">12 days ago</a></p>
+<p>merci pour tes vidéos ça m&rsquo;a permis de construire mon propre strata et d&rsquo;y mettre les deux derniers modèles que tu as utilisé. après avoir galéré avec ollama et claude code, je suis maintenant avec ce modèle que tu utilies et claude cowork/code. c&rsquo;est comme si j&rsquo;étais passé d&rsquo;une twingo à une porsche muahahaha</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>1</p>
+<p>Dislike</p>
+<p><img src="https://yt3.ggpht.com/8frh8D830vNPPZ2LGbcoRLLSyM1giV0U30Zh94sDsWNow7CDSXbf9At2L4hjjmunmydoLNNxvA=s88-c-k-c0x00ffffff-no-rj" alt="Image 21"></p>
+<p>❤ by @nathaninline</p>
+<p>Reply</p>
+<p><img src="https://yt3.ggpht.com/4266SLCl365EX6FgXqAiaUyVVrbqU3vx3qd-wAcD3vjDz09u7V5i1zNUIJ9Wygbx3kMYqENj=s88-c-k-c0x00ffffff-no-rj" alt="Image 22"></p>
+<h3 id="aurus-pocus"><a href="https://www.youtube.com/@Aurus-pocus">@Aurus-pocus</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=Ugzgy-9OTYf5CscUr3p4AaABAg">2 weeks ago</a></p>
+<p>Allez hop, un p’tit boost pour cette vidéo ! J’aime bien ce nouveau format, plus pédagogique et facile à comprendre, bravo !</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>1</p>
+<p>Dislike</p>
+<p><img src="https://yt3.ggpht.com/8frh8D830vNPPZ2LGbcoRLLSyM1giV0U30Zh94sDsWNow7CDSXbf9At2L4hjjmunmydoLNNxvA=s88-c-k-c0x00ffffff-no-rj" alt="Image 23"></p>
+<p>❤ by @nathaninline</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 24"></p>
+<p>·</p>
+<p>1 reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 25"></p>
+<p>·</p>
+<p>Hide replies</p>
+<p><img src="https://yt3.ggpht.com/8frh8D830vNPPZ2LGbcoRLLSyM1giV0U30Zh94sDsWNow7CDSXbf9At2L4hjjmunmydoLNNxvA=s48-c-k-c0x00ffffff-no-rj" alt="Image 26: Nathan Inline"></p>
+<p>·</p>
+<p>1 reply</p>
+<p><img src="https://yt3.ggpht.com/Su3XkCB8SsMv_0cBq7YtJcJvXM1BqvnsV_P_j__KPsrEQspzt2iLO-3n2P2P4hDGR9s0X4UA=s88-c-k-c0x00ffffff-no-rj" alt="Image 27"></p>
+<h3 id="origamisonor"><a href="https://www.youtube.com/@OrigamiSonor">@OrigamiSonor</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=Ugw4VceHV3alHqhghRp4AaABAg">7 days ago</a></p>
+<p>Merci pour toutes les infos, très beau boulot <img src="https://www.youtube.com/s/gaming/emoji/7ff574f2/emoji_u1f60d.png" alt="Image 28: 😍"></p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://yt3.ggpht.com/ytc/AIdro_kXU1Xv4OYOu7deLcZHI6kKf3o91kpQLL-CfwjhqJVLoPaPmGybqUpU5CCFvbFBw46cpw=s88-c-k-c0x00ffffff-no-rj" alt="Image 29"></p>
+<h3 id="yohanb-h9d"><a href="https://www.youtube.com/@YohanB-h9d">@YohanB-h9d</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgxRaAzX-Iex6whZUyl4AaABAg">2 weeks ago</a></p>
+<p>Bravo pour tes vidéos et tes optimisations inspirantes :)</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p><img src="https://yt3.ggpht.com/8frh8D830vNPPZ2LGbcoRLLSyM1giV0U30Zh94sDsWNow7CDSXbf9At2L4hjjmunmydoLNNxvA=s88-c-k-c0x00ffffff-no-rj" alt="Image 30"></p>
+<p>❤ by @nathaninline</p>
+<p>Reply</p>
+<p><img src="https://yt3.ggpht.com/ytc/AIdro_nuhFE0_QjUd1HiEwGyPYHaICq3hKAMpceOwkbPScQWDw=s88-c-k-c0x00ffffff-no-rj" alt="Image 31"></p>
+<h3 id="macfly669"><a href="https://www.youtube.com/@MacFly669">@MacFly669</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgzGCgNo0Yeb5xM-j9B4AaABAg&amp;pp=0gcJCUsANpG00pGi">2 weeks ago</a></p>
+<p>Bon boulot !</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p><img src="https://yt3.ggpht.com/8frh8D830vNPPZ2LGbcoRLLSyM1giV0U30Zh94sDsWNow7CDSXbf9At2L4hjjmunmydoLNNxvA=s88-c-k-c0x00ffffff-no-rj" alt="Image 32"></p>
+<p>❤ by @nathaninline</p>
+<p>Reply</p>
+<p><img src="https://yt3.ggpht.com/ytc/AIdro_n5cuspyHpGvpBpDB1Tc2YDPEliiFHl5LGTqn01yyg=s88-c-k-c0x00ffffff-no-rj" alt="Image 33"></p>
+<h3 id="mrdjangofreeman5560"><a href="https://www.youtube.com/@mrdjangofreeman5560">@mrdjangofreeman5560</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgyNOFfyFosURQZYuwl4AaABAg">10 days ago</a></p>
+<p>Merci, super intéressant <img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 34: 😊"></p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 35"></p>
+<h3 id="worldfolkmusics"><a href="https://www.youtube.com/@WorldFolkMusics">@WorldFolkMusics</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgxoOR9wuh_ohrg1chd4AaABAg">2 weeks ago</a></p>
+<p>Bien expliqué merci</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 36"></p>
+<p>❤ by @nathaninline</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 37"></p>
+<h3 id="rentierriche2873"><a href="https://www.youtube.com/@rentierriche2873">@rentierriche2873</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgzYWPdBJ4-8sGdzZqB4AaABAg">12 days ago</a></p>
+<p>Hâte de voir le Qwen 4 flash next quand il va sortir <img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 38: 👀"></p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 39"></p>
+<p>❤ by @nathaninline</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 40"></p>
+<h3 id="goldbacked"><a href="https://www.youtube.com/@GoldBacked">@GoldBacked</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgwRmnIur_Fb4dYvMhN4AaABAg">2 weeks ago</a></p>
+<p>Tout ça sans citer Strata une seule fois, c&rsquo;est fort !</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>5</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 41"></p>
+<p>·</p>
+<p>5 replies</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 42"></p>
+<p>·</p>
+<p>Hide replies</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 43"></p>
+<p>·</p>
+<p>5 replies</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 44"></p>
+<h3 id="jean_dupont"><a href="https://www.youtube.com/@jean_dupont">@jean_dupont</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgzRWMlmgYAt3mzaxpF4AaABAg">2 weeks ago</a></p>
+<p>Essaie lfm3 ce qui est dingue avec LFM3, c&rsquo;est qu&rsquo;il rivalise avec des modèles 5 fois plus gros (comme Qwen 3.5 9B) en ne demandant qu'1 Go de RAM ! Il tourne 100 % hors-ligne sur un simple smartphone ou PC à plus de 40 tokens/sec.</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>1</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 45"></p>
+<h3 id="arnaudhocquelet5479"><a href="https://www.youtube.com/@arnaudhocquelet5479">@arnaudhocquelet5479</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgziTAe-BuVNsIWLe3h4AaABAg">2 weeks ago</a></p>
+<p>hop c&rsquo;est parti pour le test</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 46"></p>
+<p>❤ by @nathaninline</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 47"></p>
+<p>·</p>
+<p>1 reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 48"></p>
+<p>·</p>
+<p>Hide replies</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 49"></p>
+<p>·</p>
+<p>1 reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 50"></p>
+<h3 id="franckgilbertsapin225"><a href="https://www.youtube.com/@franckgilbertsapin225">@franckgilbertsapin225</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgwVd2g1vM1LSLPqqQV4AaABAg">13 days ago</a></p>
+<p>Merci</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>1</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 51"></p>
+<h3 id="fedullojulien"><a href="https://www.youtube.com/@fedullojulien">@fedullojulien</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=Ugz0DrkjzBHSZDoRYGt4AaABAg">10 days ago</a></p>
+<p>Juste un message pour te remercier , grâce à basalt je fait tourner qwen 3.8 flash next qui vient remplacer 3.8 27b. Entre 80 et 120t/s et prefill à 1200 t/s sur 2 rtx 5060ti + 64g de ram. Merci <img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 52: 🙏"></p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 53"></p>
+<p>❤ by @nathaninline</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 54"></p>
+<h3 id="pulp2560"><a href="https://www.youtube.com/@pulp2560">@pulp2560</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgxFemA_1oe_CWmGhZ94AaABAg">12 days ago (edited)</a></p>
+<p>Faut pas trop se prendre la tête, tu installes opencode tu prends deepseek 4.1 flash et tu lui demandes. Installe moi strata avec mon Gwen 3.8 flash next, tu donnes les chemins et tu lui demandes d&rsquo;optimiser la configuration Et de compiler pour ton proc et ton gpu (installera msys2 et/ou msvs cli) Il merde rarement. Suis à 35-40 tokens sur une 1080ti Pour tes 2 cartes essaye poly strata</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>1</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 55"></p>
+<h3 id="nico_hakko"><a href="https://www.youtube.com/@nico_hakko">@nico_hakko</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=Ugwi5KDjlcRNTzGTRvp4AaABAg">2 weeks ago</a></p>
+<p>Si tu es joueur, tu peux maintenant essayer de faire tourner DeepSeek V4.1 Flash sur ta configuration <img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 56: 😅"></p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>1</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 57"></p>
+<h3 id="user-mo4ul5td2p"><a href="https://www.youtube.com/@user-mo4ul5td2p">@user-mo4ul5td2p</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgwUE0mjaR3G9cRFO7Z4AaABAg">7 days ago</a></p>
+<p>sympa ce petit résumé ça serai encore mieux avec plus de détails techniques pour reproduire mais c&rsquo;est inspirant le souci de l ia y a tellement de truc existant et nouveau que c&rsquo;est dur de choisir et de si tenir&hellip; je voudrai aussi passer sur un vibecoding local pour des projet de prog dédié jeu vidéo et programmation orientée hardware ( microcontrôleur) pour le moment j utilise sol 6.1 mais j&rsquo;aimerai bien me passer de l abonnement</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 58"></p>
+<h3 id="francoislecoguiec"><a href="https://www.youtube.com/@FrancoisLeCoguiec">@FrancoisLeCoguiec</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgxGDkDR6kbPGmtk_pp4AaABAg">2 weeks ago</a></p>
+<p>Bonjour! Est ce que tu pourrais faire une vidéo expliquant comment tu organises et comment tu gères des duels ? Est-ce automatique? Quelles suites de tests utilises-tu ? A part tes vidéos&hellip; (merci, mais trop rares !) as tu un blog ou une communauté Discord ou un truc comme cela ? Merci encore !</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>1</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 59"></p>
+<h3 id="rachidcapcom906"><a href="https://www.youtube.com/@rachidcapcom906">@rachidcapcom906</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=UgwPCkt9U-Bhzg8zYrV4AaABAg">2 weeks ago</a></p>
+<p>Salut, Super performance de ta part ! Merci pour le partage Ça fonctionnerait sur de la mémoire unifiée AMD sur Windows ?</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 60"></p>
+<h3 id="boboncle-bx8my"><a href="https://www.youtube.com/@BOBOncle-bx8my">@BOBOncle-bx8my</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;lc=Ugzh7huHd32k2eBgWzt4AaABAg">4 days ago</a></p>
+<p>Slt et merci pour tes tips. Est-ce tu peux faire une vidéo sur le monitoring de ton inference t&rsquo;arrive à voir la couche qui était plus lente par exemple ?</p>
+<p>Show less Read more</p>
+<p>Like</p>
+<p>Dislike</p>
+<p>Reply</p>
+<h2 id="comments-105">Comments 105</h2>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">Top Show featured comments</a><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">Newest Show recent comments, including potential spam</a></p>
+<h2 id="in-this-video">In this video</h2>
+<p>Chapters</p>
+<p>Transcript</p>
+<h2 id="chapters-1">Chapters</h2>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 61"> ### Le rêve ### Le rêve 0:00</a></p>
+<h3 id="le-rêve-1"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">Le rêve</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=0s">0:00</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 62"> ### Ma machine ### Ma machine 0:29</a></p>
+<h3 id="ma-machine-1"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s">Ma machine</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s">0:29</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 63"> ### Le gros problème ### Le gros problème 0:52</a></p>
+<h3 id="le-gros-problème-1"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s">Le gros problème</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s">0:52</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s&amp;pp=0gcJCTQDDuyUWbzu"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 64"> ### Premiers pas avec llama.cpp ### Premiers pas avec llama.cpp 1:17</a></p>
+<h3 id="premiers-pas-avec-llamacpp-1"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s&amp;pp=0gcJCTQDDuyUWbzu">Premiers pas avec llama.cpp</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s">1:17</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=100s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 65"> ### Première bonne nouvelle ### Première bonne nouvelle 1:40</a></p>
+<h3 id="première-bonne-nouvelle-1"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=100s">Première bonne nouvelle</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=100s">1:40</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=121s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 66"> ### Le piège du Q4_K_M ### Le piège du Q4_K_M 2:01</a></p>
+<h3 id="le-piège-du-q4_k_m-1"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=121s">Le piège du Q4_K_M</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=121s">2:01</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=146s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 67"> ### Changer de moteur (MTP) ### Changer de moteur (MTP) 2:26</a></p>
+<h3 id="changer-de-moteur-mtp-1"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=146s">Changer de moteur (MTP)</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=146s">2:26</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=171s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 68"> ### La grosse peur ### La grosse peur 2:51</a></p>
+<h3 id="la-grosse-peur-1"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=171s">La grosse peur</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=171s">2:51</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=193s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 69"> ### Tout réécrire ### Tout réécrire 3:13</a></p>
+<h3 id="tout-réécrire"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=193s">Tout réécrire</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=193s">3:13</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=209s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 70"> ### La grosse déception (Basalt) ### La grosse déception (Basalt) 3:29</a></p>
+<h3 id="la-grosse-déception-basalt"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=209s">La grosse déception (Basalt)</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=209s">3:29</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=235s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 71"> ### Le mystère des 63 tokens par seconde ### Le mystère des 63 tokens par seconde 3:55</a></p>
+<h3 id="le-mystère-des-63-tokens-par-seconde"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=235s">Le mystère des 63 tokens par seconde</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=235s">3:55</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=257s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 72"> ### Le bon quant (UD-IQ2_XS) ### Le bon quant (UD-IQ2_XS) 4:17</a></p>
+<h3 id="le-bon-quant-ud-iq2_xs"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=257s">Le bon quant (UD-IQ2_XS)</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=257s">4:17</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=285s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 73"> ### Le chemin parcouru ### Le chemin parcouru 4:45</a></p>
+<h3 id="le-chemin-parcouru"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=285s">Le chemin parcouru</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=285s">4:45</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=295s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 74"> ### La carte de trop (RTX 3070) ### La carte de trop (RTX 3070) 4:55</a></p>
+<h3 id="la-carte-de-trop-rtx-3070"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=295s">La carte de trop (RTX 3070)</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=295s">4:55</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=318s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 75"> ### Et s&rsquo;il y avait mieux ? (Swift, Edge0) ### Et s&rsquo;il y avait mieux ? (Swift, Edge0) 5:18</a></p>
+<h3 id="et-sil-y-avait-mieux--swift-edge0"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=318s">Et s&rsquo;il y avait mieux ? (Swift, Edge0)</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=318s">5:18</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=340s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 76"> ### Le concurrent (Tinfield-1) ### Le concurrent (Tinfield-1) 5:40</a></p>
+<h3 id="le-concurrent-tinfield-1"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=340s">Le concurrent (Tinfield-1)</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=340s">5:40</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=356s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 77"> ### Le duel ### Le duel 5:56</a></p>
+<h3 id="le-duel"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=356s">Le duel</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=356s">5:56</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=397s&amp;pp=0gcJCTQDDuyUWbzu"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 78"> ### Ce que j&rsquo;ai appris ### Ce que j&rsquo;ai appris 6:37</a></p>
+<h3 id="ce-que-jai-appris"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=397s&amp;pp=0gcJCTQDDuyUWbzu">Ce que j&rsquo;ai appris</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=397s">6:37</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=417s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 79"> ### La fin ### La fin 6:57</a></p>
+<h3 id="la-fin"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=417s">La fin</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=417s">6:57</a></p>
+<p>Sync to video time</p>
+<h2 id="my-local-ai-is-11x-faster-same-pc-3">My local AI is 11x faster (same PC)</h2>
+<p><a href="https://www.youtube.com/@nathaninline"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 80: Nathan Inline"></a></p>
+<p>Nathan Inline</p>
+<p>Nathan Inline</p>
+<p>518 Likes</p>
+<p>34K Views</p>
+<p>Nov 14 2026</p>
+<p>In this video, I&rsquo;ll tell you how I ran Qwen 3.8 Flash Next, a model with 177 billion parameters, on my small 16GB graphics card. At first, it responded at 7 tokens per second. Now, it runs at 83 tokens per second in decode and 2,200 in prefill. Same model, same machine, 11 times faster. In between, there were three months of struggles, errors, and pleasant surprises: a server crash, an engine written in a single day, 10GB of RAM wasted for nothing, one of the 48 layers slowing everything down, and a second graphics card that ultimately proved useless. My system:</p>
+<ul>
+<li>RTX 5060 Ti 16GB</li>
+<li>RTX 3070 8GB</li>
+<li>Ryzen 9 3900X</li>
+<li>46GB DDR4 RAM</li>
+</ul>
+<p>What I&rsquo;ve learned: 1. The limiting factor isn&rsquo;t the graphics card, it&rsquo;s the RAM. 2. The engine matters more than the hardware. 3. A well-designed quant beats a larger quant. 4. A second, slower card can waste time. 5. Appearances can be deceiving: before changing models, you need to measure. Chapters: <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">0:00</a> The Dream <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s">0:29</a> My Machine <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s">0:52</a> The Big Problem <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s">1:17</a> First Steps with llama.cpp <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=100s">1:40</a> First Good News <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=121s">2:01</a> The Q4_K_M Trap <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=146s">2:26</a> Changing Engines (MTP) <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=171s&amp;pp=0gcJCWMAwfN6Pr3D">2:51</a> The Big Scare <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=193s">3:13</a> Rewriting Everything <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=209s">3:29</a> The Big Disappointment (Basalt) <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=235s">3:55</a> The Mystery of 63 Tokens Per Second <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=257s">4:17</a> The Right Quant (UD-IQ2_XS) <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=285s">4:45</a> The Journey So Far <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=295s">4:55</a> The Card Too Much (RTX 3070) <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=318s&amp;pp=0gcJCWMAwfN6Pr3D">5:18</a> What If There Was Something Better? (Swift, Edge0) <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=340s">5:40</a> The Competitor (Tinfield-1) <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=356s&amp;pp=0gcJCWMAwfN6Pr3D">5:56</a> The Duel <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=397s">6:37</a> What I Learned <a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=417s">6:57</a> The End What model do you run at home, and at what speed? Let me know in the comments. <a href="https://www.youtube.com/hashtag/ia">#IA</a><a href="https://www.youtube.com/hashtag/llm">#LLM</a><a href="https://www.youtube.com/hashtag/qwen">#Qwen</a><a href="https://www.youtube.com/hashtag/ialocale">#IALocale</a><a href="https://www.youtube.com/hashtag/llamacpp">#llamacpp</a><a href="https://www.youtube.com/hashtag/moe">#MoE</a><a href="https://www.youtube.com/hashtag/rtx5060ti">#RTX5060Ti</a>…&hellip;more</p>
+<p>&hellip;more Show less</p>
+<p>How this was made</p>
+<p>Auto-dubbed</p>
+<p>Audio tracks for some languages were automatically generated. <a href="https://support.google.com/youtube/answer/15569972?hl=en">Learn more</a></p>
+<h2 id="chapters-2">Chapters</h2>
+<p>View all</p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 81"> ### Le rêve ### Le rêve 0:00</a></p>
+<h3 id="le-rêve-2"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU">Le rêve</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=0s">0:00</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 82"> ### Ma machine ### Ma machine 0:29</a></p>
+<h3 id="ma-machine-2"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s">Ma machine</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=29s">0:29</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 83"> ### Le gros problème ### Le gros problème 0:52</a></p>
+<h3 id="le-gros-problème-2"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s">Le gros problème</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=52s">0:52</a></p>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 84"> ### Premiers pas avec llama.cpp ### Premiers pas avec llama.cpp 1:17</a></p>
+<h3 id="premiers-pas-avec-llamacpp-2"><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s">Premiers pas avec llama.cpp</a></h3>
+<p><a href="https://www.youtube.com/watch?v=VFC16Tb3lwU&amp;t=77s">1:17</a></p>
+<p>Transcript</p>
+<p>Follow along using the transcript.</p>
+<p>Show transcript</p>
+<p><a href="https://www.youtube.com/@nathaninline"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 85"> ### Nathan Inline 4.78K subscribers</a></p>
+<p><a href="https://www.youtube.com/channel/UC3CLYEIx3LNyMRe20fbrLIg/videos">Videos</a><a href="https://www.youtube.com/channel/UC3CLYEIx3LNyMRe20fbrLIg/about">About</a></p>
+<h2 id="video-details-1">Video details</h2>
+<p>Date</p>
+<p>Nov 14, 2026</p>
+<p>Views</p>
+<p>34,504</p>
+<p>Likes</p>
+<p>518</p>
+<h2 id="transcript">Transcript</h2>
+<p>NaN / NaN</p>
+<p><a href="https://www.youtube.com/watch?v=bItXp5CWpjs&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://i.ytimg.com/vi/bItXp5CWpjs/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLBUOcUyyB2zMj25Rwvh6ID7zQYt5A" alt="Image 86"> 35:30</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 87"></p>
+<h3 id="-132-running-an-ai-locally-tools-models-and-hardware-configuration"><a href="https://www.youtube.com/watch?v=bItXp5CWpjs&amp;pp=ugUHEgVlbi1VUw%3D%3D">//. 132 Running an AI locally: tools, models and hardware configuration</a></h3>
+<p>Double Slash //</p>
+<p>29K 6mo ago</p>
+<p>Auto-dubbed</p>
+<p><a href="https://www.youtube.com/watch?v=Y38vHYbsdEQ"><img src="https://i.ytimg.com/vi/Y38vHYbsdEQ/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCg6QLD63z6fMOSsQEhSWB3bOEdAg" alt="Image 88"> 30:31</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 89"></p>
+<h3 id="ce-que-manigancent-les-géants-de-lia-vous-coûtera-cher-les-assistants-pesonnels"><a href="https://www.youtube.com/watch?v=Y38vHYbsdEQ">Ce que manigancent les géants de l&rsquo;IA vous coûtera CHER (les assistants pesonnels)</a></h3>
+<p>Kang et ses PC</p>
+<p>53K 1mo ago</p>
+<p><a href="https://www.youtube.com/watch?v=f9uAG3AQGWM"><img src="https://i.ytimg.com/vi/f9uAG3AQGWM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLA2Zirm9K_kOYrlKi0aBR1VuSEAxQ" alt="Image 90"> 26:34</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 91"></p>
+<h3 id="how-to-build-rag-from-scratch-in-50-lines-of-python---full-tutorial"><a href="https://www.youtube.com/watch?v=f9uAG3AQGWM">How to Build RAG From Scratch in 50 Lines of Python - Full Tutorial</a></h3>
+<p>Tech With Tim</p>
+<p>104K 4w ago</p>
+<p><a href="https://www.youtube.com/watch?v=S80kWlxtYYw&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://i.ytimg.com/vi/S80kWlxtYYw/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLC2g7YGIwILC-NsjprxS_vtjUlYEw" alt="Image 92"> 26:52</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 93"></p>
+<h3 id="generating-crazy-returns-thanks-to-ai"><a href="https://www.youtube.com/watch?v=S80kWlxtYYw&amp;pp=ugUHEgVlbi1VUw%3D%3D">Generating CRAZY returns thanks to AI?</a></h3>
+<p>Hasheur</p>
+<p>164K 1mo ago</p>
+<p>Auto-dubbed</p>
+<p><a href="https://www.youtube.com/watch?v=ALFExNTmANo&amp;pp=ugUHEgVlbi1VU9IHCQk3CAGHKiGM7w%3D%3D"><img src="https://i.ytimg.com/vi/ALFExNTmANo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLDq6kpCv8BW6LM4PcjVgHzhMoFhOQ" alt="Image 94"> 16:00</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 95"></p>
+<h3 id="risc-v-the-new-chip-war"><a href="https://www.youtube.com/watch?v=ALFExNTmANo&amp;pp=ugUHEgVlbi1VU9IHCQk3CAGHKiGM7w%3D%3D">RISC-V, the new chip war</a></h3>
+<p>Les Echos</p>
+<p>467K 2w ago</p>
+<p>Auto-dubbed</p>
+<p><a href="https://www.youtube.com/watch?v=AiytemqB_F0"><img src="https://i.ytimg.com/vi/AiytemqB_F0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLDvvLN4zLuhGG__FS2xyxZUMr6Iag" alt="Image 96"> 39:00</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 97"></p>
+<h3 id="on-ne-paie-plus-les-développeurs-pour-écrire-du-code--même-le-code-critique"><a href="https://www.youtube.com/watch?v=AiytemqB_F0">On ne paie plus les développeurs pour écrire du code ? (même le code critique)</a></h3>
+<p>Underscore_</p>
+<p>1.5M 2mo ago</p>
+<p><a href="https://www.youtube.com/watch?v=A4N_5ykH1tU&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://i.ytimg.com/vi/A4N_5ykH1tU/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCZHoXUjHSh9kn9Ljij1kDPwXmchw" alt="Image 98"> 28:54</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 99"></p>
+<h3 id="we-got-neural-networks-all-wrong-heres-why"><a href="https://www.youtube.com/watch?v=A4N_5ykH1tU&amp;pp=ugUHEgVlbi1VUw%3D%3D">We Got NEURAL NETWORKS All Wrong (Here’s Why)</a></h3>
+<p>Christophe Pauly</p>
+<p>140K 10mo ago</p>
+<p>Auto-dubbed</p>
+<p><a href="https://www.youtube.com/watch?v=He8tUwLzLnU&amp;pp=0gcJCTcIAYcqIYzv"><img src="https://i.ytimg.com/vi/He8tUwLzLnU/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCl7sZmPjT-rSMMKb8S--S8f_D4-g" alt="Image 100"> 30:14</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 101"></p>
+<h3 id="mcp-servers-explained--built"><a href="https://www.youtube.com/watch?v=He8tUwLzLnU&amp;pp=0gcJCTcIAYcqIYzv">MCP Servers Explained &amp; Built</a></h3>
+<p>Tech With Tim</p>
+<p>146K 2mo ago</p>
+<p><a href="https://www.youtube.com/watch?v=D8ntavOKDss&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://i.ytimg.com/vi/D8ntavOKDss/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLA5u8OU6jHWfiRruhHND926cLXpdA" alt="Image 102"> 19:47</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 103"></p>
+<h3 id="which-graphics-card-to-choose-in-november-2026-1080p-1440p--4k"><a href="https://www.youtube.com/watch?v=D8ntavOKDss&amp;pp=ugUHEgVlbi1VUw%3D%3D">Which GRAPHICS CARD to choose in November 2026? (1080p, 1440p &amp; 4K)</a></h3>
+<p>Yada 2.0</p>
+<p>105K 2w ago</p>
+<p>Auto-dubbed</p>
+<p><a href="https://www.youtube.com/watch?v=bzs0wFP_6ck&amp;pp=0gcJCTcIAYcqIYzv"><img src="https://i.ytimg.com/vi/bzs0wFP_6ck/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLA9J2cEwG--TtmW__O1yFc6cjpGfw" alt="Image 104"> 45:07</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 105"></p>
+<h3 id="can-open-source-ai-kill-chatgpt-mistral-ai-interview"><a href="https://www.youtube.com/watch?v=bzs0wFP_6ck&amp;pp=0gcJCTcIAYcqIYzv">Can Open Source AI Kill ChatGPT? (Mistral AI Interview)</a></h3>
+<p>Underscore_</p>
+<p>850K 1y ago</p>
+<p><a href="https://www.youtube.com/watch?v=2BpCk4d2Cc0"><img src="https://i.ytimg.com/vi/2BpCk4d2Cc0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&amp;rs=AOn4CLCoyX36jOo_xykocdvl9tPKGPvRAQ" alt="Image 106"> 37:44</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 107"></p>
+<h3 id="prompt-engineering-full-course"><a href="https://www.youtube.com/watch?v=2BpCk4d2Cc0">Prompt Engineering Full Course</a></h3>
+<p>Tech With Tim</p>
+<p>453K 8mo ago</p>
+<p><a href="https://www.youtube.com/watch?v=Dgq6k0T_iiY&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 108"> 16:31</a></p>
+<p><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 109"></p>
+<h3 id="qwen-38-flash-next-the-best-settings"><a href="https://www.youtube.com/watch?v=Dgq6k0T_iiY&amp;pp=ugUHEgVlbi1VUw%3D%3D">QWEN 3.8 FLASH NEXT: The best settings</a></h3>
+<p>Nathan Inline</p>
+<p>13K 2mo ago</p>
+<p>Auto-dubbed</p>
+<p><a href="https://www.youtube.com/watch?v=Sz0sLcIJAOc&amp;pp=ugUHEgVlbi1VUw%3D%3D"><img src="https://www.youtube.com/watch?v=VFC16Tb3lwU" alt="Image 110"> 20:50</a></p>
+<p>![Image 111](<a href="https://www.youtube.com/wa">https://www.youtube.com/wa</a></p>
+
+            </div>
+        </article>
+
+        <footer class="mt-12 text-center text-xs opacity-40">
+            © 2026 Mišel Brzulović | Built with Hugo
+        </footer>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

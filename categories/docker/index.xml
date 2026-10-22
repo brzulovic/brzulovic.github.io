@@ -5,9 +5,10 @@
     <link>/categories/docker/</link>
     <description>Recent content in Docker on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Sun, 23 Aug 2026 13:57:14 +0000</lastBuildDate>
     <atom:link href="/categories/docker/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -146,16 +147,11 @@
 <p>Docker’s AI stack is technically sophisticated and brings container‑native ergonomics to LLM deployment.  However, the security misstep with MCP and the price‑increase backlash have created a trust gap.  For teams that prioritize reproducibility and cross‑platform sandboxing, Docker’s offering is compelling; for rapid prototyping and community support, Ollama remains the go‑to solution.</p>
 <p><strong>Further Reading</strong></p>
 <ul>
-<li>Docker Model Runner Docs: <a class="link" href="https://docs.docker.com/ai/model-runner/"  target="_blank" rel="noopener"
-    >https://docs.docker.com/ai/model-runner/</a></li>
-<li>Docker Sandbox Repository: <a class="link" href="https://github.com/docker/sandbox"  target="_blank" rel="noopener"
-    >https://github.com/docker/sandbox</a></li>
-<li>Ollama GitHub: <a class="link" href="https://github.com/ollama/ollama"  target="_blank" rel="noopener"
-    >https://github.com/ollama/ollama</a></li>
-<li>Wiz MCP Security Audit: <a class="link" href="https://www.wiz.io/blog"  target="_blank" rel="noopener"
-    >https://www.wiz.io/blog</a></li>
-<li>Ruflo Agent Framework: <a class="link" href="https://github.com/ruflo-ai/ruflo"  target="_blank" rel="noopener"
-    >https://github.com/ruflo-ai/ruflo</a></li>
+<li>Docker Model Runner Docs: <a href="https://docs.docker.com/ai/model-runner/">https://docs.docker.com/ai/model-runner/</a></li>
+<li>Docker Sandbox Repository: <a href="https://github.com/docker/sandbox">https://github.com/docker/sandbox</a></li>
+<li>Ollama GitHub: <a href="https://github.com/ollama/ollama">https://github.com/ollama/ollama</a></li>
+<li>Wiz MCP Security Audit: <a href="https://www.wiz.io/blog">https://www.wiz.io/blog</a></li>
+<li>Ruflo Agent Framework: <a href="https://github.com/ruflo-ai/ruflo">https://github.com/ruflo-ai/ruflo</a></li>
 </ul>
 <p>Stay tuned for more deep‑dives into emerging infrastructure patterns.</p>
 ]]></content:encoded>

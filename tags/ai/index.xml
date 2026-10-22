@@ -5,9 +5,10 @@
     <link>/tags/ai/</link>
     <description>Recent content in Ai on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Fri, 11 Sep 2026 15:35:15 +0000</lastBuildDate>
     <atom:link href="/tags/ai/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -472,25 +473,17 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/brzulovicai/admin/</link>
       <pubDate>Sat, 31 Jan 2026 14:54:06 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/brzulovicai/admin/</guid>
-      <description>&lt;h3 id=&#34;adminbrzulovicaiip-ddnscom&#34;&gt;admin.brzulovicai.ip-ddns.com;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/veille&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/prompts&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/log/ai&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/log/ai&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/log/errors&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/log/errors&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/cache&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/cache&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/%28&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/n8n/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
+      <description>&lt;h3 id=&#34;adminbrzulovicaiip-ddnscom&#34;&gt;admin.brzulovicai.ip-ddns.com;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/&#34;&gt;https://admin.brzulovicai.ip-ddns.com/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/veille&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/prompts&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/log/ai&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/log/ai&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/log/errors&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/log/errors&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/cache&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/cache&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/n8n/%28&#34;&gt;https://admin.brzulovicai.ip-ddns.com/n8n/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/&#34;&gt;https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
       <content:encoded><![CDATA[<h3 id="adminbrzulovicaiip-ddnscom">admin.brzulovicai.ip-ddns.com;</h3>
 <ul>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/veille"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/veille</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/prompts"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/prompts</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/log/ai"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/log/ai</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/log/errors"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/log/errors</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/cache"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/cache</a></li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/n8n/%28"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/n8n/(</a>.*)</li>
-<li><a class="link" href="https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/"  target="_blank" rel="noopener"
-    >https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/">https://admin.brzulovicai.ip-ddns.com/</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/veille">https://admin.brzulovicai.ip-ddns.com/n8n/veille</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/prompts">https://admin.brzulovicai.ip-ddns.com/n8n/prompts</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/log/ai">https://admin.brzulovicai.ip-ddns.com/n8n/log/ai</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/log/errors">https://admin.brzulovicai.ip-ddns.com/n8n/log/errors</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/cache">https://admin.brzulovicai.ip-ddns.com/n8n/cache</a></li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/n8n/%28">https://admin.brzulovicai.ip-ddns.com/n8n/(</a>.*)</li>
+<li><a href="https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/">https://admin.brzulovicai.ip-ddns.com/.well-known/acme-challenge/</a></li>
 </ul>
 <hr>
 ]]></content:encoded>
@@ -500,29 +493,19 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/brzulovicai/api/</link>
       <pubDate>Sat, 31 Jan 2026 14:54:06 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/brzulovicai/api/</guid>
-      <description>&lt;h2 id=&#34;apibrzulovicaiip-ddnscom&#34;&gt;api.brzulovicai.ip-ddns.com;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com/@api_error&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com/@api_error&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//baserow&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//baserow&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//fabric/%28&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//fabric/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/veille&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/prompts&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/log/ai&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/log/ai&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/log/errors&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/log/errors&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/cache&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//n8n/cache&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
+      <description>&lt;h2 id=&#34;apibrzulovicaiip-ddnscom&#34;&gt;api.brzulovicai.ip-ddns.com;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com/@api_error&#34;&gt;https://api.brzulovicai.ip-ddns.com/@api_error&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//&#34;&gt;https://api.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//baserow&#34;&gt;https://api.brzulovicai.ip-ddns.com//baserow&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//fabric/%28&#34;&gt;https://api.brzulovicai.ip-ddns.com//fabric/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/veille&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/prompts&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/log/ai&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/log/ai&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/log/errors&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/log/errors&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//n8n/cache&#34;&gt;https://api.brzulovicai.ip-ddns.com//n8n/cache&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;&gt;https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
       <content:encoded><![CDATA[<h2 id="apibrzulovicaiip-ddnscom">api.brzulovicai.ip-ddns.com;</h2>
 <ul>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com/@api_error"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com/@api_error</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//baserow"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//baserow</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//fabric/%28"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//fabric/(</a>.*)</li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/veille"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/veille</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/prompts"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/prompts</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/log/ai"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/log/ai</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/log/errors"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/log/errors</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//n8n/cache"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//n8n/cache</a></li>
-<li><a class="link" href="https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/"  target="_blank" rel="noopener"
-    >https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com/@api_error">https://api.brzulovicai.ip-ddns.com/@api_error</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//">https://api.brzulovicai.ip-ddns.com//</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//baserow">https://api.brzulovicai.ip-ddns.com//baserow</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//fabric/%28">https://api.brzulovicai.ip-ddns.com//fabric/(</a>.*)</li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/veille">https://api.brzulovicai.ip-ddns.com//n8n/veille</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/prompts">https://api.brzulovicai.ip-ddns.com//n8n/prompts</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/log/ai">https://api.brzulovicai.ip-ddns.com//n8n/log/ai</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/log/errors">https://api.brzulovicai.ip-ddns.com//n8n/log/errors</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//n8n/cache">https://api.brzulovicai.ip-ddns.com//n8n/cache</a></li>
+<li><a href="https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/">https://api.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
 </ul>
 <hr>
 ]]></content:encoded>
@@ -532,49 +515,29 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/brzulovicai/todo/</link>
       <pubDate>Sat, 31 Jan 2026 14:54:06 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/brzulovicai/todo/</guid>
-      <description>&lt;h2 id=&#34;appbrzulovicaiip-ddnscom&#34;&gt;app.brzulovicai.ip-ddns.com;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com/&lt;/a&gt;~ ^/(form|app)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//hugo/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//hugo/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//opencode/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//opencode/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//www&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//www&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//rpimonitor&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//haproxy/dietpi&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//haproxy/dietpi&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//haproxy/zero2&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//haproxy/zero2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//openwebui&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//openwebui&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//veille&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//perplexity&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//perplexity&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com/&lt;/a&gt;~ /form-.*/&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//fabric&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//fabric&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//app&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//app&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//whisper&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//whisper&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//scrap&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//scrap&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://app.brzulovicai.ip-ddns.com//prompts&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://app.brzulovicai.ip-ddns.com//prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
+      <description>&lt;h2 id=&#34;appbrzulovicaiip-ddnscom&#34;&gt;app.brzulovicai.ip-ddns.com;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com/&#34;&gt;https://app.brzulovicai.ip-ddns.com/&lt;/a&gt;~ ^/(form|app)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//&#34;&gt;https://app.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;&gt;https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//hugo/&#34;&gt;https://app.brzulovicai.ip-ddns.com//hugo/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//opencode/&#34;&gt;https://app.brzulovicai.ip-ddns.com//opencode/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//www&#34;&gt;https://app.brzulovicai.ip-ddns.com//www&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor&#34;&gt;https://app.brzulovicai.ip-ddns.com//rpimonitor&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2&#34;&gt;https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi&#34;&gt;https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//haproxy/dietpi&#34;&gt;https://app.brzulovicai.ip-ddns.com//haproxy/dietpi&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//haproxy/zero2&#34;&gt;https://app.brzulovicai.ip-ddns.com//haproxy/zero2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//openwebui&#34;&gt;https://app.brzulovicai.ip-ddns.com//openwebui&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//veille&#34;&gt;https://app.brzulovicai.ip-ddns.com//veille&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//perplexity&#34;&gt;https://app.brzulovicai.ip-ddns.com//perplexity&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com/&#34;&gt;https://app.brzulovicai.ip-ddns.com/&lt;/a&gt;~ /form-.*/&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//fabric&#34;&gt;https://app.brzulovicai.ip-ddns.com//fabric&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//app&#34;&gt;https://app.brzulovicai.ip-ddns.com//app&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//whisper&#34;&gt;https://app.brzulovicai.ip-ddns.com//whisper&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//scrap&#34;&gt;https://app.brzulovicai.ip-ddns.com//scrap&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.brzulovicai.ip-ddns.com//prompts&#34;&gt;https://app.brzulovicai.ip-ddns.com//prompts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
       <content:encoded><![CDATA[<h2 id="appbrzulovicaiip-ddnscom">app.brzulovicai.ip-ddns.com;</h2>
 <ul>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com/</a>~ ^/(form|app)</li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//hugo/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//hugo/</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//opencode/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//opencode/</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//www"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//www</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//rpimonitor"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//rpimonitor</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//haproxy/dietpi"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//haproxy/dietpi</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//haproxy/zero2"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//haproxy/zero2</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//openwebui"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//openwebui</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//veille"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//veille</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//perplexity"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//perplexity</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com/"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com/</a>~ /form-.*/</li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//fabric"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//fabric</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//app"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//app</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//whisper"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//whisper</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//scrap"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//scrap</a></li>
-<li><a class="link" href="https://app.brzulovicai.ip-ddns.com//prompts"  target="_blank" rel="noopener"
-    >https://app.brzulovicai.ip-ddns.com//prompts</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com/">https://app.brzulovicai.ip-ddns.com/</a>~ ^/(form|app)</li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//">https://app.brzulovicai.ip-ddns.com//</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/">https://app.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//hugo/">https://app.brzulovicai.ip-ddns.com//hugo/</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//opencode/">https://app.brzulovicai.ip-ddns.com//opencode/</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//www">https://app.brzulovicai.ip-ddns.com//www</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//rpimonitor">https://app.brzulovicai.ip-ddns.com//rpimonitor</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2">https://app.brzulovicai.ip-ddns.com//rpimonitor/zero2</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi">https://app.brzulovicai.ip-ddns.com//rpimonitor/dietpi</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//haproxy/dietpi">https://app.brzulovicai.ip-ddns.com//haproxy/dietpi</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//haproxy/zero2">https://app.brzulovicai.ip-ddns.com//haproxy/zero2</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//openwebui">https://app.brzulovicai.ip-ddns.com//openwebui</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//veille">https://app.brzulovicai.ip-ddns.com//veille</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//perplexity">https://app.brzulovicai.ip-ddns.com//perplexity</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com/">https://app.brzulovicai.ip-ddns.com/</a>~ /form-.*/</li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//fabric">https://app.brzulovicai.ip-ddns.com//fabric</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//app">https://app.brzulovicai.ip-ddns.com//app</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//whisper">https://app.brzulovicai.ip-ddns.com//whisper</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//scrap">https://app.brzulovicai.ip-ddns.com//scrap</a></li>
+<li><a href="https://app.brzulovicai.ip-ddns.com//prompts">https://app.brzulovicai.ip-ddns.com//prompts</a></li>
 </ul>
 <hr>
 ]]></content:encoded>
@@ -584,24 +547,16 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/brzulovicai/www/</link>
       <pubDate>Sat, 31 Jan 2026 14:54:06 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/brzulovicai/www/</guid>
-      <description>&lt;h2&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;www.brzulovicai.ip-ddns.com&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com/@notfound&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com/@notfound&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//opencode/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//opencode/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//fabric/%28&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//fabric/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//openwebui&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//openwebui&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//notebook&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//notebook&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
-      <content:encoded><![CDATA[<h2><a class="link" href="https://www.brzulovicai.ip-ddns.com"  target="_blank" rel="noopener"
-    >www.brzulovicai.ip-ddns.com</a></h2>
+      <description>&lt;h2&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com&#34;&gt;www.brzulovicai.ip-ddns.com&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com/@notfound&#34;&gt;https://www.brzulovicai.ip-ddns.com/@notfound&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//&#34;&gt;https://www.brzulovicai.ip-ddns.com//&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//opencode/&#34;&gt;https://www.brzulovicai.ip-ddns.com//opencode/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//fabric/%28&#34;&gt;https://www.brzulovicai.ip-ddns.com//fabric/(&lt;/a&gt;.*)&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//openwebui&#34;&gt;https://www.brzulovicai.ip-ddns.com//openwebui&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//notebook&#34;&gt;https://www.brzulovicai.ip-ddns.com//notebook&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&#34;&gt;https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
+      <content:encoded><![CDATA[<h2><a href="https://www.brzulovicai.ip-ddns.com">www.brzulovicai.ip-ddns.com</a></h2>
 <ul>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com/@notfound"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com/@notfound</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//opencode/"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//opencode/</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//fabric/%28"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//fabric/(</a>.*)</li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//openwebui"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//openwebui</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//notebook"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//notebook</a></li>
-<li><a class="link" href="https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/"  target="_blank" rel="noopener"
-    >https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com/@notfound">https://www.brzulovicai.ip-ddns.com/@notfound</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//">https://www.brzulovicai.ip-ddns.com//</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//opencode/">https://www.brzulovicai.ip-ddns.com//opencode/</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//fabric/%28">https://www.brzulovicai.ip-ddns.com//fabric/(</a>.*)</li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//openwebui">https://www.brzulovicai.ip-ddns.com//openwebui</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//notebook">https://www.brzulovicai.ip-ddns.com//notebook</a></li>
+<li><a href="https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/">https://www.brzulovicai.ip-ddns.com//.well-known/acme-challenge/</a></li>
 </ul>
 <hr>
 ]]></content:encoded>
@@ -611,7 +566,7 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
       <link>/posts/my-first-post/</link>
       <pubDate>Sat, 31 Jan 2026 09:45:24 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/posts/my-first-post/</guid>
-      <description>&lt;h1 id=&#34;feature-showcase&#34;&gt;Feature Showcase&lt;/h1&gt;&#xA;&lt;p&gt;Welcome to the comprehensive demonstration of our custom Hugo shortcodes. These elements are designed to maintain the sleek, glassmorphism aesthetic of your site while providing rich content formatting options.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-interaction-alerts&#34;&gt;1. Interaction Alerts&lt;/h2&gt;&#xA;&lt;p&gt;Use these to highlight important information or warnings within your documentation or blog posts.&lt;/p&gt;&#xA;&lt;div class=&#34;my-6 p-4 rounded-xl border border-blue-400 bg-blue-400 bg-opacity-10 flex items-start&#34;&gt;&#xA;    &lt;div class=&#34;mr-4 text-blue-400&#34;&gt;&#xA;        &lt;i class=&#34;fas fa-info-circle text-xl&#34;&gt;&lt;/i&gt;&#xA;    &lt;/div&gt;&#xA;    &lt;div class=&#34;text-sm opacity-90 text-blue-100&#34;&gt;&#xA;        &lt;strong&gt;Pro Tip:&lt;/strong&gt; You can use standard Markdown inside these shortcodes, including &lt;strong&gt;bold&lt;/strong&gt;, &lt;em&gt;italics&lt;/em&gt;, and &lt;a class=&#34;link&#34; href=&#34;https://google.com&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;links&lt;/a&gt;.&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;my-6 p-4 rounded-xl border border-yellow-400 bg-yellow-400 bg-opacity-10 flex items-start&#34;&gt;&#xA;    &lt;div class=&#34;mr-4 text-yellow-400&#34;&gt;&#xA;        &lt;i class=&#34;fas fa-exclamation-triangle text-xl&#34;&gt;&lt;/i&gt;&#xA;    &lt;/div&gt;&#xA;    &lt;div class=&#34;text-sm opacity-90 text-yellow-100&#34;&gt;&#xA;        &lt;strong&gt;Attention:&lt;/strong&gt; Ensure your &lt;code&gt;config.toml&lt;/code&gt; structure matches the expected parameters for the partials to render correctly.&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;2-dynamic-grids--icons&#34;&gt;2. Dynamic Grids &amp;amp; Icons&lt;/h2&gt;&#xA;&lt;p&gt;The grid shortcode allows you to create responsive layouts. It&amp;rsquo;s perfect for listing features, services, or project milestones.&lt;/p&gt;</description>
+      <description>&lt;h1 id=&#34;feature-showcase&#34;&gt;Feature Showcase&lt;/h1&gt;&#xA;&lt;p&gt;Welcome to the comprehensive demonstration of our custom Hugo shortcodes. These elements are designed to maintain the sleek, glassmorphism aesthetic of your site while providing rich content formatting options.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-interaction-alerts&#34;&gt;1. Interaction Alerts&lt;/h2&gt;&#xA;&lt;p&gt;Use these to highlight important information or warnings within your documentation or blog posts.&lt;/p&gt;&#xA;&lt;div class=&#34;my-6 p-4 rounded-xl border border-blue-400 bg-blue-400 bg-opacity-10 flex items-start&#34;&gt;&#xA;    &lt;div class=&#34;mr-4 text-blue-400&#34;&gt;&#xA;        &lt;i class=&#34;fas fa-info-circle text-xl&#34;&gt;&lt;/i&gt;&#xA;    &lt;/div&gt;&#xA;    &lt;div class=&#34;text-sm opacity-90 text-blue-100&#34;&gt;&#xA;        &lt;strong&gt;Pro Tip:&lt;/strong&gt; You can use standard Markdown inside these shortcodes, including &lt;strong&gt;bold&lt;/strong&gt;, &lt;em&gt;italics&lt;/em&gt;, and &lt;a href=&#34;https://google.com&#34;&gt;links&lt;/a&gt;.&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;my-6 p-4 rounded-xl border border-yellow-400 bg-yellow-400 bg-opacity-10 flex items-start&#34;&gt;&#xA;    &lt;div class=&#34;mr-4 text-yellow-400&#34;&gt;&#xA;        &lt;i class=&#34;fas fa-exclamation-triangle text-xl&#34;&gt;&lt;/i&gt;&#xA;    &lt;/div&gt;&#xA;    &lt;div class=&#34;text-sm opacity-90 text-yellow-100&#34;&gt;&#xA;        &lt;strong&gt;Attention:&lt;/strong&gt; Ensure your &lt;code&gt;config.toml&lt;/code&gt; structure matches the expected parameters for the partials to render correctly.&#xA;    &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;2-dynamic-grids--icons&#34;&gt;2. Dynamic Grids &amp;amp; Icons&lt;/h2&gt;&#xA;&lt;p&gt;The grid shortcode allows you to create responsive layouts. It&amp;rsquo;s perfect for listing features, services, or project milestones.&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h1 id="feature-showcase">Feature Showcase</h1>
 <p>Welcome to the comprehensive demonstration of our custom Hugo shortcodes. These elements are designed to maintain the sleek, glassmorphism aesthetic of your site while providing rich content formatting options.</p>
 <h2 id="1-interaction-alerts">1. Interaction Alerts</h2>
@@ -621,8 +576,7 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
         <i class="fas fa-info-circle text-xl"></i>
     </div>
     <div class="text-sm opacity-90 text-blue-100">
-        <strong>Pro Tip:</strong> You can use standard Markdown inside these shortcodes, including <strong>bold</strong>, <em>italics</em>, and <a class="link" href="https://google.com"  target="_blank" rel="noopener"
-    >links</a>.
+        <strong>Pro Tip:</strong> You can use standard Markdown inside these shortcodes, including <strong>bold</strong>, <em>italics</em>, and <a href="https://google.com">links</a>.
     </div>
 </div>
 <div class="my-6 p-4 rounded-xl border border-yellow-400 bg-yellow-400 bg-opacity-10 flex items-start">
