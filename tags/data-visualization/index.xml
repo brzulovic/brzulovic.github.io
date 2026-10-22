@@ -5,9 +5,10 @@
     <link>/tags/data-visualization/</link>
     <description>Recent content in Data Visualization on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Sun, 23 Aug 2026 09:11:46 +0000</lastBuildDate>
     <atom:link href="/tags/data-visualization/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -93,8 +94,8 @@
 <hr>
 <h2 id="installation--local-workflow">Installation &amp; Local Workflow</h2>
 <p>Diagram-design runs completely local and is released under the <strong>MIT license</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Example execution with npx / Codex / Claude Code skill setup</span>
-</span></span><span style="display:flex;"><span>npx diagram-design init
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Example execution with npx / Codex / Claude Code skill setup</span>
+</span></span><span style="display:flex"><span>npx diagram-design init
 </span></span></code></pre></div><p>Because Mermaid diagrams and vector primitives are parsed directly from text, no external network calls or telemetry are required. For exporting raster images (<code>.png</code>), ensure you have Playwright installed in your environment.</p>
 <p>Whether you need an executive summary slide or detailed documentation for a system refactor, Diagram-design bridges the gap between raw ASCII specifications and publication-quality technical illustrations.</p>
 ]]></content:encoded>

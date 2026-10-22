@@ -5,9 +5,10 @@
     <link>/tags/developer-productivity/</link>
     <description>Recent content in Developer-Productivity on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Sun, 23 Aug 2026 00:05:46 +0000</lastBuildDate>
     <atom:link href="/tags/developer-productivity/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -15,13 +16,13 @@
       <link>/scrapped/openfox-local-llm-coding-assistant/</link>
       <pubDate>Sun, 23 Aug 2026 00:05:46 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/scrapped/openfox-local-llm-coding-assistant/</guid>
-      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;OpenFox is an autonomous coding agent built specifically for local LLMs, designed to provide a comprehensive development environment right out of the box. By leveraging a contract-driven execution pipeline, it ensures that your code meets specific acceptance criteria, creating a reliable loop for automated software development.&lt;/p&gt;&#xA;&lt;h2 id=&#34;quick-start&#34;&gt;Quick Start&lt;/h2&gt;&#xA;&lt;p&gt;Getting started with OpenFox is straightforward. Ensure you have Node.js (&amp;gt;= 24.0.0) installed, then install the package globally:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm i -g openfox&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;openfox&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;On the first run, OpenFox will automatically detect your local LLM backend—supporting vLLM, sglang, ollama, and llamacpp—and configure itself accordingly.&lt;/p&gt;</description>
+      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;OpenFox is an autonomous coding agent built specifically for local LLMs, designed to provide a comprehensive development environment right out of the box. By leveraging a contract-driven execution pipeline, it ensures that your code meets specific acceptance criteria, creating a reliable loop for automated software development.&lt;/p&gt;&#xA;&lt;h2 id=&#34;quick-start&#34;&gt;Quick Start&lt;/h2&gt;&#xA;&lt;p&gt;Getting started with OpenFox is straightforward. Ensure you have Node.js (&amp;gt;= 24.0.0) installed, then install the package globally:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;npm i -g openfox&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex&#34;&gt;&lt;span&gt;openfox&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;On the first run, OpenFox will automatically detect your local LLM backend—supporting vLLM, sglang, ollama, and llamacpp—and configure itself accordingly.&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h2 id="overview">Overview</h2>
 <p>OpenFox is an autonomous coding agent built specifically for local LLMs, designed to provide a comprehensive development environment right out of the box. By leveraging a contract-driven execution pipeline, it ensures that your code meets specific acceptance criteria, creating a reliable loop for automated software development.</p>
 <h2 id="quick-start">Quick Start</h2>
 <p>Getting started with OpenFox is straightforward. Ensure you have Node.js (&gt;= 24.0.0) installed, then install the package globally:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>npm i -g openfox
-</span></span><span style="display:flex;"><span>openfox
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>npm i -g openfox
+</span></span><span style="display:flex"><span>openfox
 </span></span></code></pre></div><p>On the first run, OpenFox will automatically detect your local LLM backend—supporting vLLM, sglang, ollama, and llamacpp—and configure itself accordingly.</p>
 <h2 id="key-features-of-version-20">Key Features of Version 2.0</h2>
 <p>The 2.0 release brings significant improvements to the agentic workflow:</p>
@@ -66,15 +67,15 @@
 	</tbody>
 </table>
 <p>Common commands include:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Start server for current project</span>
-</span></span><span style="display:flex;"><span>openfox
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># Manage LLM providers</span>
-</span></span><span style="display:flex;"><span>openfox provider add
-</span></span><span style="display:flex;"><span>openfox provider list
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># Show current configuration</span>
-</span></span><span style="display:flex;"><span>openfox config
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Start server for current project</span>
+</span></span><span style="display:flex"><span>openfox
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># Manage LLM providers</span>
+</span></span><span style="display:flex"><span>openfox provider add
+</span></span><span style="display:flex"><span>openfox provider list
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># Show current configuration</span>
+</span></span><span style="display:flex"><span>openfox config
 </span></span></code></pre></div><h2 id="extensibility-via-plugins">Extensibility via Plugins</h2>
 <p>OpenFox allows for modular functionality via plugins. You can add support for various services by installing plugins in your configuration directory:</p>
 <ul>

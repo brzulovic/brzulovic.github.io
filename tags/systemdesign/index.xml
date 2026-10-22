@@ -5,9 +5,10 @@
     <link>/tags/systemdesign/</link>
     <description>Recent content in SystemDesign on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Mon, 24 Aug 2026 14:27:16 +0000</lastBuildDate>
     <atom:link href="/tags/systemdesign/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -30,16 +31,16 @@
 </ul>
 <h3 id="approche-technique">Approche technique</h3>
 <p>L&rsquo;idée est d&rsquo;injecter explicitement le contexte via des interfaces plutôt que de compter sur des variables globales ou des états cachés. Voici une représentation simplifiée :</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-typescript" data-lang="typescript"><span style="display:flex;"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">ExecutionContext</span> {
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">traceId</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">userId</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">metadata</span>: <span style="color:#66d9ef">Map</span>&lt;<span style="color:#f92672">string</span>, <span style="color:#a6e22e">any</span>&gt;;
-</span></span><span style="display:flex;"><span>}
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">processRequest</span>(<span style="color:#a6e22e">data</span>: <span style="color:#66d9ef">any</span>, <span style="color:#a6e22e">ctx</span>: <span style="color:#66d9ef">ExecutionContext</span>) {
-</span></span><span style="display:flex;"><span>  <span style="color:#75715e">// Le contexte est maintenant une variable passée explicitement
-</span></span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">`Processing for </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">ctx</span>.<span style="color:#a6e22e">userId</span><span style="color:#e6db74">}</span><span style="color:#e6db74">`</span>);
-</span></span><span style="display:flex;"><span>}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-typescript" data-lang="typescript"><span style="display:flex"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">ExecutionContext</span> {
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">traceId</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">userId</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">metadata</span>: <span style="color:#66d9ef">Map</span><span style="color:#f92672">&lt;</span><span style="color:#66d9ef">string</span>, <span style="color:#66d9ef">any</span><span style="color:#f92672">&gt;</span>;
+</span></span><span style="display:flex"><span>}
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">processRequest</span>(<span style="color:#a6e22e">data</span>: <span style="color:#66d9ef">any</span>, <span style="color:#a6e22e">ctx</span>: <span style="color:#66d9ef">ExecutionContext</span>) {
+</span></span><span style="display:flex"><span>  <span style="color:#75715e">// Le contexte est maintenant une variable passée explicitement
+</span></span></span><span style="display:flex"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">`Processing for </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">ctx</span>.<span style="color:#a6e22e">userId</span><span style="color:#e6db74">}</span><span style="color:#e6db74">`</span>);
+</span></span><span style="display:flex"><span>}
 </span></span></code></pre></div><h2 id="-english-version">🇬🇧 English Version</h2>
 <p>&ldquo;Context Rot&rdquo; occurs when the hidden assumptions and environment data of a system degrade over time, leading to technical debt. By elevating context to a first-class variable, you turn implicit system behavior into an explicit, trackable architecture.</p>
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
@@ -54,16 +55,16 @@
 </ul>
 <h3 id="technical-deep-dive">Technical Deep-Dive</h3>
 <p>Moving away from static dependencies toward a dependency-injection pattern ensures that every function knows exactly what the environment looks like at the time of execution.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-typescript" data-lang="typescript"><span style="display:flex;"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">ExecutionContext</span> {
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">traceId</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">userId</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">metadata</span>: <span style="color:#66d9ef">Map</span>&lt;<span style="color:#f92672">string</span>, <span style="color:#a6e22e">any</span>&gt;;
-</span></span><span style="display:flex;"><span>}
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">processRequest</span>(<span style="color:#a6e22e">data</span>: <span style="color:#66d9ef">any</span>, <span style="color:#a6e22e">ctx</span>: <span style="color:#66d9ef">ExecutionContext</span>) {
-</span></span><span style="display:flex;"><span>  <span style="color:#75715e">// Context is now an explicit variable passed through the call stack
-</span></span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">`Processing for </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">ctx</span>.<span style="color:#a6e22e">userId</span><span style="color:#e6db74">}</span><span style="color:#e6db74">`</span>);
-</span></span><span style="display:flex;"><span>}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-typescript" data-lang="typescript"><span style="display:flex"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">ExecutionContext</span> {
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">traceId</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">userId</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">metadata</span>: <span style="color:#66d9ef">Map</span><span style="color:#f92672">&lt;</span><span style="color:#66d9ef">string</span>, <span style="color:#66d9ef">any</span><span style="color:#f92672">&gt;</span>;
+</span></span><span style="display:flex"><span>}
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">processRequest</span>(<span style="color:#a6e22e">data</span>: <span style="color:#66d9ef">any</span>, <span style="color:#a6e22e">ctx</span>: <span style="color:#66d9ef">ExecutionContext</span>) {
+</span></span><span style="display:flex"><span>  <span style="color:#75715e">// Context is now an explicit variable passed through the call stack
+</span></span></span><span style="display:flex"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">`Processing for </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">ctx</span>.<span style="color:#a6e22e">userId</span><span style="color:#e6db74">}</span><span style="color:#e6db74">`</span>);
+</span></span><span style="display:flex"><span>}
 </span></span></code></pre></div><h3 id="conclusion--resources">Conclusion &amp; Resources</h3>
 <p>Treating context as a variable makes your system deterministic and testable. Always favor explicit flow over hidden environmental states to combat architectural decay.</p>
 ]]></content:encoded>

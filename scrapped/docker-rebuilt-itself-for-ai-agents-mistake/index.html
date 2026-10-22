@@ -1,54 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <title>Docker Rebuilt Itself for AI Agents – What Went Right and What Went Wrong · Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <meta name="description" content="An in‑depth analysis of Docker’s new AI‑agent stack, covering Model Runner, MCP gateway, microVM sandboxes, hardened images, and the security controversy.">
+  <meta name="author" content="Mišel Brzulović">
+  <meta name="theme-color" content="#080d18">
+  <link rel="canonical" href="/scrapped/docker-rebuilt-itself-for-ai-agents-mistake/">
+  
+  <meta property="og:image" content="/img/miselmipoivre.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Docker Rebuilt Itself for AI Agents – What Went Right and What Went Wrong">
+  <meta property="og:description" content="An in‑depth analysis of Docker’s new AI‑agent stack, covering Model Runner, MCP gateway, microVM sandboxes, hardened images, and the security controversy.">
+  <meta property="og:url" content="/scrapped/docker-rebuilt-itself-for-ai-agents-mistake/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
-
-
-<body class="bg-gray-900 text-white min-h-screen">
-    
-    <div class="bg-animation" id="bgAnimation"></div>
-
-    
-    <div class="container mx-auto px-4 py-12 max-w">
-        
-        <a href="/"
-            class="inline-flex items-center text-sm opacity-60 hover:opacity-100 transition-opacity mb-8">
-            <i class="fas fa-arrow-left mr-2"></i> Back to Linktree
-        </a>
-
-        <article class="bg-white bg-opacity-5 backdrop-blur-lg rounded-3xl p-8 border border-white border-opacity-10">
-            <header class="mb-8">
-                <h1 class="text-4xl font-bold mb-4">Docker Rebuilt Itself for AI Agents – What Went Right and What Went Wrong</h1>
-                <div class="flex items-center text-sm opacity-60 space-x-4">
-                    <span><i class="far fa-calendar-alt mr-2"></i>August 23, 2026</span>
-                    <span><i class="far fa-clock mr-2"></i>5 min read</span>
-                </div>
-                
-                <div class="flex flex-wrap gap-2 mt-4">
-                    
-                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#docker</span>
-                    
-                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#ai agents</span>
-                    
-                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#model runner</span>
-                    
-                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#mcp</span>
-                    
-                    <span class="px-2 py-1 bg-white bg-opacity-10 rounded-md text-xs font-mono">#sandbox</span>
-                    
-                </div>
-                
-            </header>
-
-            <div
-                class="prose prose-invert max-w-none prose-h2:text-2xl prose-h3:text-xl prose-a:text-blue-400 hover:prose-a:underline">
-                <p>Docker has quietly spent the last year re‑architecting its platform to serve the exploding market of AI agents.  From a native <strong>Model Runner</strong> that treats LLMs as OCI artifacts, to a <strong>Micro‑Container Proxy (MCP)</strong> gateway, micro‑VM sandboxes, and a library of hardened distroless images, Docker is positioning itself as the &ldquo;Docker for AI&rdquo;.  Cloud Codes walks through each launch, highlights the engineering trade‑offs, and points out a critical security misstep that could erode developer trust.</p>
+<body>
+  <div class="ambient ambient-one"></div><header class="site-header">
+  <a class="brand" href="/" aria-label="Mišel Brzulović — home">
+    <span class="brand-mark">M<span>.</span></span>
+    <span class="brand-name">MIŠEL <span>BRZULOVIĆ</span></span>
+  </a>
+  <nav class="main-nav" aria-label="Primary navigation">
+    <a href="/#expertise">Expertise</a>
+    <a href="/#about">About</a>
+    <a href="/posts/">Blog</a>
+    <a href="/pdf/cv_brzulovic_2026.pdf" target="_blank" rel="noopener">CV <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    <a href="/miselbrzulovic-dct-fr">Skills dossier — French</a><a href="/miselbrzulovic-dct-en">Skills dossier — English</a>
+  </nav>
+  <div class="language-switch" aria-label="Language">
+    <a href="/scrapped/docker-rebuilt-itself-for-ai-agents-mistake/" lang="en">EN</a>
+  </div>
+</header>
+  <main class="shell article-shell">
+    <a class="back-link" href="/scrapped/"><i class="fa-solid fa-arrow-left"></i> Back</a>
+    <article class="article">
+      <header class="article-header"><span class="section-kicker">SCRAPPED / 2026-08-23</span><h1>Docker Rebuilt Itself for AI Agents – What Went Right and What Went Wrong</h1><p class="article-description">An in‑depth analysis of Docker’s new AI‑agent stack, covering Model Runner, MCP gateway, microVM sandboxes, hardened images, and the security controversy.</p><div class="article-meta"><span><i class="fa-regular fa-clock"></i> 5 min read</span><span class="tag-list"><a href="/tags/docker/">#docker</a><a href="/tags/ai-agents/">#ai agents</a><a href="/tags/model-runner/">#model runner</a><a href="/tags/mcp/">#mcp</a><a href="/tags/sandbox/">#sandbox</a></span></div></header>
+      <aside class="toc"><div class="toc-title">On this page</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#executive-summary--key-takeaways">Executive Summary &amp; Key Takeaways</a></li>
+    <li><a href="#timestamped-chapter-breakdown--key-moments">Timestamped Chapter Breakdown / Key Moments</a></li>
+    <li><a href="#detailed-topic-deepdive">Detailed Topic Deep‑Dive</a>
+      <ul>
+        <li><a href="#1-docker-model-runner">1. Docker Model Runner</a></li>
+        <li><a href="#2-mcp-gateway--ruflo-vulnerability">2. MCP Gateway &amp; Ruflo Vulnerability</a></li>
+        <li><a href="#3-sbx-microvm-sandboxes--yolo-mode">3. sbx MicroVM Sandboxes &amp; YOLO Mode</a></li>
+        <li><a href="#4-hardened-distroless-images">4. Hardened Distroless Images</a></li>
+      </ul>
+    </li>
+    <li><a href="#code-snippets--examples">Code Snippets &amp; Examples</a></li>
+    <li><a href="#key-quotes--speaker-insights">Key Quotes &amp; Speaker Insights</a></li>
+    <li><a href="#conclusion--related-resources">Conclusion &amp; Related Resources</a></li>
+  </ul>
+</nav></aside>
+      <div class="prose"><p>Docker has quietly spent the last year re‑architecting its platform to serve the exploding market of AI agents.  From a native <strong>Model Runner</strong> that treats LLMs as OCI artifacts, to a <strong>Micro‑Container Proxy (MCP)</strong> gateway, micro‑VM sandboxes, and a library of hardened distroless images, Docker is positioning itself as the &ldquo;Docker for AI&rdquo;.  Cloud Codes walks through each launch, highlights the engineering trade‑offs, and points out a critical security misstep that could erode developer trust.</p>
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
 			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/WMqD6nyF_0k?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
 		</div>
@@ -116,58 +127,58 @@
 <h2 id="detailed-topic-deepdive">Detailed Topic Deep‑Dive</h2>
 <h3 id="1-docker-model-runner">1. Docker Model Runner</h3>
 <p>Docker Model Runner treats an LLM as an OCI image under the <code>docker.io/ai</code> namespace.  The command syntax mirrors standard container execution:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Pull a model OCI artifact</span>
-</span></span><span style="display:flex;"><span>docker pull docker.io/ai/llama-2:7b
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># Run the model locally</span>
-</span></span><span style="display:flex;"><span>docker model run llama-2:7b --port <span style="color:#ae81ff">8080</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Pull a model OCI artifact</span>
+</span></span><span style="display:flex"><span>docker pull docker.io/ai/llama-2:7b
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># Run the model locally</span>
+</span></span><span style="display:flex"><span>docker model run llama-2:7b --port <span style="color:#ae81ff">8080</span>
 </span></span></code></pre></div><p>The <strong>models block</strong> in a <code>docker-compose.yml</code> file enables multi‑model orchestration:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">services</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">agent</span>:
-</span></span><span style="display:flex;"><span>    <span style="color:#f92672">image</span>: <span style="color:#ae81ff">my/agent:latest</span>
-</span></span><span style="display:flex;"><span>    <span style="color:#f92672">models</span>:
-</span></span><span style="display:flex;"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">llama-2</span>
-</span></span><span style="display:flex;"><span>        <span style="color:#f92672">image</span>: <span style="color:#ae81ff">docker.io/ai/llama-2:7b</span>
-</span></span><span style="display:flex;"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">embedding</span>
-</span></span><span style="display:flex;"><span>        <span style="color:#f92672">image</span>: <span style="color:#ae81ff">docker.io/ai/text-embedding:3.0</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-yaml" data-lang="yaml"><span style="display:flex"><span><span style="color:#f92672">services</span>:
+</span></span><span style="display:flex"><span>  <span style="color:#f92672">agent</span>:
+</span></span><span style="display:flex"><span>    <span style="color:#f92672">image</span>: <span style="color:#ae81ff">my/agent:latest</span>
+</span></span><span style="display:flex"><span>    <span style="color:#f92672">models</span>:
+</span></span><span style="display:flex"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">llama-2</span>
+</span></span><span style="display:flex"><span>        <span style="color:#f92672">image</span>: <span style="color:#ae81ff">docker.io/ai/llama-2:7b</span>
+</span></span><span style="display:flex"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">embedding</span>
+</span></span><span style="display:flex"><span>        <span style="color:#f92672">image</span>: <span style="color:#ae81ff">docker.io/ai/text-embedding:3.0</span>
 </span></span></code></pre></div><p>This design gives developers the same declarative workflow they already use for containers, simplifying version control, CI/CD, and scaling.</p>
 <h3 id="2-mcp-gateway--ruflo-vulnerability">2. MCP Gateway &amp; Ruflo Vulnerability</h3>
 <p>The <strong>Micro‑Container Proxy (MCP)</strong> acts as a side‑car that forwards API calls from an agent to external services.  Docker released a tool‑gateway pattern that abstracts credential handling and request routing.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Start the MCP server (default namespace: ruflo)</span>
-</span></span><span style="display:flex;"><span>docker mcp start --namespace ruflo
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Start the MCP server (default namespace: ruflo)</span>
+</span></span><span style="display:flex"><span>docker mcp start --namespace ruflo
 </span></span></code></pre></div><p>Unfortunately, the initial release exposed the MCP HTTP endpoint without authentication.  The <strong>Ruflo CVSS 10.0</strong> vulnerability allowed any unauthenticated caller to execute arbitrary shell commands on the host, a severe breach of the isolation model.</p>
 <p>Docker patched the issue within days, but the incident highlighted the risk of exposing internal gateways without proper auth layers.</p>
 <h3 id="3-sbx-microvm-sandboxes--yolo-mode">3. sbx MicroVM Sandboxes &amp; YOLO Mode</h3>
 <p>Docker’s <strong>sbx</strong> CLI launches a lightweight micro‑VM sandbox using a custom VMM that works across Apple Hypervisor, Windows Hypervisor Platform, and KVM.  It replaces the soft permission prompts of traditional containers with hard kernel boundaries.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Run Claude in a sandbox (YOLO mode skips interactive prompts)</span>
-</span></span><span style="display:flex;"><span>docker sbx run claude --yolo
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Run Claude in a sandbox (YOLO mode skips interactive prompts)</span>
+</span></span><span style="display:flex"><span>docker sbx run claude --yolo
 </span></span></code></pre></div><p>The custom VMM was built because <strong>Firecracker</strong> does not support macOS/Windows natively.  By writing their own monitor, Docker achieved cross‑platform parity but introduced a new code‑base to maintain.</p>
 <h3 id="4-hardened-distroless-images">4. Hardened Distroless Images</h3>
 <p>Docker open‑sourced <strong>1,000+ hardened distroless images</strong> that strip unnecessary binaries, reduce attack surface, and are signed with Notary v2.  They are free to pull from Docker Hub, providing a secure baseline for AI workloads.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Example of a hardened image for a Python inference service</span>
-</span></span><span style="display:flex;"><span>docker pull docker.io/ai/hardened-python:3.11-slim
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Example of a hardened image for a Python inference service</span>
+</span></span><span style="display:flex"><span>docker pull docker.io/ai/hardened-python:3.11-slim
 </span></span></code></pre></div><p>These images complement the Model Runner approach, ensuring that even custom model containers start from a minimal, vetted base.</p>
 <h2 id="code-snippets--examples">Code Snippets &amp; Examples</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Full workflow: pull model, start MCP, run sandbox, expose via Compose</span>
-</span></span><span style="display:flex;"><span>docker pull docker.io/ai/llama-2:7b
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>docker mcp start --namespace ruflo &amp;
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>docker sbx run llama-2 --yolo --port <span style="color:#ae81ff">8080</span> &amp;
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># docker-compose.yml</span>
-</span></span><span style="display:flex;"><span>services:
-</span></span><span style="display:flex;"><span>  ai-agent:
-</span></span><span style="display:flex;"><span>    image: my/agent:latest
-</span></span><span style="display:flex;"><span>    depends_on:
-</span></span><span style="display:flex;"><span>      - mcp
-</span></span><span style="display:flex;"><span>    ports:
-</span></span><span style="display:flex;"><span>      - <span style="color:#e6db74">&#34;8080:8080&#34;</span>
-</span></span><span style="display:flex;"><span>    environment:
-</span></span><span style="display:flex;"><span>      MCP_ENDPOINT: http://mcp:5000
-</span></span><span style="display:flex;"><span>  mcp:
-</span></span><span style="display:flex;"><span>    image: docker.io/ai/mcp:latest
-</span></span><span style="display:flex;"><span>    command: start --namespace ruflo
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Full workflow: pull model, start MCP, run sandbox, expose via Compose</span>
+</span></span><span style="display:flex"><span>docker pull docker.io/ai/llama-2:7b
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>docker mcp start --namespace ruflo &amp;
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>docker sbx run llama-2 --yolo --port <span style="color:#ae81ff">8080</span> &amp;
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># docker-compose.yml</span>
+</span></span><span style="display:flex"><span>services:
+</span></span><span style="display:flex"><span>  ai-agent:
+</span></span><span style="display:flex"><span>    image: my/agent:latest
+</span></span><span style="display:flex"><span>    depends_on:
+</span></span><span style="display:flex"><span>      - mcp
+</span></span><span style="display:flex"><span>    ports:
+</span></span><span style="display:flex"><span>      - <span style="color:#e6db74">&#34;8080:8080&#34;</span>
+</span></span><span style="display:flex"><span>    environment:
+</span></span><span style="display:flex"><span>      MCP_ENDPOINT: http://mcp:5000
+</span></span><span style="display:flex"><span>  mcp:
+</span></span><span style="display:flex"><span>    image: docker.io/ai/mcp:latest
+</span></span><span style="display:flex"><span>    command: start --namespace ruflo
 </span></span></code></pre></div><h2 id="key-quotes--speaker-insights">Key Quotes &amp; Speaker Insights</h2>
 <ul>
 <li><strong>&ldquo;Docker’s Model Runner is a game‑changer for reproducible AI, but you still need to trust the supply chain.&rdquo;</strong> – Cloud Codes</li>
@@ -178,28 +189,41 @@
 <p>Docker’s AI stack is technically sophisticated and brings container‑native ergonomics to LLM deployment.  However, the security misstep with MCP and the price‑increase backlash have created a trust gap.  For teams that prioritize reproducibility and cross‑platform sandboxing, Docker’s offering is compelling; for rapid prototyping and community support, Ollama remains the go‑to solution.</p>
 <p><strong>Further Reading</strong></p>
 <ul>
-<li>Docker Model Runner Docs: <a class="link" href="https://docs.docker.com/ai/model-runner/"  target="_blank" rel="noopener"
-    >https://docs.docker.com/ai/model-runner/</a></li>
-<li>Docker Sandbox Repository: <a class="link" href="https://github.com/docker/sandbox"  target="_blank" rel="noopener"
-    >https://github.com/docker/sandbox</a></li>
-<li>Ollama GitHub: <a class="link" href="https://github.com/ollama/ollama"  target="_blank" rel="noopener"
-    >https://github.com/ollama/ollama</a></li>
-<li>Wiz MCP Security Audit: <a class="link" href="https://www.wiz.io/blog"  target="_blank" rel="noopener"
-    >https://www.wiz.io/blog</a></li>
-<li>Ruflo Agent Framework: <a class="link" href="https://github.com/ruflo-ai/ruflo"  target="_blank" rel="noopener"
-    >https://github.com/ruflo-ai/ruflo</a></li>
+<li>Docker Model Runner Docs: <a href="https://docs.docker.com/ai/model-runner/">https://docs.docker.com/ai/model-runner/</a></li>
+<li>Docker Sandbox Repository: <a href="https://github.com/docker/sandbox">https://github.com/docker/sandbox</a></li>
+<li>Ollama GitHub: <a href="https://github.com/ollama/ollama">https://github.com/ollama/ollama</a></li>
+<li>Wiz MCP Security Audit: <a href="https://www.wiz.io/blog">https://www.wiz.io/blog</a></li>
+<li>Ruflo Agent Framework: <a href="https://github.com/ruflo-ai/ruflo">https://github.com/ruflo-ai/ruflo</a></li>
 </ul>
 <p>Stay tuned for more deep‑dives into emerging infrastructure patterns.</p>
+</div>
+      <footer class="article-end"><span>— Mišel Brzulović</span><a href="mailto:brzulovic@gmail.com">Discuss this article <i class="fa-solid fa-arrow-up-right"></i></a></footer>
+    </article>
+  </main><footer class="site-footer">
+  <div class="footer-brand"><span class="footer-mark">M.</span><span>© 2026 Mišel Brzulović · Hugo</span></div>
+  <div class="footer-links">
+    <a href="https://github.com/brzulovic" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/brzulovic" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:brzulovic@gmail.com">Email</a>
+    
+  </div>
+</footer>
+<elevenlabs-convai agent-id="agent_1701m23rmzm4eqv9jt2q9n3wf26d"></elevenlabs-convai><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async></script>
+<script src="/js/script.js"></script>
+<script src="/js/github-widget.js" defer></script>
 
-            </div>
-        </article>
-
-        <footer class="mt-12 text-center text-xs opacity-40">
-            © 2026 Mišel Brzulović | Built with Hugo
-        </footer>
-    </div>
-
-    <script src="/js/script.js"></script>
-</body>
-
-</html>
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-QWF89PPK9S"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-QWF89PPK9S');
+        }
+      </script>
+</body></html>

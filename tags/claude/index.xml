@@ -5,9 +5,10 @@
     <link>/tags/claude/</link>
     <description>Recent content in Claude on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Mon, 05 Oct 2026 11:00:44 +0000</lastBuildDate>
     <atom:link href="/tags/claude/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -29,10 +30,10 @@
 </ul>
 <h3 id="le-rôle-du-fichier-claudemd">Le rôle du fichier CLAUDE.md</h3>
 <p>Ce fichier est le système nerveux de votre second cerveau. Placé à la racine, il indique à l&rsquo;agent comment interpréter votre structure. Si vous utilisez <em>Claude Code</em>, ce fichier est automatiquement chargé dans le prompt système.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span># Guide de navigation
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> @MEMORY.md : Contexte global
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> @projects/ : Projets actifs
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> @notes/ : Base de connaissances
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-markdown" data-lang="markdown"><span style="display:flex"><span># Guide de navigation
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">-</span> @MEMORY.md : Contexte global
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">-</span> @projects/ : Projets actifs
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">-</span> @notes/ : Base de connaissances
 </span></span></code></pre></div><h2 id="-english-version">🇬🇧 English Version</h2>
 <p>Building a &ldquo;second brain&rdquo; doesn&rsquo;t require complex software. It is simply a collection of flat .md files organized in folders, managed by a single <code>CLAUDE.md</code> index file that acts as a compass for your AI agent.</p>
 <h3 id="the-principle-flat-files-over-apps">The Principle: Flat Files Over Apps</h3>
@@ -47,10 +48,10 @@
 <p>This file is the nervous system of your setup. It tells the agent how to navigate your files. By using <code>CLAUDE.md</code> at the root, tools like <em>Claude Code</em> automatically ingest your custom instructions and context on startup.</p>
 <h3 id="pro-tip-leveraging--connections">Pro-Tip: Leveraging @-Connections</h3>
 <p>Reference your core files directly in the index using <code>@</code> paths to ensure the agent keeps your critical context in its active memory.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span># Knowledge Map
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Refer to @MEMORY.md for core principles.
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Projects are located in @projects/.
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Always check @decisions.md before concluding a task.
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-markdown" data-lang="markdown"><span style="display:flex"><span># Knowledge Map
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">-</span> Refer to @MEMORY.md for core principles.
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">-</span> Projects are located in @projects/.
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">-</span> Always check @decisions.md before concluding a task.
 </span></span></code></pre></div>]]></content:encoded>
     </item>
   </channel>

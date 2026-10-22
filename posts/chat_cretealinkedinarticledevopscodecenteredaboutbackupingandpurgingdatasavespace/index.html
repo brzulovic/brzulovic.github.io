@@ -1,40 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <title> · Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <meta name="description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
+  <meta name="author" content="Mišel Brzulović">
+  <meta name="theme-color" content="#080d18">
+  <link rel="canonical" href="/posts/chat_cretealinkedinarticledevopscodecenteredaboutbackupingandpurgingdatasavespace/">
+  
+  <meta property="og:image" content="/img/miselmipoivre.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="">
+  <meta property="og:description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
+  <meta property="og:url" content="/posts/chat_cretealinkedinarticledevopscodecenteredaboutbackupingandpurgingdatasavespace/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
-
-
-<body class="bg-gray-900 text-white min-h-screen">
-    
-    <div class="bg-animation" id="bgAnimation"></div>
-
-    
-    <div class="container mx-auto px-4 py-12 max-w">
-        
-        <a href="/"
-            class="inline-flex items-center text-sm opacity-60 hover:opacity-100 transition-opacity mb-8">
-            <i class="fas fa-arrow-left mr-2"></i> Back to Linktree
-        </a>
-
-        <article class="bg-white bg-opacity-5 backdrop-blur-lg rounded-3xl p-8 border border-white border-opacity-10">
-            <header class="mb-8">
-                <h1 class="text-4xl font-bold mb-4"></h1>
-                <div class="flex items-center text-sm opacity-60 space-x-4">
-                    <span><i class="far fa-calendar-alt mr-2"></i>January 1, 0001</span>
-                    <span><i class="far fa-clock mr-2"></i>4 min read</span>
-                </div>
-                
-            </header>
-
-            <div
-                class="prose prose-invert max-w-none prose-h2:text-2xl prose-h3:text-xl prose-a:text-blue-400 hover:prose-a:underline">
-                <p><strong>💡 Optimiser le stockage : Stratégies de backup et de purge pour les équipes DevOps 🚀</strong></p>
+<body>
+  <div class="ambient ambient-one"></div><header class="site-header">
+  <a class="brand" href="/" aria-label="Mišel Brzulović — home">
+    <span class="brand-mark">M<span>.</span></span>
+    <span class="brand-name">MIŠEL <span>BRZULOVIĆ</span></span>
+  </a>
+  <nav class="main-nav" aria-label="Primary navigation">
+    <a href="/#expertise">Expertise</a>
+    <a href="/#about">About</a>
+    <a href="/posts/">Blog</a>
+    <a href="/pdf/cv_brzulovic_2026.pdf" target="_blank" rel="noopener">CV <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    <a href="/miselbrzulovic-dct-fr">Skills dossier — French</a><a href="/miselbrzulovic-dct-en">Skills dossier — English</a>
+  </nav>
+  <div class="language-switch" aria-label="Language">
+    <a href="/posts/chat_cretealinkedinarticledevopscodecenteredaboutbackupingandpurgingdatasavespace/" lang="en">EN</a>
+  </div>
+</header>
+  <main class="shell article-shell">
+    <a class="back-link" href="/posts/"><i class="fa-solid fa-arrow-left"></i> Back</a>
+    <article class="article">
+      <header class="article-header"><span class="section-kicker">POSTS / 0001-01-01</span><h1></h1><div class="article-meta"><span><i class="fa-regular fa-clock"></i> 4 min read</span></div></header>
+      <aside class="toc"><div class="toc-title">On this page</div><nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#-pourquoi-parler-de-backup--purge">🎯 Pourquoi parler de backup &amp; purge ?</a></li>
+      </ul>
+    </li>
+    <li><a href="#-1-sauvegarde-fiable-le-golden-copy-automatisé">📦 1. Sauvegarde fiable : le “golden copy” automatisé</a>
+      <ul>
+        <li><a href="#script-minimal-bashrestic">Script minimal (Bash + restic) :</a></li>
+      </ul>
+    </li>
+    <li><a href="#-2-purge-intelligente-libérer-de-lespace-sans-perdre-dinformation">🧹 2. Purge intelligente : libérer de l’espace sans perdre d’information</a>
+      <ul>
+        <li><a href="#21-lifecycle-policies-s3-azure-gcs">2.1. Lifecycle policies (S3, Azure, GCS)</a></li>
+        <li><a href="#22-logs--métriques">2.2. Logs &amp; métriques</a></li>
+        <li><a href="#23-artefacts-de-cicd">2.3. Artefacts de CI/CD</a></li>
+        <li><a href="#24-base-de-données">2.4. Base de données</a></li>
+      </ul>
+    </li>
+    <li><a href="#-3-monitoring--alerting-être-sûr-de-ne-rien-perdre">📈 3. Monitoring &amp; alerting : être sûr de ne rien perdre</a></li>
+    <li><a href="#-4-mise-en-place-rapide-playbook-5minutes">🛠️ 4. Mise en place rapide (Playbook 5 minutes)</a></li>
+    <li><a href="#-5-checklist-finale">✅ 5. Checklist finale</a>
+      <ul>
+        <li><a href="#-conclusion">🎉 Conclusion</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></aside>
+      <div class="prose"><p><strong>💡 Optimiser le stockage : Stratégies de backup et de purge pour les équipes DevOps 🚀</strong></p>
 <hr>
 <h3 id="-pourquoi-parler-de-backup--purge">🎯 Pourquoi parler de backup &amp; purge ?</h3>
 <p>Dans un environnement DevOps, le volume de données générées (logs, artefacts, snapshots, bases de données …) explose rapidement.<br>
@@ -89,31 +126,31 @@ Un stockage mal géré entraîne :</p>
 	</tbody>
 </table>
 <h3 id="script-minimal-bashrestic">Script minimal (Bash + restic) :</h3>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e">#!/usr/bin/env bash
-</span></span></span><span style="display:flex;"><span>set -euo pipefail
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># Variables</span>
-</span></span><span style="display:flex;"><span>BACKUP_DIR<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;/var/www/myapp&#34;</span>
-</span></span><span style="display:flex;"><span>REPO<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;s3:s3.amazonaws.com/mybucket/backups&#34;</span>
-</span></span><span style="display:flex;"><span>PASSWORD<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;superSecretPass&#34;</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>export RESTIC_PASSWORD<span style="color:#f92672">=</span>$PASSWORD
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 1️⃣ Init repository (à faire une fois)</span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># restic init -r $REPO</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 2️⃣ Snapshot</span>
-</span></span><span style="display:flex;"><span>restic -r $REPO backup $BACKUP_DIR <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --exclude<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;*.log&#34;</span> <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --exclude<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;cache/**&#34;</span> <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --exclude<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;node_modules/**&#34;</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 3️⃣ Forget + prune (conserver 7 derniers quotidiens, 4 hebdos, 12 mensuels)</span>
-</span></span><span style="display:flex;"><span>restic -r $REPO forget <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --keep-daily <span style="color:#ae81ff">7</span> <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --keep-weekly <span style="color:#ae81ff">4</span> <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --keep-monthly <span style="color:#ae81ff">12</span> <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --prune
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e">#!/usr/bin/env bash
+</span></span></span><span style="display:flex"><span>set -euo pipefail
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># Variables</span>
+</span></span><span style="display:flex"><span>BACKUP_DIR<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;/var/www/myapp&#34;</span>
+</span></span><span style="display:flex"><span>REPO<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;s3:s3.amazonaws.com/mybucket/backups&#34;</span>
+</span></span><span style="display:flex"><span>PASSWORD<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;superSecretPass&#34;</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>export RESTIC_PASSWORD<span style="color:#f92672">=</span>$PASSWORD
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># 1️⃣ Init repository (à faire une fois)</span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># restic init -r $REPO</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># 2️⃣ Snapshot</span>
+</span></span><span style="display:flex"><span>restic -r $REPO backup $BACKUP_DIR <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --exclude<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;*.log&#34;</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --exclude<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;cache/**&#34;</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --exclude<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;node_modules/**&#34;</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># 3️⃣ Forget + prune (conserver 7 derniers quotidiens, 4 hebdos, 12 mensuels)</span>
+</span></span><span style="display:flex"><span>restic -r $REPO forget <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --keep-daily <span style="color:#ae81ff">7</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --keep-weekly <span style="color:#ae81ff">4</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --keep-monthly <span style="color:#ae81ff">12</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --prune
 </span></span></code></pre></div><blockquote>
 <p><strong>Astuce</strong> : intégrez ce script dans votre pipeline CI pour que chaque version tagged déclenche un backup automatisé.</p>
 </blockquote>
@@ -146,17 +183,17 @@ Un stockage mal géré entraîne :</p>
 			</tr>
 	</tbody>
 </table>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span>{
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">&#34;Rules&#34;</span>: [
-</span></span><span style="display:flex;"><span>    {
-</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;ID&#34;</span>: <span style="color:#e6db74">&#34;ArchiveOldBackups&#34;</span>,
-</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;Status&#34;</span>: <span style="color:#e6db74">&#34;Enabled&#34;</span>,
-</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;Filter&#34;</span>: { <span style="color:#f92672">&#34;Prefix&#34;</span>: <span style="color:#e6db74">&#34;backups/&#34;</span> },
-</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;Transitions&#34;</span>: [{ <span style="color:#f92672">&#34;Days&#34;</span>: <span style="color:#ae81ff">30</span>, <span style="color:#f92672">&#34;StorageClass&#34;</span>: <span style="color:#e6db74">&#34;GLACIER&#34;</span> }],
-</span></span><span style="display:flex;"><span>      <span style="color:#f92672">&#34;Expiration&#34;</span>: { <span style="color:#f92672">&#34;Days&#34;</span>: <span style="color:#ae81ff">365</span> }
-</span></span><span style="display:flex;"><span>    }
-</span></span><span style="display:flex;"><span>  ]
-</span></span><span style="display:flex;"><span>}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-json" data-lang="json"><span style="display:flex"><span>{
+</span></span><span style="display:flex"><span>  <span style="color:#f92672">&#34;Rules&#34;</span>: [
+</span></span><span style="display:flex"><span>    {
+</span></span><span style="display:flex"><span>      <span style="color:#f92672">&#34;ID&#34;</span>: <span style="color:#e6db74">&#34;ArchiveOldBackups&#34;</span>,
+</span></span><span style="display:flex"><span>      <span style="color:#f92672">&#34;Status&#34;</span>: <span style="color:#e6db74">&#34;Enabled&#34;</span>,
+</span></span><span style="display:flex"><span>      <span style="color:#f92672">&#34;Filter&#34;</span>: { <span style="color:#f92672">&#34;Prefix&#34;</span>: <span style="color:#e6db74">&#34;backups/&#34;</span> },
+</span></span><span style="display:flex"><span>      <span style="color:#f92672">&#34;Transitions&#34;</span>: [{ <span style="color:#f92672">&#34;Days&#34;</span>: <span style="color:#ae81ff">30</span>, <span style="color:#f92672">&#34;StorageClass&#34;</span>: <span style="color:#e6db74">&#34;GLACIER&#34;</span> }],
+</span></span><span style="display:flex"><span>      <span style="color:#f92672">&#34;Expiration&#34;</span>: { <span style="color:#f92672">&#34;Days&#34;</span>: <span style="color:#ae81ff">365</span> }
+</span></span><span style="display:flex"><span>    }
+</span></span><span style="display:flex"><span>  ]
+</span></span><span style="display:flex"><span>}
 </span></span></code></pre></div><h3 id="22-logs--métriques">2.2. Logs &amp; métriques</h3>
 <ul>
 <li><strong>Rotations log</strong> : <code>logrotate</code> avec <code>compress</code> + <code>maxage 30</code>.</li>
@@ -242,16 +279,34 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
     </div>
 </div>
 
+</div>
+      <footer class="article-end"><span>— Mišel Brzulović</span><a href="mailto:brzulovic@gmail.com">Discuss this article <i class="fa-solid fa-arrow-up-right"></i></a></footer>
+    </article>
+  </main><footer class="site-footer">
+  <div class="footer-brand"><span class="footer-mark">M.</span><span>© 2026 Mišel Brzulović · Hugo</span></div>
+  <div class="footer-links">
+    <a href="https://github.com/brzulovic" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/brzulovic" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:brzulovic@gmail.com">Email</a>
+    
+  </div>
+</footer>
+<elevenlabs-convai agent-id="agent_1701m23rmzm4eqv9jt2q9n3wf26d"></elevenlabs-convai><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async></script>
+<script src="/js/script.js"></script>
+<script src="/js/github-widget.js" defer></script>
 
-            </div>
-        </article>
-
-        <footer class="mt-12 text-center text-xs opacity-40">
-            © 2026 Mišel Brzulović | Built with Hugo
-        </footer>
-    </div>
-
-    <script src="/js/script.js"></script>
-</body>
-
-</html>
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-QWF89PPK9S"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-QWF89PPK9S');
+        }
+      </script>
+</body></html>

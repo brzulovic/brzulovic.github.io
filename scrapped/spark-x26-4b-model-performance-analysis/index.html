@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ce modèle d&#39;IA 4B surpasse les modèles 12B ? / Can This 4B AI Outperform 12B Models? · Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <meta name="description" content="Une analyse technique de Spark-X2.6-4B, un modèle d&#39;IA compact capable de surpasser ses concurrents plus larges.">
+  <meta name="author" content="Mišel Brzulović">
+  <meta name="theme-color" content="#080d18">
+  <link rel="canonical" href="/scrapped/spark-x26-4b-model-performance-analysis/">
+  
+  <meta property="og:image" content="/img/miselmipoivre.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Ce modèle d&#39;IA 4B surpasse les modèles 12B ? / Can This 4B AI Outperform 12B Models?">
+  <meta property="og:description" content="Une analyse technique de Spark-X2.6-4B, un modèle d&#39;IA compact capable de surpasser ses concurrents plus larges.">
+  <meta property="og:url" content="/scrapped/spark-x26-4b-model-performance-analysis/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><header class="site-header">
+  <a class="brand" href="/" aria-label="Mišel Brzulović — home">
+    <span class="brand-mark">M<span>.</span></span>
+    <span class="brand-name">MIŠEL <span>BRZULOVIĆ</span></span>
+  </a>
+  <nav class="main-nav" aria-label="Primary navigation">
+    <a href="/#expertise">Expertise</a>
+    <a href="/#about">About</a>
+    <a href="/posts/">Blog</a>
+    <a href="/pdf/cv_brzulovic_2026.pdf" target="_blank" rel="noopener">CV <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    <a href="/miselbrzulovic-dct-fr">Skills dossier — French</a><a href="/miselbrzulovic-dct-en">Skills dossier — English</a>
+  </nav>
+  <div class="language-switch" aria-label="Language">
+    <a href="/scrapped/spark-x26-4b-model-performance-analysis/" lang="en">EN</a>
+  </div>
+</header>
+  <main class="shell article-shell">
+    <a class="back-link" href="/scrapped/"><i class="fa-solid fa-arrow-left"></i> Back</a>
+    <article class="article">
+      <header class="article-header"><span class="section-kicker">SCRAPPED / 2026-11-20</span><h1>Ce modèle d&#39;IA 4B surpasse les modèles 12B ? / Can This 4B AI Outperform 12B Models?</h1><p class="article-description">Une analyse technique de Spark-X2.6-4B, un modèle d&#39;IA compact capable de surpasser ses concurrents plus larges.</p><div class="article-meta"><span><i class="fa-regular fa-clock"></i> 2 min read</span><span class="tag-list"><a href="/tags/llm/">#LLM</a><a href="/tags/localai/">#LocalAI</a><a href="/tags/sparkx26/">#SparkX26</a><a href="/tags/generativeai/">#GenerativeAI</a><a href="/tags/codingagents/">#CodingAgents</a></span></div></header>
+      <aside class="toc"><div class="toc-title">On this page</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#-version-française">🇫🇷 Version Française</a>
+      <ul>
+        <li><a href="#résumé-et-points-clés">Résumé et Points Clés</a></li>
+        <li><a href="#chronologie-des-moments-forts">Chronologie des moments forts</a></li>
+        <li><a href="#analyse-approfondie">Analyse approfondie</a></li>
+      </ul>
+    </li>
+    <li><a href="#-english-version">🇬🇧 English Version</a>
+      <ul>
+        <li><a href="#executive-summary--key-takeaways">Executive Summary &amp; Key Takeaways</a></li>
+        <li><a href="#timestamped-chapter-breakdown">Timestamped Chapter Breakdown</a></li>
+        <li><a href="#detailed-topic-deep-dive">Detailed Topic Deep-Dive</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></aside>
+      <div class="prose"><h2 id="-version-française">🇫🇷 Version Française</h2>
+<p>Le monde de l&rsquo;IA locale est en pleine ébullition, et le nouveau modèle Spark-X2.6-4B redéfinit les attentes pour les petits modèles linguistiques. Avec seulement 4 milliards de paramètres, il propose une architecture capable de rivaliser avec des modèles bien plus lourds.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/07pH9bWO9bw?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h3 id="résumé-et-points-clés">Résumé et Points Clés</h3>
+<ul>
+<li><strong>Efficacité extrême :</strong> Surpasse des modèles de 12B sur des tâches de codage spécifiques.</li>
+<li><strong>Contexte étendu :</strong> Prend en charge une fenêtre de contexte de 1 million de jetons.</li>
+<li><strong>Modes de pensée :</strong> Inclut des fonctionnalités de réflexion adaptables pour améliorer la précision.</li>
+<li><strong>Déploiement local :</strong> Optimisé pour une exécution fluide sur du matériel grand public.</li>
+</ul>
+<h3 id="chronologie-des-moments-forts">Chronologie des moments forts</h3>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=07pH9bWO9bw&amp;t=0s">00:00</a> : Introduction à l&rsquo;architecture compacte de Spark-X2.6.</li>
+<li><a href="https://www.youtube.com/watch?v=07pH9bWO9bw&amp;t=15s">00:15</a> : Comparaison des performances avec les modèles 12B.</li>
+</ul>
+<h3 id="analyse-approfondie">Analyse approfondie</h3>
+<p>Le passage aux petits modèles (Small Language Models) marque un tournant. Spark-X2.6-4B utilise une distillation poussée et une optimisation des poids pour maintenir une intelligence de raisonnement malgré une empreinte mémoire réduite. Sa capacité à gérer 1 million de jetons est particulièrement impressionnante pour un modèle de cette taille.</p>
+<h2 id="-english-version">🇬🇧 English Version</h2>
+<p>The landscape of local AI is shifting, and the new Spark-X2.6-4B model is redefining expectations for small language models. With only 4 billion parameters, it presents an architecture capable of competing with significantly heavier models.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/07pH9bWO9bw?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h3 id="executive-summary--key-takeaways">Executive Summary &amp; Key Takeaways</h3>
+<ul>
+<li><strong>Extreme Efficiency:</strong> Outperforms 12B models in specific coding and agentic tasks.</li>
+<li><strong>Massive Context:</strong> Supports a 1-million-token context window.</li>
+<li><strong>Thinking Modes:</strong> Features adjustable reasoning paths for improved accuracy.</li>
+<li><strong>Local Deployment:</strong> Optimized for smooth execution on standard consumer hardware.</li>
+</ul>
+<h3 id="timestamped-chapter-breakdown">Timestamped Chapter Breakdown</h3>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=07pH9bWO9bw&amp;t=0s">00:00</a> : Introduction to the Spark-X2.6 compact architecture.</li>
+<li><a href="https://www.youtube.com/watch?v=07pH9bWO9bw&amp;t=15s">00:15</a> : Performance benchmarks against 12B alternatives.</li>
+</ul>
+<h3 id="detailed-topic-deep-dive">Detailed Topic Deep-Dive</h3>
+<p>The shift toward Small Language Models (SLMs) represents a major turning point. Spark-X2.6-4B leverages advanced weight optimization to maintain high reasoning intelligence despite its reduced memory footprint. Its support for a 1-million-token context is particularly ground-breaking for a model in this weight class.</p>
+<h3 id="conclusion">Conclusion</h3>
+<p>Spark-X2.6-4B proves that parameter count is not the sole indicator of power. For developers looking to run agents locally, this model offers a compelling, lightweight solution.</p>
+</div>
+      <footer class="article-end"><span>— Mišel Brzulović</span><a href="mailto:brzulovic@gmail.com">Discuss this article <i class="fa-solid fa-arrow-up-right"></i></a></footer>
+    </article>
+  </main><footer class="site-footer">
+  <div class="footer-brand"><span class="footer-mark">M.</span><span>© 2026 Mišel Brzulović · Hugo</span></div>
+  <div class="footer-links">
+    <a href="https://github.com/brzulovic" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/brzulovic" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:brzulovic@gmail.com">Email</a>
+    
+  </div>
+</footer>
+<elevenlabs-convai agent-id="agent_1701m23rmzm4eqv9jt2q9n3wf26d"></elevenlabs-convai><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async></script>
+<script src="/js/script.js"></script>
+<script src="/js/github-widget.js" defer></script>
+
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-QWF89PPK9S"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-QWF89PPK9S');
+        }
+      </script>
+</body></html>

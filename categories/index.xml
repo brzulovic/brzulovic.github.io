@@ -5,16 +5,177 @@
     <link>/categories/</link>
     <description>Recent content in Categories on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
-    <lastBuildDate>Mon, 05 Oct 2026 11:00:44 +0000</lastBuildDate>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Thu, 03 Dec 2026 13:52:14 +0000</lastBuildDate>
     <atom:link href="/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Automatisation</title>
+      <link>/categories/automatisation/</link>
+      <pubDate>Thu, 03 Dec 2026 13:52:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/automatisation/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Intelligence Artificielle</title>
+      <link>/categories/intelligence-artificielle/</link>
+      <pubDate>Thu, 03 Dec 2026 13:52:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/intelligence-artificielle/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Transcripts</title>
+      <link>/categories/transcripts/</link>
+      <pubDate>Thu, 03 Dec 2026 13:51:10 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/transcripts/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Machine Learning</title>
+      <link>/categories/machine-learning/</link>
+      <pubDate>Thu, 03 Dec 2026 10:14:18 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/machine-learning/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloud Computing</title>
+      <link>/categories/cloud-computing/</link>
+      <pubDate>Thu, 03 Dec 2026 10:11:07 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/cloud-computing/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Automation</title>
+      <link>/categories/ai-automation/</link>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/ai-automation/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude Code</title>
+      <link>/categories/claude-code/</link>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/claude-code/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Developer Tools</title>
+      <link>/categories/developer-tools/</link>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/developer-tools/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Web Development</title>
+      <link>/categories/web-development/</link>
+      <pubDate>Wed, 02 Dec 2026 14:16:23 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/web-development/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Développement Web</title>
+      <link>/categories/d%C3%A9veloppement-web/</link>
+      <pubDate>Wed, 02 Dec 2026 14:15:57 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/d%C3%A9veloppement-web/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Outils Dev</title>
+      <link>/categories/outils-dev/</link>
+      <pubDate>Wed, 02 Dec 2026 14:15:57 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/outils-dev/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Productivité</title>
+      <link>/categories/productivit%C3%A9/</link>
+      <pubDate>Wed, 02 Dec 2026 14:15:57 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/productivit%C3%A9/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Linux</title>
+      <link>/categories/linux/</link>
+      <pubDate>Wed, 02 Dec 2026 14:06:52 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/linux/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>WebAssembly</title>
+      <link>/categories/webassembly/</link>
+      <pubDate>Wed, 02 Dec 2026 14:06:52 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/webassembly/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Développement</title>
+      <link>/categories/d%C3%A9veloppement/</link>
+      <pubDate>Wed, 02 Dec 2026 14:06:19 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/d%C3%A9veloppement/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Technologie</title>
+      <link>/categories/technologie/</link>
+      <pubDate>Wed, 02 Dec 2026 13:58:07 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/technologie/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Hardware &amp; Optimisation</title>
+      <link>/categories/hardware--optimisation/</link>
+      <pubDate>Mon, 30 Nov 2026 10:39:12 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/hardware--optimisation/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Sécurité</title>
+      <link>/categories/s%C3%A9curit%C3%A9/</link>
+      <pubDate>Mon, 30 Nov 2026 10:33:10 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/s%C3%A9curit%C3%A9/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
     <item>
       <title>Artificial Intelligence</title>
       <link>/categories/artificial-intelligence/</link>
-      <pubDate>Mon, 05 Oct 2026 11:00:44 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <pubDate>Sun, 29 Nov 2026 17:41:14 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/categories/artificial-intelligence/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Tech News</title>
+      <link>/categories/tech-news/</link>
+      <pubDate>Sun, 29 Nov 2026 17:41:14 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/tech-news/</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>Open Source</title>
+      <link>/categories/open-source/</link>
+      <pubDate>Fri, 20 Nov 2026 12:00:33 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/categories/open-source/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
@@ -27,26 +188,10 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>Intelligence Artificielle</title>
-      <link>/categories/intelligence-artificielle/</link>
-      <pubDate>Fri, 11 Sep 2026 15:35:15 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/categories/intelligence-artificielle/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
       <title>No-Code</title>
       <link>/categories/no-code/</link>
       <pubDate>Fri, 11 Sep 2026 15:35:15 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/categories/no-code/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>Productivité</title>
-      <link>/categories/productivit%C3%A9/</link>
-      <pubDate>Thu, 10 Sep 2026 01:31:36 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/categories/productivit%C3%A9/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
@@ -115,22 +260,6 @@
       <content:encoded><![CDATA[]]></content:encoded>
     </item>
     <item>
-      <title>Machine Learning</title>
-      <link>/categories/machine-learning/</link>
-      <pubDate>Sun, 23 Aug 2026 13:21:39 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/categories/machine-learning/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>Open Source</title>
-      <link>/categories/open-source/</link>
-      <pubDate>Sun, 23 Aug 2026 13:21:39 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/categories/open-source/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
       <title>Development</title>
       <link>/categories/development/</link>
       <pubDate>Sun, 23 Aug 2026 09:11:46 +0000</pubDate><author>brzulovic@gmail.com</author>
@@ -151,14 +280,6 @@
       <link>/categories/development-tools/</link>
       <pubDate>Sun, 23 Aug 2026 00:05:46 +0000</pubDate><author>brzulovic@gmail.com</author>
       <guid>/categories/development-tools/</guid>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-    </item>
-    <item>
-      <title>Developer Tools</title>
-      <link>/categories/developer-tools/</link>
-      <pubDate>Sun, 23 Aug 2026 00:02:43 +0000</pubDate><author>brzulovic@gmail.com</author>
-      <guid>/categories/developer-tools/</guid>
       <description></description>
       <content:encoded><![CDATA[]]></content:encoded>
     </item>

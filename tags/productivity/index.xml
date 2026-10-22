@@ -5,9 +5,10 @@
     <link>/tags/productivity/</link>
     <description>Recent content in Productivity on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Fri, 11 Sep 2026 15:35:15 +0000</lastBuildDate>
     <atom:link href="/tags/productivity/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -121,26 +122,26 @@
 	</tbody>
 </table>
 <h4 id="exemple-de-script-de-déclenchement-dun-agent-n8n--nodejs">Exemple de Script de Déclenchement d&rsquo;un Agent (n8n / Node.js)</h4>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-typescript" data-lang="typescript"><span style="display:flex;"><span><span style="color:#66d9ef">import</span> <span style="color:#a6e22e">axios</span> <span style="color:#66d9ef">from</span> <span style="color:#e6db74">&#39;axios&#39;</span>;
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">AgentPayload</span> {
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">leadEmail</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">inquiryText</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">urgencyScore</span>: <span style="color:#66d9ef">number</span>;
-</span></span><span style="display:flex;"><span>}
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">async</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">dispatchAIAgent</span>(<span style="color:#a6e22e">payload</span>: <span style="color:#66d9ef">AgentPayload</span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">Promise</span>&lt;<span style="color:#f92672">void</span>&gt; {
-</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">webhookUrl</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;https://n8n.instance.internal/webhook/ai-agent-triage&#39;</span>;
-</span></span><span style="display:flex;"><span>  
-</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">response</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">axios</span>.<span style="color:#a6e22e">post</span>(<span style="color:#a6e22e">webhookUrl</span>, {
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">email</span>: <span style="color:#66d9ef">payload.leadEmail</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">query</span>: <span style="color:#66d9ef">payload.inquiryText</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">score</span>: <span style="color:#66d9ef">payload.urgencyScore</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">timestamp</span>: <span style="color:#66d9ef">new</span> Date().<span style="color:#a6e22e">toISOString</span>()
-</span></span><span style="display:flex;"><span>  });
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">`[Agent Triggered] Status: </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">response</span>.<span style="color:#a6e22e">status</span><span style="color:#e6db74">}</span><span style="color:#e6db74"> - ID: </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">response</span>.<span style="color:#a6e22e">data</span>.<span style="color:#a6e22e">executionId</span><span style="color:#e6db74">}</span><span style="color:#e6db74">`</span>);
-</span></span><span style="display:flex;"><span>}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-typescript" data-lang="typescript"><span style="display:flex"><span><span style="color:#66d9ef">import</span> <span style="color:#a6e22e">axios</span> <span style="color:#66d9ef">from</span> <span style="color:#e6db74">&#39;axios&#39;</span>;
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">AgentPayload</span> {
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">leadEmail</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">inquiryText</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">urgencyScore</span>: <span style="color:#66d9ef">number</span>;
+</span></span><span style="display:flex"><span>}
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">async</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">dispatchAIAgent</span>(<span style="color:#a6e22e">payload</span>: <span style="color:#66d9ef">AgentPayload</span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">Promise</span><span style="color:#f92672">&lt;</span><span style="color:#66d9ef">void</span><span style="color:#f92672">&gt;</span> {
+</span></span><span style="display:flex"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">webhookUrl</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;https://n8n.instance.internal/webhook/ai-agent-triage&#39;</span>;
+</span></span><span style="display:flex"><span>  
+</span></span><span style="display:flex"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">response</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">axios</span>.<span style="color:#a6e22e">post</span>(<span style="color:#a6e22e">webhookUrl</span>, {
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">email</span>: <span style="color:#66d9ef">payload.leadEmail</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">query</span>: <span style="color:#66d9ef">payload.inquiryText</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">score</span>: <span style="color:#66d9ef">payload.urgencyScore</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">timestamp</span>: <span style="color:#66d9ef">new</span> Date().<span style="color:#a6e22e">toISOString</span>()
+</span></span><span style="display:flex"><span>  });
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">`[Agent Triggered] Status: </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">response</span>.<span style="color:#a6e22e">status</span><span style="color:#e6db74">}</span><span style="color:#e6db74"> - ID: </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">response</span>.<span style="color:#a6e22e">data</span>.<span style="color:#a6e22e">executionId</span><span style="color:#e6db74">}</span><span style="color:#e6db74">`</span>);
+</span></span><span style="display:flex"><span>}
 </span></span></code></pre></div><h3 id="citations-marquantes--philosophie">Citations Marquantes &amp; Philosophie</h3>
 <blockquote>
 <p><em>&ldquo;L&rsquo;IA ne va pas remplacer les humains, mais les professionnels qui maîtrisent l&rsquo;orchestration des agents IA remplaceront tous ceux qui l&rsquo;ignorent.&rdquo;</em> — Francis, Alegria Group</p>
@@ -199,26 +200,26 @@
 	</tbody>
 </table>
 <h4 id="example-automation-webhook-dispatcher">Example Automation Webhook Dispatcher</h4>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-typescript" data-lang="typescript"><span style="display:flex;"><span><span style="color:#66d9ef">import</span> <span style="color:#a6e22e">axios</span> <span style="color:#66d9ef">from</span> <span style="color:#e6db74">&#39;axios&#39;</span>;
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">AgentPayload</span> {
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">leadEmail</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">inquiryText</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">urgencyScore</span>: <span style="color:#66d9ef">number</span>;
-</span></span><span style="display:flex;"><span>}
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">async</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">dispatchAIAgent</span>(<span style="color:#a6e22e">payload</span>: <span style="color:#66d9ef">AgentPayload</span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">Promise</span>&lt;<span style="color:#f92672">void</span>&gt; {
-</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">webhookUrl</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;https://n8n.instance.internal/webhook/ai-agent-triage&#39;</span>;
-</span></span><span style="display:flex;"><span>  
-</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">response</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">axios</span>.<span style="color:#a6e22e">post</span>(<span style="color:#a6e22e">webhookUrl</span>, {
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">email</span>: <span style="color:#66d9ef">payload.leadEmail</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">query</span>: <span style="color:#66d9ef">payload.inquiryText</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">score</span>: <span style="color:#66d9ef">payload.urgencyScore</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">timestamp</span>: <span style="color:#66d9ef">new</span> Date().<span style="color:#a6e22e">toISOString</span>()
-</span></span><span style="display:flex;"><span>  });
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">`[Agent Triggered] Status: </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">response</span>.<span style="color:#a6e22e">status</span><span style="color:#e6db74">}</span><span style="color:#e6db74"> - ID: </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">response</span>.<span style="color:#a6e22e">data</span>.<span style="color:#a6e22e">executionId</span><span style="color:#e6db74">}</span><span style="color:#e6db74">`</span>);
-</span></span><span style="display:flex;"><span>}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-typescript" data-lang="typescript"><span style="display:flex"><span><span style="color:#66d9ef">import</span> <span style="color:#a6e22e">axios</span> <span style="color:#66d9ef">from</span> <span style="color:#e6db74">&#39;axios&#39;</span>;
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">AgentPayload</span> {
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">leadEmail</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">inquiryText</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">urgencyScore</span>: <span style="color:#66d9ef">number</span>;
+</span></span><span style="display:flex"><span>}
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">async</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">dispatchAIAgent</span>(<span style="color:#a6e22e">payload</span>: <span style="color:#66d9ef">AgentPayload</span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">Promise</span><span style="color:#f92672">&lt;</span><span style="color:#66d9ef">void</span><span style="color:#f92672">&gt;</span> {
+</span></span><span style="display:flex"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">webhookUrl</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;https://n8n.instance.internal/webhook/ai-agent-triage&#39;</span>;
+</span></span><span style="display:flex"><span>  
+</span></span><span style="display:flex"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">response</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">axios</span>.<span style="color:#a6e22e">post</span>(<span style="color:#a6e22e">webhookUrl</span>, {
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">email</span>: <span style="color:#66d9ef">payload.leadEmail</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">query</span>: <span style="color:#66d9ef">payload.inquiryText</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">score</span>: <span style="color:#66d9ef">payload.urgencyScore</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">timestamp</span>: <span style="color:#66d9ef">new</span> Date().<span style="color:#a6e22e">toISOString</span>()
+</span></span><span style="display:flex"><span>  });
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">`[Agent Triggered] Status: </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">response</span>.<span style="color:#a6e22e">status</span><span style="color:#e6db74">}</span><span style="color:#e6db74"> - ID: </span><span style="color:#e6db74">${</span><span style="color:#a6e22e">response</span>.<span style="color:#a6e22e">data</span>.<span style="color:#a6e22e">executionId</span><span style="color:#e6db74">}</span><span style="color:#e6db74">`</span>);
+</span></span><span style="display:flex"><span>}
 </span></span></code></pre></div><h3 id="key-takeaway-quote">Key Takeaway Quote</h3>
 <blockquote>
 <p><em>&ldquo;AI won&rsquo;t directly replace humans, but operators orchestrating autonomous agents will rapidly displace everyone stuck in legacy workflows.&rdquo;</em> — Francis, Alegria Group</p>

@@ -5,9 +5,10 @@
     <link>/tags/mcp/</link>
     <description>Recent content in Mcp on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Sun, 23 Aug 2026 13:57:14 +0000</lastBuildDate>
     <atom:link href="/tags/mcp/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -84,58 +85,58 @@
 <h2 id="detailed-topic-deepdive">Detailed Topic Deep‑Dive</h2>
 <h3 id="1-docker-model-runner">1. Docker Model Runner</h3>
 <p>Docker Model Runner treats an LLM as an OCI image under the <code>docker.io/ai</code> namespace.  The command syntax mirrors standard container execution:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Pull a model OCI artifact</span>
-</span></span><span style="display:flex;"><span>docker pull docker.io/ai/llama-2:7b
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># Run the model locally</span>
-</span></span><span style="display:flex;"><span>docker model run llama-2:7b --port <span style="color:#ae81ff">8080</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Pull a model OCI artifact</span>
+</span></span><span style="display:flex"><span>docker pull docker.io/ai/llama-2:7b
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># Run the model locally</span>
+</span></span><span style="display:flex"><span>docker model run llama-2:7b --port <span style="color:#ae81ff">8080</span>
 </span></span></code></pre></div><p>The <strong>models block</strong> in a <code>docker-compose.yml</code> file enables multi‑model orchestration:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">services</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">agent</span>:
-</span></span><span style="display:flex;"><span>    <span style="color:#f92672">image</span>: <span style="color:#ae81ff">my/agent:latest</span>
-</span></span><span style="display:flex;"><span>    <span style="color:#f92672">models</span>:
-</span></span><span style="display:flex;"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">llama-2</span>
-</span></span><span style="display:flex;"><span>        <span style="color:#f92672">image</span>: <span style="color:#ae81ff">docker.io/ai/llama-2:7b</span>
-</span></span><span style="display:flex;"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">embedding</span>
-</span></span><span style="display:flex;"><span>        <span style="color:#f92672">image</span>: <span style="color:#ae81ff">docker.io/ai/text-embedding:3.0</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-yaml" data-lang="yaml"><span style="display:flex"><span><span style="color:#f92672">services</span>:
+</span></span><span style="display:flex"><span>  <span style="color:#f92672">agent</span>:
+</span></span><span style="display:flex"><span>    <span style="color:#f92672">image</span>: <span style="color:#ae81ff">my/agent:latest</span>
+</span></span><span style="display:flex"><span>    <span style="color:#f92672">models</span>:
+</span></span><span style="display:flex"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">llama-2</span>
+</span></span><span style="display:flex"><span>        <span style="color:#f92672">image</span>: <span style="color:#ae81ff">docker.io/ai/llama-2:7b</span>
+</span></span><span style="display:flex"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">embedding</span>
+</span></span><span style="display:flex"><span>        <span style="color:#f92672">image</span>: <span style="color:#ae81ff">docker.io/ai/text-embedding:3.0</span>
 </span></span></code></pre></div><p>This design gives developers the same declarative workflow they already use for containers, simplifying version control, CI/CD, and scaling.</p>
 <h3 id="2-mcp-gateway--ruflo-vulnerability">2. MCP Gateway &amp; Ruflo Vulnerability</h3>
 <p>The <strong>Micro‑Container Proxy (MCP)</strong> acts as a side‑car that forwards API calls from an agent to external services.  Docker released a tool‑gateway pattern that abstracts credential handling and request routing.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Start the MCP server (default namespace: ruflo)</span>
-</span></span><span style="display:flex;"><span>docker mcp start --namespace ruflo
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Start the MCP server (default namespace: ruflo)</span>
+</span></span><span style="display:flex"><span>docker mcp start --namespace ruflo
 </span></span></code></pre></div><p>Unfortunately, the initial release exposed the MCP HTTP endpoint without authentication.  The <strong>Ruflo CVSS 10.0</strong> vulnerability allowed any unauthenticated caller to execute arbitrary shell commands on the host, a severe breach of the isolation model.</p>
 <p>Docker patched the issue within days, but the incident highlighted the risk of exposing internal gateways without proper auth layers.</p>
 <h3 id="3-sbx-microvm-sandboxes--yolo-mode">3. sbx MicroVM Sandboxes &amp; YOLO Mode</h3>
 <p>Docker’s <strong>sbx</strong> CLI launches a lightweight micro‑VM sandbox using a custom VMM that works across Apple Hypervisor, Windows Hypervisor Platform, and KVM.  It replaces the soft permission prompts of traditional containers with hard kernel boundaries.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Run Claude in a sandbox (YOLO mode skips interactive prompts)</span>
-</span></span><span style="display:flex;"><span>docker sbx run claude --yolo
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Run Claude in a sandbox (YOLO mode skips interactive prompts)</span>
+</span></span><span style="display:flex"><span>docker sbx run claude --yolo
 </span></span></code></pre></div><p>The custom VMM was built because <strong>Firecracker</strong> does not support macOS/Windows natively.  By writing their own monitor, Docker achieved cross‑platform parity but introduced a new code‑base to maintain.</p>
 <h3 id="4-hardened-distroless-images">4. Hardened Distroless Images</h3>
 <p>Docker open‑sourced <strong>1,000+ hardened distroless images</strong> that strip unnecessary binaries, reduce attack surface, and are signed with Notary v2.  They are free to pull from Docker Hub, providing a secure baseline for AI workloads.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Example of a hardened image for a Python inference service</span>
-</span></span><span style="display:flex;"><span>docker pull docker.io/ai/hardened-python:3.11-slim
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Example of a hardened image for a Python inference service</span>
+</span></span><span style="display:flex"><span>docker pull docker.io/ai/hardened-python:3.11-slim
 </span></span></code></pre></div><p>These images complement the Model Runner approach, ensuring that even custom model containers start from a minimal, vetted base.</p>
 <h2 id="code-snippets--examples">Code Snippets &amp; Examples</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Full workflow: pull model, start MCP, run sandbox, expose via Compose</span>
-</span></span><span style="display:flex;"><span>docker pull docker.io/ai/llama-2:7b
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>docker mcp start --namespace ruflo &amp;
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>docker sbx run llama-2 --yolo --port <span style="color:#ae81ff">8080</span> &amp;
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># docker-compose.yml</span>
-</span></span><span style="display:flex;"><span>services:
-</span></span><span style="display:flex;"><span>  ai-agent:
-</span></span><span style="display:flex;"><span>    image: my/agent:latest
-</span></span><span style="display:flex;"><span>    depends_on:
-</span></span><span style="display:flex;"><span>      - mcp
-</span></span><span style="display:flex;"><span>    ports:
-</span></span><span style="display:flex;"><span>      - <span style="color:#e6db74">&#34;8080:8080&#34;</span>
-</span></span><span style="display:flex;"><span>    environment:
-</span></span><span style="display:flex;"><span>      MCP_ENDPOINT: http://mcp:5000
-</span></span><span style="display:flex;"><span>  mcp:
-</span></span><span style="display:flex;"><span>    image: docker.io/ai/mcp:latest
-</span></span><span style="display:flex;"><span>    command: start --namespace ruflo
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Full workflow: pull model, start MCP, run sandbox, expose via Compose</span>
+</span></span><span style="display:flex"><span>docker pull docker.io/ai/llama-2:7b
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>docker mcp start --namespace ruflo &amp;
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>docker sbx run llama-2 --yolo --port <span style="color:#ae81ff">8080</span> &amp;
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># docker-compose.yml</span>
+</span></span><span style="display:flex"><span>services:
+</span></span><span style="display:flex"><span>  ai-agent:
+</span></span><span style="display:flex"><span>    image: my/agent:latest
+</span></span><span style="display:flex"><span>    depends_on:
+</span></span><span style="display:flex"><span>      - mcp
+</span></span><span style="display:flex"><span>    ports:
+</span></span><span style="display:flex"><span>      - <span style="color:#e6db74">&#34;8080:8080&#34;</span>
+</span></span><span style="display:flex"><span>    environment:
+</span></span><span style="display:flex"><span>      MCP_ENDPOINT: http://mcp:5000
+</span></span><span style="display:flex"><span>  mcp:
+</span></span><span style="display:flex"><span>    image: docker.io/ai/mcp:latest
+</span></span><span style="display:flex"><span>    command: start --namespace ruflo
 </span></span></code></pre></div><h2 id="key-quotes--speaker-insights">Key Quotes &amp; Speaker Insights</h2>
 <ul>
 <li><strong>&ldquo;Docker’s Model Runner is a game‑changer for reproducible AI, but you still need to trust the supply chain.&rdquo;</strong> – Cloud Codes</li>
@@ -146,16 +147,11 @@
 <p>Docker’s AI stack is technically sophisticated and brings container‑native ergonomics to LLM deployment.  However, the security misstep with MCP and the price‑increase backlash have created a trust gap.  For teams that prioritize reproducibility and cross‑platform sandboxing, Docker’s offering is compelling; for rapid prototyping and community support, Ollama remains the go‑to solution.</p>
 <p><strong>Further Reading</strong></p>
 <ul>
-<li>Docker Model Runner Docs: <a class="link" href="https://docs.docker.com/ai/model-runner/"  target="_blank" rel="noopener"
-    >https://docs.docker.com/ai/model-runner/</a></li>
-<li>Docker Sandbox Repository: <a class="link" href="https://github.com/docker/sandbox"  target="_blank" rel="noopener"
-    >https://github.com/docker/sandbox</a></li>
-<li>Ollama GitHub: <a class="link" href="https://github.com/ollama/ollama"  target="_blank" rel="noopener"
-    >https://github.com/ollama/ollama</a></li>
-<li>Wiz MCP Security Audit: <a class="link" href="https://www.wiz.io/blog"  target="_blank" rel="noopener"
-    >https://www.wiz.io/blog</a></li>
-<li>Ruflo Agent Framework: <a class="link" href="https://github.com/ruflo-ai/ruflo"  target="_blank" rel="noopener"
-    >https://github.com/ruflo-ai/ruflo</a></li>
+<li>Docker Model Runner Docs: <a href="https://docs.docker.com/ai/model-runner/">https://docs.docker.com/ai/model-runner/</a></li>
+<li>Docker Sandbox Repository: <a href="https://github.com/docker/sandbox">https://github.com/docker/sandbox</a></li>
+<li>Ollama GitHub: <a href="https://github.com/ollama/ollama">https://github.com/ollama/ollama</a></li>
+<li>Wiz MCP Security Audit: <a href="https://www.wiz.io/blog">https://www.wiz.io/blog</a></li>
+<li>Ruflo Agent Framework: <a href="https://github.com/ruflo-ai/ruflo">https://github.com/ruflo-ai/ruflo</a></li>
 </ul>
 <p>Stay tuned for more deep‑dives into emerging infrastructure patterns.</p>
 ]]></content:encoded>

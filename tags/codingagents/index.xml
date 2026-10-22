@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>CodingAgents on Mišel Brzulović - Senior QA DevOps Engineer</title>
+    <link>/tags/codingagents/</link>
+    <description>Recent content in CodingAgents on Mišel Brzulović - Senior QA DevOps Engineer</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <managingEditor>brzulovic@gmail.com</managingEditor>
+    <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
+    <lastBuildDate>Fri, 20 Nov 2026 12:00:33 +0000</lastBuildDate>
+    <atom:link href="/tags/codingagents/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ce modèle d&#39;IA 4B surpasse les modèles 12B ? / Can This 4B AI Outperform 12B Models?</title>
+      <link>/scrapped/spark-x26-4b-model-performance-analysis/</link>
+      <pubDate>Fri, 20 Nov 2026 12:00:33 +0000</pubDate><author>brzulovic@gmail.com</author>
+      <guid>/scrapped/spark-x26-4b-model-performance-analysis/</guid>
+      <description>&lt;h2 id=&#34;-version-française&#34;&gt;🇫🇷 Version Française&lt;/h2&gt;&#xA;&lt;p&gt;Le monde de l&amp;rsquo;IA locale est en pleine ébullition, et le nouveau modèle Spark-X2.6-4B redéfinit les attentes pour les petits modèles linguistiques. Avec seulement 4 milliards de paramètres, il propose une architecture capable de rivaliser avec des modèles bien plus lourds.&lt;/p&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/07pH9bWO9bw?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;h3 id=&#34;résumé-et-points-clés&#34;&gt;Résumé et Points Clés&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Efficacité extrême :&lt;/strong&gt; Surpasse des modèles de 12B sur des tâches de codage spécifiques.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Contexte étendu :&lt;/strong&gt; Prend en charge une fenêtre de contexte de 1 million de jetons.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Modes de pensée :&lt;/strong&gt; Inclut des fonctionnalités de réflexion adaptables pour améliorer la précision.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Déploiement local :&lt;/strong&gt; Optimisé pour une exécution fluide sur du matériel grand public.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;chronologie-des-moments-forts&#34;&gt;Chronologie des moments forts&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=07pH9bWO9bw&amp;amp;t=0s&#34;&gt;00:00&lt;/a&gt; : Introduction à l&amp;rsquo;architecture compacte de Spark-X2.6.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=07pH9bWO9bw&amp;amp;t=15s&#34;&gt;00:15&lt;/a&gt; : Comparaison des performances avec les modèles 12B.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;analyse-approfondie&#34;&gt;Analyse approfondie&lt;/h3&gt;&#xA;&lt;p&gt;Le passage aux petits modèles (Small Language Models) marque un tournant. Spark-X2.6-4B utilise une distillation poussée et une optimisation des poids pour maintenir une intelligence de raisonnement malgré une empreinte mémoire réduite. Sa capacité à gérer 1 million de jetons est particulièrement impressionnante pour un modèle de cette taille.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="-version-française">🇫🇷 Version Française</h2>
+<p>Le monde de l&rsquo;IA locale est en pleine ébullition, et le nouveau modèle Spark-X2.6-4B redéfinit les attentes pour les petits modèles linguistiques. Avec seulement 4 milliards de paramètres, il propose une architecture capable de rivaliser avec des modèles bien plus lourds.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/07pH9bWO9bw?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h3 id="résumé-et-points-clés">Résumé et Points Clés</h3>
+<ul>
+<li><strong>Efficacité extrême :</strong> Surpasse des modèles de 12B sur des tâches de codage spécifiques.</li>
+<li><strong>Contexte étendu :</strong> Prend en charge une fenêtre de contexte de 1 million de jetons.</li>
+<li><strong>Modes de pensée :</strong> Inclut des fonctionnalités de réflexion adaptables pour améliorer la précision.</li>
+<li><strong>Déploiement local :</strong> Optimisé pour une exécution fluide sur du matériel grand public.</li>
+</ul>
+<h3 id="chronologie-des-moments-forts">Chronologie des moments forts</h3>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=07pH9bWO9bw&amp;t=0s">00:00</a> : Introduction à l&rsquo;architecture compacte de Spark-X2.6.</li>
+<li><a href="https://www.youtube.com/watch?v=07pH9bWO9bw&amp;t=15s">00:15</a> : Comparaison des performances avec les modèles 12B.</li>
+</ul>
+<h3 id="analyse-approfondie">Analyse approfondie</h3>
+<p>Le passage aux petits modèles (Small Language Models) marque un tournant. Spark-X2.6-4B utilise une distillation poussée et une optimisation des poids pour maintenir une intelligence de raisonnement malgré une empreinte mémoire réduite. Sa capacité à gérer 1 million de jetons est particulièrement impressionnante pour un modèle de cette taille.</p>
+<h2 id="-english-version">🇬🇧 English Version</h2>
+<p>The landscape of local AI is shifting, and the new Spark-X2.6-4B model is redefining expectations for small language models. With only 4 billion parameters, it presents an architecture capable of competing with significantly heavier models.</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/07pH9bWO9bw?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<h3 id="executive-summary--key-takeaways">Executive Summary &amp; Key Takeaways</h3>
+<ul>
+<li><strong>Extreme Efficiency:</strong> Outperforms 12B models in specific coding and agentic tasks.</li>
+<li><strong>Massive Context:</strong> Supports a 1-million-token context window.</li>
+<li><strong>Thinking Modes:</strong> Features adjustable reasoning paths for improved accuracy.</li>
+<li><strong>Local Deployment:</strong> Optimized for smooth execution on standard consumer hardware.</li>
+</ul>
+<h3 id="timestamped-chapter-breakdown">Timestamped Chapter Breakdown</h3>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=07pH9bWO9bw&amp;t=0s">00:00</a> : Introduction to the Spark-X2.6 compact architecture.</li>
+<li><a href="https://www.youtube.com/watch?v=07pH9bWO9bw&amp;t=15s">00:15</a> : Performance benchmarks against 12B alternatives.</li>
+</ul>
+<h3 id="detailed-topic-deep-dive">Detailed Topic Deep-Dive</h3>
+<p>The shift toward Small Language Models (SLMs) represents a major turning point. Spark-X2.6-4B leverages advanced weight optimization to maintain high reasoning intelligence despite its reduced memory footprint. Its support for a 1-million-token context is particularly ground-breaking for a model in this weight class.</p>
+<h3 id="conclusion">Conclusion</h3>
+<p>Spark-X2.6-4B proves that parameter count is not the sole indicator of power. For developers looking to run agents locally, this model offers a compelling, lightweight solution.</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

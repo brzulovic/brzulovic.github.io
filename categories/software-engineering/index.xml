@@ -5,9 +5,10 @@
     <link>/categories/software-engineering/</link>
     <description>Recent content in Software Engineering on Mišel Brzulović - Senior QA DevOps Engineer</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>fr</language>
+    <language>en-US</language>
     <managingEditor>brzulovic@gmail.com</managingEditor>
     <webMaster>brzulovic@gmail.com</webMaster>
+    <copyright>© 2026 Mišel Brzulović</copyright>
     <lastBuildDate>Sun, 23 Aug 2026 00:10:07 +0000</lastBuildDate>
     <atom:link href="/categories/software-engineering/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -79,29 +80,29 @@
 </table>
 <h2 id="step-by-step-configuration--implementation">Step-by-Step Configuration &amp; Implementation</h2>
 <p>To route Claude Code or similar terminal agent CLIs to a custom Qwen3.8 27B endpoint wrapped in an agentic harness, you can proxy the API calls through an OpenAI-compatible interface using vLLM:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Launch Qwen3.8 27B with high-throughput vLLM backend</span>
-</span></span><span style="display:flex;"><span>python3 -m vllm.entrypoints.openai.api_server <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --model Qwen/Qwen3.8-27B-Instruct <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --tensor-parallel-size <span style="color:#ae81ff">1</span> <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --max-model-len <span style="color:#ae81ff">32768</span> <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span>  --port <span style="color:#ae81ff">8000</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Launch Qwen3.8 27B with high-throughput vLLM backend</span>
+</span></span><span style="display:flex"><span>python3 -m vllm.entrypoints.openai.api_server <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --model Qwen/Qwen3.8-27B-Instruct <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --tensor-parallel-size <span style="color:#ae81ff">1</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --max-model-len <span style="color:#ae81ff">32768</span> <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex"><span>  --port <span style="color:#ae81ff">8000</span>
 </span></span></code></pre></div><p>Next, configure your environment variables to point Claude Code toward the local harness bridge:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Redirect Claude Code endpoint to local agent proxy</span>
-</span></span><span style="display:flex;"><span>export ANTHROPIC_BASE_URL<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;http://localhost:8000/v1&#34;</span>
-</span></span><span style="display:flex;"><span>export ANTHROPIC_API_KEY<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;custom-local-key&#34;</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># Run Claude Code CLI</span>
-</span></span><span style="display:flex;"><span>claude
-</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-typescript" data-lang="typescript"><span style="display:flex;"><span><span style="color:#75715e">// Example: Custom Tool Schema for DeepSeek Scaffolding Verification
-</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">HarnessToolCall</span> {
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">tool_name</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#34;execute_bash_command&#34;</span> <span style="color:#f92672">|</span> <span style="color:#e6db74">&#34;apply_diff&#34;</span>;
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">parameters</span><span style="color:#f92672">:</span> {
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">command?</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">patch?</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">target_file?</span>: <span style="color:#66d9ef">string</span>;
-</span></span><span style="display:flex;"><span>  };
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">feedback_loop</span>: <span style="color:#66d9ef">boolean</span>;
-</span></span><span style="display:flex;"><span>}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span><span style="color:#75715e"># Redirect Claude Code endpoint to local agent proxy</span>
+</span></span><span style="display:flex"><span>export ANTHROPIC_BASE_URL<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;http://localhost:8000/v1&#34;</span>
+</span></span><span style="display:flex"><span>export ANTHROPIC_API_KEY<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;custom-local-key&#34;</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># Run Claude Code CLI</span>
+</span></span><span style="display:flex"><span>claude
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-typescript" data-lang="typescript"><span style="display:flex"><span><span style="color:#75715e">// Example: Custom Tool Schema for DeepSeek Scaffolding Verification
+</span></span></span><span style="display:flex"><span><span style="color:#66d9ef">interface</span> <span style="color:#a6e22e">HarnessToolCall</span> {
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">tool_name</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#34;execute_bash_command&#34;</span> <span style="color:#f92672">|</span> <span style="color:#e6db74">&#34;apply_diff&#34;</span>;
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">parameters</span><span style="color:#f92672">:</span> {
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">command?</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">patch?</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>    <span style="color:#a6e22e">target_file?</span>: <span style="color:#66d9ef">string</span>;
+</span></span><span style="display:flex"><span>  };
+</span></span><span style="display:flex"><span>  <span style="color:#a6e22e">feedback_loop</span>: <span style="color:#66d9ef">boolean</span>;
+</span></span><span style="display:flex"><span>}
 </span></span></code></pre></div><h2 id="key-quotes--insights-from-james-layne">Key Quotes &amp; Insights from James Layne</h2>
 <blockquote>
 <p><em>&ldquo;The biggest revelation of this benchmark is that a 27-billion parameter model with strict verification loops routinely catches subtle regressions that massive 1-trillion parameter closed models glide right past.&rdquo;</em></p>

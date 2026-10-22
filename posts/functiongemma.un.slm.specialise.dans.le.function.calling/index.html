@@ -1,40 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <title>functiongemma.fine-tuning.function.calling · Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <meta name="description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
+  <meta name="author" content="Mišel Brzulović">
+  <meta name="theme-color" content="#080d18">
+  <link rel="canonical" href="/posts/functiongemma.un.slm.specialise.dans.le.function.calling/">
+  
+  <meta property="og:image" content="/img/miselmipoivre.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="functiongemma.fine-tuning.function.calling">
+  <meta property="og:description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
+  <meta property="og:url" content="/posts/functiongemma.un.slm.specialise.dans.le.function.calling/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
+<body>
+  <div class="ambient ambient-one"></div><header class="site-header">
+  <a class="brand" href="/" aria-label="Mišel Brzulović — home">
+    <span class="brand-mark">M<span>.</span></span>
+    <span class="brand-name">MIŠEL <span>BRZULOVIĆ</span></span>
+  </a>
+  <nav class="main-nav" aria-label="Primary navigation">
+    <a href="/#expertise">Expertise</a>
+    <a href="/#about">About</a>
+    <a href="/posts/">Blog</a>
+    <a href="/pdf/cv_brzulovic_2026.pdf" target="_blank" rel="noopener">CV <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    <a href="/miselbrzulovic-dct-fr">Skills dossier — French</a><a href="/miselbrzulovic-dct-en">Skills dossier — English</a>
+  </nav>
+  <div class="language-switch" aria-label="Language">
+    <a href="/posts/functiongemma.un.slm.specialise.dans.le.function.calling/" lang="en">EN</a>
+  </div>
+</header>
+  <main class="shell article-shell">
+    <a class="back-link" href="/posts/"><i class="fa-solid fa-arrow-left"></i> Back</a>
+    <article class="article">
+      <header class="article-header"><span class="section-kicker">POSTS / 2026-09-17</span><h1>functiongemma.fine-tuning.function.calling</h1><div class="article-meta"><span><i class="fa-regular fa-clock"></i> 13 min read</span></div></header>
+      <aside class="toc"><div class="toc-title">On this page</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#1-functiongemma-270m--ce-nest-pas-un-petit-chatgpt">1. FunctionGemma 270M : ce n&rsquo;est pas un &ldquo;petit ChatGPT&rdquo;</a></li>
+  </ul>
 
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#test-1--tool-selection">Test 1 — Tool selection</a></li>
+        <li><a href="#test-2--argument-extraction">Test 2 — Argument extraction</a></li>
+      </ul>
+    </li>
+  </ul>
 
-<body class="bg-gray-900 text-white min-h-screen">
-    
-    <div class="bg-animation" id="bgAnimation"></div>
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#variante-a">Variante A</a></li>
+        <li><a href="#variante-b">Variante B</a></li>
+        <li><a href="#variante-c">Variante C</a></li>
+        <li><a href="#variante-d">Variante D</a></li>
+      </ul>
+    </li>
+  </ul>
 
-    
-    <div class="container mx-auto px-4 py-12 max-w">
-        
-        <a href="/"
-            class="inline-flex items-center text-sm opacity-60 hover:opacity-100 transition-opacity mb-8">
-            <i class="fas fa-arrow-left mr-2"></i> Back to Linktree
-        </a>
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#étape-1--baseline">Étape 1 — Baseline</a></li>
+        <li><a href="#étape-2--single-tool">Étape 2 — Single tool</a></li>
+        <li><a href="#étape-3--multiple-tools">Étape 3 — Multiple tools</a></li>
+        <li><a href="#étape-4--similar-tools">Étape 4 — Similar tools</a></li>
+        <li><a href="#étape-5--no-tool">Étape 5 — No-tool</a></li>
+        <li><a href="#étape-6--ambiguity">Étape 6 — Ambiguity</a></li>
+        <li><a href="#étape-7--multi-turn">Étape 7 — Multi-turn</a></li>
+        <li><a href="#étape-8--dataset-hugging-face">Étape 8 — Dataset Hugging Face</a></li>
+        <li><a href="#étape-9--mutation">Étape 9 — Mutation</a></li>
+        <li><a href="#étape-10--fine-tuning">Étape 10 — Fine-tuning</a></li>
+        <li><a href="#étape-11--regression-suite">Étape 11 — Regression suite</a></li>
+      </ul>
+    </li>
+  </ul>
 
-        <article class="bg-white bg-opacity-5 backdrop-blur-lg rounded-3xl p-8 border border-white border-opacity-10">
-            <header class="mb-8">
-                <h1 class="text-4xl font-bold mb-4">functiongemma.fine-tuning.function.calling</h1>
-                <div class="flex items-center text-sm opacity-60 space-x-4">
-                    <span><i class="far fa-calendar-alt mr-2"></i>September 17, 2026</span>
-                    <span><i class="far fa-clock mr-2"></i>13 min read</span>
-                </div>
-                
-            </header>
-
-            <div
-                class="prose prose-invert max-w-none prose-h2:text-2xl prose-h3:text-xl prose-a:text-blue-400 hover:prose-a:underline">
-                <h1 id="functiongemma-270m--comment-tester-comprendre-et-dompter-un-slm-spécialisé-dans-le-function-calling">FunctionGemma 270M : comment tester, comprendre et dompter un SLM spécialisé dans le Function Calling</h1>
+  <ul>
+    <li><a href="#en-résumé">En résumé</a></li>
+  </ul>
+</nav></aside>
+      <div class="prose"><h1 id="functiongemma-270m--comment-tester-comprendre-et-dompter-un-slm-spécialisé-dans-le-function-calling">FunctionGemma 270M : comment tester, comprendre et dompter un SLM spécialisé dans le Function Calling</h1>
 <p>Les grands modèles de langage savent faire beaucoup de choses.</p>
 <p>Mais pour certaines applications, <strong>beaucoup de choses est justement le problème</strong>.</p>
 <p>Si mon besoin est simplement de transformer :</p>
@@ -682,16 +737,34 @@ Le modèle devient un composant testable.<br>
 Et les erreurs deviennent de nouvelles données d&rsquo;apprentissage.</strong></p>
 <p>C&rsquo;est peut-être là que les SLM deviennent vraiment intéressants : non pas lorsqu&rsquo;on essaie de leur faire faire tout ce qu&rsquo;un LLM sait faire, mais lorsqu&rsquo;on leur donne <strong>une mission très précise et qu&rsquo;on apprend à mesurer, comprendre et maîtriser leurs frontières.</strong></p>
 <p>#AI #SLM #FunctionCalling #FunctionGemma #GoogleDeepMind #HuggingFace #LLM #GenAI #EdgeAI #OnDeviceAI #MachineLearning #AIEngineering #AgenticAI #MLOps #Testing #FineTuning</p>
+</div>
+      <footer class="article-end"><span>— Mišel Brzulović</span><a href="mailto:brzulovic@gmail.com">Discuss this article <i class="fa-solid fa-arrow-up-right"></i></a></footer>
+    </article>
+  </main><footer class="site-footer">
+  <div class="footer-brand"><span class="footer-mark">M.</span><span>© 2026 Mišel Brzulović · Hugo</span></div>
+  <div class="footer-links">
+    <a href="https://github.com/brzulovic" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/brzulovic" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:brzulovic@gmail.com">Email</a>
+    
+  </div>
+</footer>
+<elevenlabs-convai agent-id="agent_1701m23rmzm4eqv9jt2q9n3wf26d"></elevenlabs-convai><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async></script>
+<script src="/js/script.js"></script>
+<script src="/js/github-widget.js" defer></script>
 
-            </div>
-        </article>
-
-        <footer class="mt-12 text-center text-xs opacity-40">
-            © 2026 Mišel Brzulović | Built with Hugo
-        </footer>
-    </div>
-
-    <script src="/js/script.js"></script>
-</body>
-
-</html>
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-QWF89PPK9S"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-QWF89PPK9S');
+        }
+      </script>
+</body></html>

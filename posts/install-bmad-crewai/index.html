@@ -1,40 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <title>full installation process with hello world type example for using BMAD Method and using CrewAI · Mišel Brzulović - Senior QA DevOps Engineer</title>
+  <meta name="description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
+  <meta name="author" content="Mišel Brzulović">
+  <meta name="theme-color" content="#080d18">
+  <link rel="canonical" href="/posts/install-bmad-crewai/">
+  
+  <meta property="og:image" content="/img/miselmipoivre.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="full installation process with hello world type example for using BMAD Method and using CrewAI">
+  <meta property="og:description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
+  <meta property="og:url" content="/posts/install-bmad-crewai/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
-
-
-<body class="bg-gray-900 text-white min-h-screen">
-    
-    <div class="bg-animation" id="bgAnimation"></div>
-
-    
-    <div class="container mx-auto px-4 py-12 max-w">
-        
-        <a href="/"
-            class="inline-flex items-center text-sm opacity-60 hover:opacity-100 transition-opacity mb-8">
-            <i class="fas fa-arrow-left mr-2"></i> Back to Linktree
-        </a>
-
-        <article class="bg-white bg-opacity-5 backdrop-blur-lg rounded-3xl p-8 border border-white border-opacity-10">
-            <header class="mb-8">
-                <h1 class="text-4xl font-bold mb-4">full installation process with hello world type example for using BMAD Method and using CrewAI</h1>
-                <div class="flex items-center text-sm opacity-60 space-x-4">
-                    <span><i class="far fa-calendar-alt mr-2"></i>February 4, 2026</span>
-                    <span><i class="far fa-clock mr-2"></i>5 min read</span>
-                </div>
-                
-            </header>
-
-            <div
-                class="prose prose-invert max-w-none prose-h2:text-2xl prose-h3:text-xl prose-a:text-blue-400 hover:prose-a:underline">
-                <h2 id="getting-started-with-autonomous-agents-bmad-and-crewai---from-zero-to-hello-world">Getting Started with Autonomous Agents: BMAD and CrewAI - From Zero to &ldquo;Hello World&rdquo;</h2>
+<body>
+  <div class="ambient ambient-one"></div><header class="site-header">
+  <a class="brand" href="/" aria-label="Mišel Brzulović — home">
+    <span class="brand-mark">M<span>.</span></span>
+    <span class="brand-name">MIŠEL <span>BRZULOVIĆ</span></span>
+  </a>
+  <nav class="main-nav" aria-label="Primary navigation">
+    <a href="/#expertise">Expertise</a>
+    <a href="/#about">About</a>
+    <a href="/posts/">Blog</a>
+    <a href="/pdf/cv_brzulovic_2026.pdf" target="_blank" rel="noopener">CV <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    <a href="/miselbrzulovic-dct-fr">Skills dossier — French</a><a href="/miselbrzulovic-dct-en">Skills dossier — English</a>
+  </nav>
+  <div class="language-switch" aria-label="Language">
+    <a href="/posts/install-bmad-crewai/" lang="en">EN</a>
+  </div>
+</header>
+  <main class="shell article-shell">
+    <a class="back-link" href="/posts/"><i class="fa-solid fa-arrow-left"></i> Back</a>
+    <article class="article">
+      <header class="article-header"><span class="section-kicker">POSTS / 2026-02-04</span><h1>full installation process with hello world type example for using BMAD Method and using CrewAI</h1><div class="article-meta"><span><i class="fa-regular fa-clock"></i> 5 min read</span></div></header>
+      <aside class="toc"><div class="toc-title">On this page</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#getting-started-with-autonomous-agents-bmad-and-crewai---from-zero-to-hello-world">Getting Started with Autonomous Agents: BMAD and CrewAI - From Zero to &ldquo;Hello World&rdquo;</a>
+      <ul>
+        <li><a href="#what-is-crewai">What is CrewAI?</a></li>
+        <li><a href="#bmad-a-practical-framework-for-agent-development">BMAD: A Practical Framework for Agent Development</a></li>
+        <li><a href="#installation-and-setup">Installation and Setup</a></li>
+        <li><a href="#hello-world-with-crewai-a-simple-greeting">Hello World with CrewAI: A Simple Greeting</a></li>
+        <li><a href="#bmad-in-action">BMAD in Action</a></li>
+        <li><a href="#next-steps">Next Steps</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></aside>
+      <div class="prose"><h2 id="getting-started-with-autonomous-agents-bmad-and-crewai---from-zero-to-hello-world">Getting Started with Autonomous Agents: BMAD and CrewAI - From Zero to &ldquo;Hello World&rdquo;</h2>
 <p>The world of AI is exploding, and one of the most exciting frontiers is autonomous agents. Imagine a team of AI assistants, each with specialized skills, collaborating to achieve a complex goal. That&rsquo;s the promise of frameworks like CrewAI, and methodologies like BMAD (Build, Measure, Analyze, Deploy) can help you structure your agent development process.</p>
 <p>This post will guide you through the full installation process, walking you through a simple &ldquo;Hello World&rdquo; type example to get you acquainted with CrewAI and thinking in terms of BMAD. Let&rsquo;s dive in!</p>
 <h3 id="what-is-crewai">What is CrewAI?</h3>
@@ -52,63 +74,61 @@
 <p>Okay, let&rsquo;s get our hands dirty! Here&rsquo;s how to get CrewAI up and running:</p>
 <ol>
 <li>
-<p><strong>Install Python:</strong> Ensure you have Python 3.8 or higher installed. You can download it from <a class="link" href="https://www.python.org/downloads/"  target="_blank" rel="noopener"
-    >python.org</a>.</p>
+<p><strong>Install Python:</strong> Ensure you have Python 3.8 or higher installed. You can download it from <a href="https://www.python.org/downloads/">python.org</a>.</p>
 </li>
 <li>
 <p><strong>Create a Virtual Environment (Recommended):</strong>  Using a virtual environment keeps your project dependencies isolated.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>python3 -m venv .venv
-</span></span><span style="display:flex;"><span>source .venv/bin/activate  <span style="color:#75715e"># On Linux/macOS</span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># .venv\Scripts\activate  # On Windows</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>python3 -m venv .venv
+</span></span><span style="display:flex"><span>source .venv/bin/activate  <span style="color:#75715e"># On Linux/macOS</span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># .venv\Scripts\activate  # On Windows</span>
 </span></span></code></pre></div></li>
 <li>
 <p><strong>Install CrewAI:</strong> Use pip to install the CrewAI package.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pip install crewai
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>pip install crewai
 </span></span></code></pre></div></li>
 <li>
-<p><strong>Install OpenAI (or your preferred LLM provider):</strong> CrewAI supports various Large Language Models (LLMs). We&rsquo;ll use OpenAI for this example. You&rsquo;ll also need an OpenAI API key.  Get one from <a class="link" href="https://platform.openai.com"  target="_blank" rel="noopener"
-    >platform.openai.com</a>.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>pip install openai
+<p><strong>Install OpenAI (or your preferred LLM provider):</strong> CrewAI supports various Large Language Models (LLMs). We&rsquo;ll use OpenAI for this example. You&rsquo;ll also need an OpenAI API key.  Get one from <a href="https://platform.openai.com">platform.openai.com</a>.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>pip install openai
 </span></span></code></pre></div></li>
 <li>
 <p><strong>Set your OpenAI API Key:</strong>  There are several ways to do this. The simplest is to set it as an environment variable:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>export OPENAI_API_KEY<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;YOUR_OPENAI_API_KEY&#34;</span>  <span style="color:#75715e"># On Linux/macOS</span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># set OPENAI_API_KEY=YOUR_OPENAI_API_KEY  # On Windows</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>export OPENAI_API_KEY<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;YOUR_OPENAI_API_KEY&#34;</span>  <span style="color:#75715e"># On Linux/macOS</span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># set OPENAI_API_KEY=YOUR_OPENAI_API_KEY  # On Windows</span>
 </span></span></code></pre></div></li>
 </ol>
 <h3 id="hello-world-with-crewai-a-simple-greeting">Hello World with CrewAI: A Simple Greeting</h3>
 <p>Let&rsquo;s create a basic CrewAI setup that has a single agent whose only job is to say &ldquo;Hello World!&rdquo;. This will illustrate the core concepts of agent creation and task assignment.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> os
-</span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> crewai <span style="color:#f92672">import</span> Crew, Agent, Task
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># Configure your LLM - replace with your key</span>
-</span></span><span style="display:flex;"><span>os<span style="color:#f92672">.</span>environ[<span style="color:#e6db74">&#34;OPENAI_API_KEY&#34;</span>] <span style="color:#f92672">=</span> os<span style="color:#f92672">.</span>getenv(<span style="color:#e6db74">&#34;OPENAI_API_KEY&#34;</span>)  <span style="color:#75715e"># Ensure your API key is set</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 1. Build: Create the Agent</span>
-</span></span><span style="display:flex;"><span>greeting_agent <span style="color:#f92672">=</span> Agent(
-</span></span><span style="display:flex;"><span>    role<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;The Greeter&#34;</span>,
-</span></span><span style="display:flex;"><span>    goal<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;To greet the world with enthusiasm.&#34;</span>,
-</span></span><span style="display:flex;"><span>    backstory<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;A friendly AI assistant eager to spread positivity.&#34;</span>,
-</span></span><span style="display:flex;"><span>    verbose<span style="color:#f92672">=</span><span style="color:#66d9ef">True</span>,  <span style="color:#75715e"># Set to True to see the agent&#39;s thought process</span>
-</span></span><span style="display:flex;"><span>    llm<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;gpt-4&#34;</span>, <span style="color:#75715e"># Or gpt-3.5-turbo, etc.  Make sure you have access to it.</span>
-</span></span><span style="display:flex;"><span>)
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 2. Build: Create the Task</span>
-</span></span><span style="display:flex;"><span>greeting_task <span style="color:#f92672">=</span> Task(
-</span></span><span style="display:flex;"><span>    description<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;Generate a simple &#39;Hello World!&#39; message.&#34;</span>,
-</span></span><span style="display:flex;"><span>    agent<span style="color:#f92672">=</span>greeting_agent,
-</span></span><span style="display:flex;"><span>)
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 3. Build: Create the Crew</span>
-</span></span><span style="display:flex;"><span>hello_world_crew <span style="color:#f92672">=</span> Crew(
-</span></span><span style="display:flex;"><span>    agents<span style="color:#f92672">=</span>[greeting_agent],
-</span></span><span style="display:flex;"><span>    tasks<span style="color:#f92672">=</span>[greeting_task],
-</span></span><span style="display:flex;"><span>    verbose<span style="color:#f92672">=</span><span style="color:#ae81ff">2</span>, <span style="color:#75715e"># You can set this to be higher or lower.</span>
-</span></span><span style="display:flex;"><span>)
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 4. Measure &amp; Deploy: Run the Crew and print the result!</span>
-</span></span><span style="display:flex;"><span>result <span style="color:#f92672">=</span> hello_world_crew<span style="color:#f92672">.</span>kickoff()
-</span></span><span style="display:flex;"><span>print(result)
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-python" data-lang="python"><span style="display:flex"><span><span style="color:#f92672">import</span> os
+</span></span><span style="display:flex"><span><span style="color:#f92672">from</span> crewai <span style="color:#f92672">import</span> Crew, Agent, Task
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># Configure your LLM - replace with your key</span>
+</span></span><span style="display:flex"><span>os<span style="color:#f92672">.</span>environ[<span style="color:#e6db74">&#34;OPENAI_API_KEY&#34;</span>] <span style="color:#f92672">=</span> os<span style="color:#f92672">.</span>getenv(<span style="color:#e6db74">&#34;OPENAI_API_KEY&#34;</span>)  <span style="color:#75715e"># Ensure your API key is set</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># 1. Build: Create the Agent</span>
+</span></span><span style="display:flex"><span>greeting_agent <span style="color:#f92672">=</span> Agent(
+</span></span><span style="display:flex"><span>    role<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;The Greeter&#34;</span>,
+</span></span><span style="display:flex"><span>    goal<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;To greet the world with enthusiasm.&#34;</span>,
+</span></span><span style="display:flex"><span>    backstory<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;A friendly AI assistant eager to spread positivity.&#34;</span>,
+</span></span><span style="display:flex"><span>    verbose<span style="color:#f92672">=</span><span style="color:#66d9ef">True</span>,  <span style="color:#75715e"># Set to True to see the agent&#39;s thought process</span>
+</span></span><span style="display:flex"><span>    llm<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;gpt-4&#34;</span>, <span style="color:#75715e"># Or gpt-3.5-turbo, etc.  Make sure you have access to it.</span>
+</span></span><span style="display:flex"><span>)
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># 2. Build: Create the Task</span>
+</span></span><span style="display:flex"><span>greeting_task <span style="color:#f92672">=</span> Task(
+</span></span><span style="display:flex"><span>    description<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;Generate a simple &#39;Hello World!&#39; message.&#34;</span>,
+</span></span><span style="display:flex"><span>    agent<span style="color:#f92672">=</span>greeting_agent,
+</span></span><span style="display:flex"><span>)
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># 3. Build: Create the Crew</span>
+</span></span><span style="display:flex"><span>hello_world_crew <span style="color:#f92672">=</span> Crew(
+</span></span><span style="display:flex"><span>    agents<span style="color:#f92672">=</span>[greeting_agent],
+</span></span><span style="display:flex"><span>    tasks<span style="color:#f92672">=</span>[greeting_task],
+</span></span><span style="display:flex"><span>    verbose<span style="color:#f92672">=</span><span style="color:#ae81ff">2</span>, <span style="color:#75715e"># You can set this to be higher or lower.</span>
+</span></span><span style="display:flex"><span>)
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># 4. Measure &amp; Deploy: Run the Crew and print the result!</span>
+</span></span><span style="display:flex"><span>result <span style="color:#f92672">=</span> hello_world_crew<span style="color:#f92672">.</span>kickoff()
+</span></span><span style="display:flex"><span>print(result)
 </span></span></code></pre></div><p><strong>Explanation:</strong></p>
 <ul>
 <li><strong>Agent:</strong>  We define an agent with a role, goal, and backstory. This helps the LLM understand its purpose. <code>verbose=True</code> will show you the agent&rsquo;s reasoning steps.</li>
@@ -119,7 +139,7 @@
 </ul>
 <p><strong>Running the Code:</strong></p>
 <p>Save the code as a Python file (e.g., <code>hello_crewai.py</code>) and run it from your terminal:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>python hello_crewai.py
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-bash" data-lang="bash"><span style="display:flex"><span>python hello_crewai.py
 </span></span></code></pre></div><p>You should see something like:</p>
 <pre tabindex="0"><code>Hello World!
 </code></pre><p>Congratulations! You&rsquo;ve successfully created your first CrewAI agent and run a simple task.</p>
@@ -151,16 +171,34 @@ Ce contenu a été partiellement rédigé ou structuré avec l aide d outils d i
     </div>
 </div>
 
+</div>
+      <footer class="article-end"><span>— Mišel Brzulović</span><a href="mailto:brzulovic@gmail.com">Discuss this article <i class="fa-solid fa-arrow-up-right"></i></a></footer>
+    </article>
+  </main><footer class="site-footer">
+  <div class="footer-brand"><span class="footer-mark">M.</span><span>© 2026 Mišel Brzulović · Hugo</span></div>
+  <div class="footer-links">
+    <a href="https://github.com/brzulovic" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/brzulovic" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:brzulovic@gmail.com">Email</a>
+    
+  </div>
+</footer>
+<elevenlabs-convai agent-id="agent_1701m23rmzm4eqv9jt2q9n3wf26d"></elevenlabs-convai><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async></script>
+<script src="/js/script.js"></script>
+<script src="/js/github-widget.js" defer></script>
 
-            </div>
-        </article>
-
-        <footer class="mt-12 text-center text-xs opacity-40">
-            © 2026 Mišel Brzulović | Built with Hugo
-        </footer>
-    </div>
-
-    <script src="/js/script.js"></script>
-</body>
-
-</html>
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-QWF89PPK9S"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-QWF89PPK9S');
+        }
+      </script>
+</body></html>
