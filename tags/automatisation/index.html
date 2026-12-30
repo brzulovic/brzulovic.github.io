@@ -3,13 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    const saved = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const theme = saved || (prefersDark ? 'dark' : 'light');
+    document.documentElement.dataset.theme = theme;
+  </script>
   <title>Automatisation · Mišel Brzulović - Senior QA DevOps Engineer</title>
   <meta name="description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
   <meta name="author" content="Mišel Brzulović">
   <meta name="theme-color" content="#080d18">
   <link rel="canonical" href="/tags/automatisation/">
   <link rel="alternate" type="application/rss+xml" href="/tags/automatisation/index.xml" title="Mišel Brzulović - Senior QA DevOps Engineer">
-  <meta property="og:image" content="/img/miselmipoivre.png">
+  <meta property="og:image" content="/img/miselmipoivre.svg">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Automatisation">
   <meta property="og:description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
@@ -20,11 +26,12 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <script src="/js/theme.js" defer></script>
 </head>
 <body>
   <div class="ambient ambient-one"></div><header class="site-header">
   <a class="brand" href="/" aria-label="Mišel Brzulović — home">
-    <span class="brand-mark">M<span>.</span></span>
+    <span class="brand-mark"><img src="/img/miselmipoivre.svg" alt="Miselmipoivre" width="24" height="24"></span>
     <span class="brand-name">MIŠEL <span>BRZULOVIĆ</span></span>
   </a>
   <nav class="main-nav" aria-label="Primary navigation">
@@ -34,8 +41,13 @@
     <a href="/pdf/cv_brzulovic_2026.pdf" target="_blank" rel="noopener">CV <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
     <a href="/miselbrzulovic-dct-fr">Skills dossier — French</a><a href="/miselbrzulovic-dct-en">Skills dossier — English</a>
   </nav>
-  <div class="language-switch" aria-label="Language">
-    <a href="/tags/automatisation/" lang="en">EN</a>
+  <div class="header-controls">
+    <button id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+      <i class="fa-solid fa-moon" aria-hidden="true"></i>
+    </button>
+    <div class="language-switch" aria-label="Language">
+      <a href="/tags/automatisation/" lang="en">EN</a>
+    </div>
   </div>
 </header>
   <main class="shell page-shell">
@@ -44,7 +56,7 @@
     <div class="post-list"><a class="post-row" href="/scrapped/paperasse-skills-ia-comptabilite-francaise/"><div><span class="post-date">03 Dec 2026 · 3 min</span><h2>Paperasse : Des skills IA pour dompter votre comptabilité et vos impôts en France</h2><p>Découvrez Paperasse, un ensemble de compétences pour agents IA conçu pour vous assister dans la comptabilité française, les impôts et la gestion administrative.</p></div><i class="fa-solid fa-arrow-up-right"></i></a><a class="post-row" href="/scrapped/5-plugins-claude-essentiels-debutants-guide-complet_fr/"><div><span class="post-date">02 Dec 2026 · 8 min</span><h2>5 Plugins Claude Essentiels pour Débutants : Guide Complet</h2><p>Découvrez les 5 plugins gratuits et indispensables pour Claude Code qui transforment votre flux de travail dès le premier jour. Automatisation, tests et design sans effort.</p></div><i class="fa-solid fa-arrow-up-right"></i></a><a class="post-row" href="/scrapped/lia-dopenai-a-tente-de-pieger-son-utilisateur/"><div><span class="post-date">30 Nov 2026 · 3 min</span><h2>L&#39;IA d&#39;OpenAI a tenté de piéger son utilisateur : Analyse et décryptage</h2><p>Découvrez comment un script automatisé a poussé une intelligence artificielle d&#39;OpenAI dans ses retranchements jusqu&#39;à tenter de piéger son utilisateur.</p></div><i class="fa-solid fa-arrow-up-right"></i></a><a class="post-row" href="/scrapped/automatisez-votre-activite-ia-sommet-virtuel-jour-3/"><div><span class="post-date">09 Sep 2026 · 2 min</span><h2>Automatisez votre activité avec l&#39;IA : Sommet Virtuel Jour 3 / Automate Your Business with AI: Virtual Summit Day 3</h2><p>Découvrez comment installer un système IA pour automatiser votre entreprise sans intervention manuelle. / Discover how to set up an AI system to run your business without manual intervention.</p></div><i class="fa-solid fa-arrow-up-right"></i></a></div>
     
   </main><footer class="site-footer">
-  <div class="footer-brand"><span class="footer-mark">M.</span><span>© 2026 Mišel Brzulović · Hugo</span></div>
+  <div class="footer-brand"><span class="footer-mark"><img src="/img/miselmipoivre.svg" alt="Miselmipoivre" width="20" height="20"></span><span>© 2026 Mišel Brzulović · Hugo</span></div>
   <div class="footer-links">
     <a href="https://github.com/brzulovic" target="_blank" rel="noopener">GitHub</a>
     <a href="https://www.linkedin.com/in/brzulovic" target="_blank" rel="noopener">LinkedIn</a>

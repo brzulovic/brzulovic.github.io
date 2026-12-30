@@ -3,13 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    const saved = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const theme = saved || (prefersDark ? 'dark' : 'light');
+    document.documentElement.dataset.theme = theme;
+  </script>
   <title>Mišel Brzulović - Senior QA DevOps Engineer</title>
   <meta name="description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
   <meta name="author" content="Mišel Brzulović">
   <meta name="theme-color" content="#080d18">
   <link rel="canonical" href="/">
   <link rel="alternate" type="application/rss+xml" href="/index.xml" title="Mišel Brzulović - Senior QA DevOps Engineer">
-  <meta property="og:image" content="/img/miselmipoivre.png">
+  <meta property="og:image" content="/img/miselmipoivre.svg">
   <meta property="og:type" content="website">
   <meta property="og:title" content="">
   <meta property="og:description" content="Senior QA DevOps Engineer with ~20 years of experience: test automation, CI/CD, infrastructure, security and AI-assisted engineering.">
@@ -20,13 +26,14 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <script src="/js/theme.js" defer></script>
 	<meta name="generator" content="Hugo 0.173.2">
 </head>
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
   <a class="brand" href="/" aria-label="Mišel Brzulović — home">
-    <span class="brand-mark">M<span>.</span></span>
+    <span class="brand-mark"><img src="/img/miselmipoivre.svg" alt="Miselmipoivre" width="24" height="24"></span>
     <span class="brand-name">MIŠEL <span>BRZULOVIĆ</span></span>
   </a>
   <nav class="main-nav" aria-label="Primary navigation">
@@ -36,8 +43,13 @@
     <a href="/pdf/cv_brzulovic_2026.pdf" target="_blank" rel="noopener">CV <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
     <a href="/miselbrzulovic-dct-fr">Skills dossier — French</a><a href="/miselbrzulovic-dct-en">Skills dossier — English</a>
   </nav>
-  <div class="language-switch" aria-label="Language">
-    <a href="/" lang="en">EN</a><a href="/fr/" lang="fr">FR</a>
+  <div class="header-controls">
+    <button id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+      <i class="fa-solid fa-moon" aria-hidden="true"></i>
+    </button>
+    <div class="language-switch" aria-label="Language">
+      <a href="/" lang="en">EN</a><a href="/fr/" lang="fr">FR</a>
+    </div>
   </div>
 </header>
   <main>
@@ -58,7 +70,7 @@
       <aside class="hero-visual" aria-label="Miselmipoivre logo">
         <div class="visual-grid"></div>
         <div class="portrait-frame">
-          <img src="/img/miselmipoivre.png" alt="Logo Miselmipoivre" class="profile-logo">
+          <img src="/img/miselmipoivre.svg" alt="Logo Miselmipoivre" class="profile-logo">
         </div>
         <div class="floating-chip chip-top"><span class="chip-pulse"></span> CI/CD · AUTOMATION</div>
         <div class="floating-chip chip-bottom"><i class="fa-solid fa-terminal"></i> BUILD / TEST / DEPLOY</div>
@@ -121,7 +133,7 @@ turn_on_light(room) …</p><span class="post-more">Read article <i class="fa-sol
     <section class="shell contact-band"><div><span class="section-kicker">05 / NEXT STEP</span><h2>A complex problem to automate?</h2><p>Let's talk quality, delivery, infrastructure and AI.</p></div><a class="button button-primary" href="mailto:brzulovic@gmail.com">brzulovic@gmail.com <i class="fa-solid fa-arrow-up-right"></i></a></section>
   </main>
   <footer class="site-footer">
-  <div class="footer-brand"><span class="footer-mark">M.</span><span>© 2026 Mišel Brzulović · Hugo</span></div>
+  <div class="footer-brand"><span class="footer-mark"><img src="/img/miselmipoivre.svg" alt="Miselmipoivre" width="20" height="20"></span><span>© 2026 Mišel Brzulović · Hugo</span></div>
   <div class="footer-links">
     <a href="https://github.com/brzulovic" target="_blank" rel="noopener">GitHub</a>
     <a href="https://www.linkedin.com/in/brzulovic" target="_blank" rel="noopener">LinkedIn</a>

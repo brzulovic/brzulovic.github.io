@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="210mm"
-   height="297mm"
-   viewBox="0 0 210 297"
+   width="200mm"
+   height="200mm"
+   viewBox="0 0 200 200"
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
@@ -23,9 +23,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="0.22078704"
-     inkscape:cx="1920.4026"
-     inkscape:cy="-144.93604"
+     inkscape:zoom="0.83872917"
+     inkscape:cx="377.35661"
+     inkscape:cy="377.95275"
      inkscape:window-width="1600"
      inkscape:window-height="843"
      inkscape:window-x="0"
@@ -47,7 +47,7 @@
        inkscape:label="bg white" />
     <g
        id="g18"
-       transform="translate(568.68575,1897.5592)"
+       transform="matrix(1.0036478,0,0,1.0036478,570.76018,1904.481)"
        inkscape:label="logo"
        style="display:inline">
       <g
